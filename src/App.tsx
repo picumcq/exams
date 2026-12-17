@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Activity, BookOpen, Bookmark, Brain, Check, ChevronLeft, ChevronRight, Clock3,
-  Flame, GraduationCap, HeartPulse, Home, Layers, Library, ListChecks, Moon, Play,
+  Flame, GraduationCap, HeartPulse, Home, Layers, Library, List, ListChecks, Moon, Play,
   Crown, Download, MoreVertical, Plus, RotateCcw, Search, Share, Shuffle, Smartphone, Sparkles, Stethoscope, Sun, Target, Trash2, Trophy, X, Zap,
 } from "lucide-react";
 import { questions as allQuestions } from "@/data/questions";
@@ -453,9 +453,19 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
   const [selected, setSelected] = useState<string | null>(null);
   const [revealed, setRevealed] = useState(false);
   const [summary, setSummary] = useState(session.status === "completed");
-  const [showGrid, setShowGrid] = useState(false);
+  const [showList, setShowList] = useState(false);
+  const [listQuery, setListQuery] = useState("");
+  const listRef = useRef<HTMLDivElement>(null);
+  const currentRef = useRef<HTMLButtonElement>(null);
   const [dir, setDir] = useState(1);
   const q = questions[index];
+
+  useEffect(() => {
+    if (showList) {
+      const t = setTimeout(() => currentRef.current?.scrollIntoView({ block: "center", behavior: "smooth" }), 80);
+      return () => clearTimeout(t);
+    }
+  }, [showList]);
 
   useEffect(() => {
     const saved = q ? session.progress[q.id] : undefined;
@@ -482,7 +492,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
     else record(selected || "", "unkeyed");
     setRevealed(true);
   };
-  const go = (i: number) => { setDir(i >= index ? 1 : -1); setIndex(i); patch({ currentIndex: i }); setShowGrid(false); };
+  const go = (i: number) => { setDir(i >= index ? 1 : -1); setIndex(i); patch({ currentIndex: i }); setShowList(false); };
   const next = () => {
     if (index + 1 >= questions.length) { patch({ status: "completed", currentIndex: index }); setSummary(true); }
     else go(index + 1);
@@ -491,7 +501,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
 
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
-      if (showGrid || summary || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (showList || summary || e.metaKey || e.ctrlKey || e.altKey) return;
       const letters = Object.keys(q.choices);
       const k = e.key.toLowerCase();
       if (!revealed && letters.includes(k.toUpperCase())) setSelected(k.toUpperCase());
@@ -553,9 +563,10 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
     <div className="app quiz">
       <header className="quiz-nav glass-bar">
         <button className="icon-btn" onClick={close} aria-label="Close"><X size={19} /></button>
-        <button className="quiz-title" onClick={() => setShowGrid(true)}>
+        <button className="quiz-title" onClick={() => setShowList(true)}>
           <strong>{session.examLabel}</strong><small>{index + 1} of {questions.length} · {done} answered</small>
         </button>
+        <button className="icon-btn" onClick={() => setShowList(true)} aria-label="Question list"><List size={20} /></button>
         <button className={`icon-btn ${marked ? "marked" : ""}`} aria-label="Mark question"
           onClick={() => patch({ marked: marked ? session.marked.filter((id) => id !== q.id) : [...session.marked, q.id] })}>
           <Bookmark size={19} fill={marked ? "currentColor" : "none"} />
@@ -618,18 +629,54 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
         )}
       </footer>
 
-      {showGrid && (
-        <div className="sheet-backdrop" onClick={() => setShowGrid(false)}>
-          <div className="sheet tall" onClick={(e) => e.stopPropagation()}>
-            <div className="grabber" /><h2>Questions</h2>
-            <p className="subtitle">{done} of {questions.length} answered</p>
-            <div className="grid-nums">
+      {showList && (
+        <div className="drawer-backdrop" onClick={() => setShowList(false)}>
+          <aside className="q-drawer" onClick={(e) => e.stopPropagation()} aria-label="Question list">
+            <div className="drawer-head">
+              <div>
+                <h2>Questions</h2>
+                <p className="subtitle">{done} of {questions.length} answered</p>
+              </div>
+              <button className="icon-btn" onClick={() => setShowList(false)} aria-label="Close list"><X size={19} /></button>
+            </div>
+            <label className="drawer-search">
+              <Search size={16} />
+              <input value={listQuery} onChange={(e) => setListQuery(e.target.value)}
+                placeholder="Go to number or search…" inputMode="search" />
+              {listQuery && <button aria-label="Clear" onClick={() => setListQuery("")}><X size={15} /></button>}
+            </label>
+            <div className="drawer-legend">
+              <span><i className="dot current" />Current</span>
+              <span><i className="dot correct" />Correct</span>
+              <span><i className="dot incorrect" />Incorrect</span>
+              <span><i className="dot answered" />Answered</span>
+              <span><Bookmark size={12} fill="currentColor" />Marked</span>
+            </div>
+            <div className="drawer-list" ref={listRef}>
               {questions.map((qq, i) => {
                 const p = session.progress[qq.id];
-                return <button key={qq.id} style={stagger(Math.min(i, 24))} className={`${i === index ? "current" : ""} ${p?.state || ""} ${session.marked.includes(qq.id) ? "marked" : ""}`} onClick={() => go(i)}>{i + 1}</button>;
+                const stem = (qq.displayScenario || qq.scenario || qq.title || "").replace(/\s+/g, " ").trim();
+                const q2 = listQuery.trim().toLowerCase();
+                if (q2 && String(i + 1) !== q2 && !stem.toLowerCase().includes(q2) && !(qq.title || "").toLowerCase().includes(q2)) return null;
+                const status = p?.state || "";
+                return (
+                  <button key={qq.id} ref={i === index ? currentRef : undefined}
+                    className={`drawer-item ${i === index ? "current" : ""} ${status}`}
+                    onClick={() => go(i)}>
+                    <span className="drawer-num">{i + 1}</span>
+                    <span className="drawer-stem">{stem || qq.title || "Question"}</span>
+                    {session.marked.includes(qq.id) && <Bookmark size={15} fill="currentColor" className="drawer-flag" />}
+                    <i className={`dot ${i === index ? "current" : status || "todo"}`} />
+                  </button>
+                );
               })}
+              {listQuery && !questions.some((qq, i) => {
+                const stem = (qq.displayScenario || qq.scenario || qq.title || "").toLowerCase();
+                const q2 = listQuery.trim().toLowerCase();
+                return String(i + 1) === q2 || stem.includes(q2) || (qq.title || "").toLowerCase().includes(q2);
+              }) && <p className="drawer-empty">No question matches “{listQuery}”.</p>}
             </div>
-          </div>
+          </aside>
         </div>
       )}
     </div>
