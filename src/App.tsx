@@ -92,6 +92,7 @@ export default function App() {
   const [setup, setSetup] = useState<ExamGroup | null>(null);
   const [query, setQuery] = useState("");
   const [installOpen, setInstallOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
   const [dark, setDark] = useState(() => localStorage.getItem("picu_exams_theme") === "dark" ||
     (!localStorage.getItem("picu_exams_theme") && matchMedia("(prefers-color-scheme: dark)").matches));
 
@@ -134,6 +135,16 @@ export default function App() {
   };
   const patch = (id: string, p: Partial<Session>) =>
     setSessions((prev) => prev.map((s) => (s.id === id ? { ...s, ...p, updatedAt: new Date().toISOString() } : s)));
+  const openSearchResult = (group: ExamGroup, questionId: number) => {
+    const qs = allQuestions.filter(group.match);
+    const idx = Math.max(qs.findIndex((q) => q.id === questionId), 0);
+    const s: Session = {
+      id: `s-${Date.now()}`, examId: group.id, examLabel: group.label, subCat: "all", mode: "study", random: false,
+      questionIds: qs.map((q) => q.id), currentIndex: idx, progress: {}, marked: [],
+      status: "active", updatedAt: new Date().toISOString(),
+    };
+    setSessions((prev) => [s, ...prev]); setSearchOpen(false); setActiveId(s.id);
+  };
 
   if (active) return <Quiz session={active} patch={(p) => patch(active.id, p)} close={() => setActiveId(null)} />;
 
@@ -154,7 +165,7 @@ export default function App() {
         {tab === "today" && (
           <>
             <header className="hero rise" style={stagger(0)}>
-              <p className="eyebrow">{today}</p>
+              <div className="hero-top"><p className="eyebrow">{today}</p><button className="search-fab glass" onClick={() => setSearchOpen(true)} aria-label="Search all questions"><Search size={21} /></button></div>
               <h1>Old exams.<br /><span className="grad-text">Real questions.</span></h1>
               <p className="subtitle">PICU Final & Promotion · Master 2017–2026 · offline</p>
             </header>
@@ -233,6 +244,9 @@ export default function App() {
               <p className="eyebrow">Final & Promotion</p><h1>Library</h1>
               <p className="subtitle">Start with the Master file, or choose an exam year.</p>
             </header>
+            <button className="global-search-bar glass rise" style={stagger(1)} onClick={() => setSearchOpen(true)}>
+              <Search size={19} /><span>Search all {allQuestions.length.toLocaleString()} questions…</span>
+            </button>
             <label className="search glass rise" style={stagger(1)}>
               <Search size={18} />
               <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search exams" />
@@ -300,6 +314,8 @@ export default function App() {
         )}
       </main>
 
+      {searchOpen && <GlobalSearch close={() => setSearchOpen(false)} open={openSearchResult} />}
+
       <nav className="tabbar" aria-label="Main">
         <span className="tab-pill" style={{ transform: `translateX(${tabIndex * 100}%)` }} />
         {tabs.map(([id, Icon, label]) => (
@@ -311,6 +327,139 @@ export default function App() {
 
       {setup && <SetupSheet group={setup} close={() => setSetup(null)} start={start} />}
       {installOpen && <InstallSheet close={() => { localStorage.setItem("picu_exams_install_dismissed", "1"); setInstallOpen(false); }} />}
+    </div>
+  );
+}
+
+
+/* ---------- global search ---------- */
+const searchGroups = examGroups.filter((g) => g.section !== "Collections");
+const questionHome = new Map<number, { group: ExamGroup; num: number }>();
+for (const g of searchGroups) {
+  allQuestions.filter(g.match).forEach((q, i) => {
+    if (!questionHome.has(q.id)) questionHome.set(q.id, { group: g, num: i + 1 });
+  });
+}
+const searchIndex = allQuestions.map((q) => ({
+  q,
+  home: questionHome.get(q.id),
+  hay: [q.title, q.displayScenario || q.scenario, ...Object.values(q.choices || {}),
+    q.correctAnswerText || "", q.explanation || "", q.category, q.source || ""]
+    .join(" \n ").toLowerCase(),
+}));
+
+function Highlight({ text, terms }: { text: string; terms: string[] }) {
+  if (!terms.length) return <>{text}</>;
+  const esc = terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const parts = text.split(new RegExp(`(${esc.join("|")})`, "ig"));
+  return <>{parts.map((part, i) =>
+    terms.some((t) => part.toLowerCase() === t) ? <mark key={i}>{part}</mark> : part)}</>;
+}
+
+function snippetFor(q: Question, terms: string[]) {
+  const fields = [q.displayScenario || q.scenario, q.title,
+    ...Object.values(q.choices || {}), q.explanation || ""].filter(Boolean) as string[];
+  for (const f of fields) {
+    const low = f.toLowerCase();
+    const at = Math.min(...terms.map((t) => { const i = low.indexOf(t); return i < 0 ? Infinity : i; }));
+    if (at !== Infinity) {
+      const clean = f.replace(/\s+/g, " ").trim();
+      const pos = clean.toLowerCase().indexOf(terms.find((t) => low.includes(t))!);
+      const from = Math.max(pos - 70, 0), to = Math.min(pos + 130, clean.length);
+      return `${from > 0 ? "…" : ""}${clean.slice(from, to)}${to < clean.length ? "…" : ""}`;
+    }
+  }
+  return (fields[0] || "").replace(/\s+/g, " ").slice(0, 180);
+}
+
+function GlobalSearch({ close, open }: { close: () => void; open: (g: ExamGroup, id: number) => void }) {
+  const [input, setInput] = useState("");
+  const [term, setTerm] = useState("");
+  const [filter, setFilter] = useState("all");
+  const inputRef = useRef<HTMLInputElement>(null);
+  useEffect(() => { inputRef.current?.focus(); }, []);
+  useEffect(() => {
+    const t = setTimeout(() => setTerm(input.trim().toLowerCase()), 150);
+    return () => clearTimeout(t);
+  }, [input]);
+  useEffect(() => {
+    const h = (e: KeyboardEvent) => { if (e.key === "Escape") close(); };
+    window.addEventListener("keydown", h);
+    return () => window.removeEventListener("keydown", h);
+  }, [close]);
+
+  const terms = term.split(/\s+/).filter((t) => t.length >= 2);
+  const results = useMemo(() => {
+    if (!terms.length) return [];
+    const out: typeof searchIndex = [];
+    for (const e of searchIndex) {
+      if (!e.home) continue;
+      if (filter !== "all" && e.home.group.id !== filter) continue;
+      if (terms.every((t) => e.hay.includes(t))) out.push(e);
+    }
+    return out;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [term, filter]);
+  const shown = results.slice(0, 100);
+
+  return (
+    <div className="search-screen">
+      <div className="aurora" aria-hidden><i className="blob b1" /><i className="blob b2" /><i className="blob b3" /></div>
+      <div className="search-inner">
+        <header className="search-head">
+          <button className="icon-btn glass" onClick={close} aria-label="Close search"><ChevronLeft size={22} /></button>
+          <div>
+            <h1>Search questions</h1>
+            <p className="subtitle">{allQuestions.length.toLocaleString()} questions · stem, options & explanations</p>
+          </div>
+        </header>
+        <label className="search glass search-big">
+          <Search size={20} />
+          <input ref={inputRef} value={input} onChange={(e) => setInput(e.target.value)}
+            placeholder="Try ECMO, sepsis, PEEP…" inputMode="search" enterKeyHint="search" />
+          {input && <button aria-label="Clear" onClick={() => setInput("")}><X size={16} /></button>}
+        </label>
+        <div className="filter-chips">
+          <button className={filter === "all" ? "active" : ""} onClick={() => setFilter("all")}>All</button>
+          {searchGroups.map((g) => (
+            <button key={g.id} className={filter === g.id ? "active" : ""} onClick={() => setFilter(g.id)}>{g.label}</button>
+          ))}
+        </div>
+
+        {!terms.length ? (
+          <div className="empty">
+            <span className="empty-icon"><Search size={30} /></span>
+            <p>Type a word or part of a question.<br />Results appear as you type.</p>
+            <div className="suggest-chips">
+              {["ECMO", "sepsis", "PEEP", "DKA", "shock", "ventilation"].map((w) => (
+                <button key={w} onClick={() => setInput(w)}>{w}</button>
+              ))}
+            </div>
+          </div>
+        ) : results.length === 0 ? (
+          <div className="empty"><Search size={34} /><p>No questions match “{input.trim()}”{filter !== "all" ? " in this source" : ""}.</p></div>
+        ) : (
+          <>
+            <p className="search-count">{results.length.toLocaleString()} result{results.length === 1 ? "" : "s"}
+              {results.length > shown.length ? ` · showing first ${shown.length}` : ""}</p>
+            <div className="search-results">
+              {shown.map(({ q, home }) => {
+                const m = sourceMeta(home!.group.id);
+                return (
+                  <button key={q.id} className="search-result glass" onClick={() => open(home!.group, q.id)}>
+                    <span className="row-icon" style={{ background: m.grad }}><m.Icon size={17} /></span>
+                    <span className="search-result-main">
+                      <span className="search-result-meta">{home!.group.label} · Question {home!.num}</span>
+                      <span className="search-result-snippet"><Highlight text={snippetFor(q, terms)} terms={terms} /></span>
+                    </span>
+                    <ChevronRight size={17} className="chev" />
+                  </button>
+                );
+              })}
+            </div>
+          </>
+        )}
+      </div>
     </div>
   );
 }
