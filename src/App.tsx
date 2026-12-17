@@ -1,0 +1,628 @@
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  Activity, BookOpen, Bookmark, Brain, Check, ChevronLeft, ChevronRight, Clock3,
+  Flame, GraduationCap, HeartPulse, Home, Layers, Library, ListChecks, Moon, Play,
+  Download, MoreVertical, Plus, RotateCcw, Search, Share, Shuffle, Smartphone, Sparkles, Stethoscope, Sun, Target, Trash2, Trophy, X, Zap,
+} from "lucide-react";
+import { questions as allQuestions } from "@/data/questions";
+import { inlineClinicalData } from "@/lib/inline-clinical-data";
+import type { ClinicalDataBlock, Question, QuestionFigure } from "@/types/question";
+import { examGroups, type ExamGroup } from "./groups";
+
+type Mode = "study" | "test";
+type Tab = "today" | "library" | "sessions" | "more";
+type AnswerState = "correct" | "incorrect" | "revealed" | "unkeyed";
+interface Session {
+  id: string; examId: string; examLabel: string; subCat: string; mode: Mode;
+  random: boolean; questionIds: number[]; currentIndex: number;
+  progress: Record<number, { selected: string; state: AnswerState }>;
+  marked: number[]; status: "active" | "completed"; updatedAt: string;
+}
+const KEY = "picu_exams_sessions_v1";
+const byId = new Map(allQuestions.map((q) => [q.id, q]));
+const shuffle = <T,>(a: T[]) => { const x = [...a]; for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
+const asset = (src: string) => src.replace(/^\/?PICUMCQBANK\//, "").replace(/^\//, "./");
+const pct = (n: number, d: number) => (d ? Math.round((n / d) * 100) : 0);
+
+function loadSessions(): Session[] {
+  try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; }
+}
+
+/* ---------- source identity: gradient + icon per source ---------- */
+/* Sajjad's palette: royal blue + gold only */
+const PALETTES: [string, string][] = [
+  ["#0b3d91", "#1565d8"], ["#071633", "#0b3d91"], ["#104a9e", "#1b74e4"],
+  ["#0a2a5e", "#1256b8"], ["#0d448f", "#2b7de0"], ["#081f47", "#0f4c9c"],
+  ["#123f7d", "#1a66c9"], ["#0a3573", "#0e5ac2"], ["#0b3d91", "#c9a227"],
+  ["#071633", "#1559b3"],
+];
+const ICONS = [HeartPulse, Brain, Stethoscope, Activity, Zap, GraduationCap, Layers, Sparkles, BookOpen, Target];
+function sourceMeta(id: string) {
+  let h = 0; for (const c of id) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  const [a, b] = PALETTES[h % PALETTES.length];
+  return { grad: `linear-gradient(135deg, ${a}, ${b})`, a, b, Icon: ICONS[h % ICONS.length] };
+}
+
+/* ---------- animated primitives ---------- */
+function CountUp({ value, suffix = "" }: { value: number; suffix?: string }) {
+  const [n, setN] = useState(0);
+  const raf = useRef<number>();
+  useEffect(() => {
+    const t0 = performance.now(), dur = 1100;
+    const tick = (t: number) => {
+      const p = Math.min((t - t0) / dur, 1);
+      setN(Math.round(value * (1 - Math.pow(1 - p, 4))));
+      if (p < 1) raf.current = requestAnimationFrame(tick);
+    };
+    raf.current = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf.current!);
+  }, [value]);
+  return <>{n.toLocaleString()}{suffix}</>;
+}
+
+function Ring({ value, size = 132, stroke = 13, children }: { value: number; size?: number; stroke?: number; children?: React.ReactNode }) {
+  const r = (size - stroke) / 2, c = 2 * Math.PI * r;
+  const [shown, setShown] = useState(0);
+  useEffect(() => { const t = setTimeout(() => setShown(value), 120); return () => clearTimeout(t); }, [value]);
+  return (
+    <div className="ring" style={{ width: size, height: size }}>
+      <svg width={size} height={size}>
+        <defs>
+          <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#2b7de0" /><stop offset="55%" stopColor="#0b3d91" /><stop offset="100%" stopColor="#c9a227" />
+          </linearGradient>
+        </defs>
+        <circle cx={size / 2} cy={size / 2} r={r} className="ring-track" strokeWidth={stroke} />
+        <circle cx={size / 2} cy={size / 2} r={r} className="ring-fill" strokeWidth={stroke}
+          strokeDasharray={c} strokeDashoffset={c - (c * Math.min(shown, 100)) / 100} />
+      </svg>
+      <div className="ring-center">{children}</div>
+    </div>
+  );
+}
+
+const stagger = (i: number) => ({ animationDelay: `${Math.min(i * 70, 560)}ms` } as React.CSSProperties);
+
+export default function App() {
+  const [tab, setTab] = useState<Tab>("today");
+  const [sessions, setSessions] = useState<Session[]>(loadSessions);
+  const [activeId, setActiveId] = useState<string | null>(null);
+  const [setup, setSetup] = useState<ExamGroup | null>(null);
+  const [query, setQuery] = useState("");
+  const [installOpen, setInstallOpen] = useState(false);
+  const [dark, setDark] = useState(() => localStorage.getItem("picu_exams_theme") === "dark" ||
+    (!localStorage.getItem("picu_exams_theme") && matchMedia("(prefers-color-scheme: dark)").matches));
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    localStorage.setItem("picu_exams_theme", dark ? "dark" : "light");
+  }, [dark]);
+  useEffect(() => { localStorage.setItem(KEY, JSON.stringify(sessions)); }, [sessions]);
+  useEffect(() => {
+    const standalone = matchMedia("(display-mode: standalone)").matches || (navigator as any).standalone === true;
+    if (!standalone && !localStorage.getItem("picu_exams_install_dismissed")) {
+      const t = setTimeout(() => setInstallOpen(true), 900);
+      return () => clearTimeout(t);
+    }
+  }, []);
+
+  const counts = useMemo(() => new Map(examGroups.map((g) => [g.id, allQuestions.filter(g.match).length])), []);
+  const active = sessions.find((s) => s.id === activeId) || null;
+  const stats = useMemo(() => {
+    let answered = 0, correct = 0;
+    const seen = new Set<number>();
+    sessions.forEach((s) => Object.entries(s.progress).forEach(([id, p]) => {
+      if (seen.has(+id)) return; seen.add(+id);
+      if (p.state === "correct" || p.state === "incorrect") { answered++; if (p.state === "correct") correct++; }
+    }));
+    const days = new Set(sessions.map((s) => s.updatedAt.slice(0, 10)));
+    return { answered, correct, accuracy: pct(correct, answered), activeDays: days.size };
+  }, [sessions]);
+
+  const start = (group: ExamGroup, subCat: string, mode: Mode, random: boolean) => {
+    let qs = allQuestions.filter(group.match);
+    if (subCat !== "all") qs = qs.filter((q) => q.category === subCat);
+    if (random) qs = shuffle(qs);
+    const s: Session = {
+      id: `s-${Date.now()}`, examId: group.id, examLabel: group.label, subCat, mode, random,
+      questionIds: qs.map((q) => q.id), currentIndex: 0, progress: {}, marked: [],
+      status: "active", updatedAt: new Date().toISOString(),
+    };
+    setSessions((prev) => [s, ...prev]); setActiveId(s.id); setSetup(null);
+  };
+  const patch = (id: string, p: Partial<Session>) =>
+    setSessions((prev) => prev.map((s) => (s.id === id ? { ...s, ...p, updatedAt: new Date().toISOString() } : s)));
+
+  if (active) return <Quiz session={active} patch={(p) => patch(active.id, p)} close={() => setActiveId(null)} />;
+
+  const sections = [...new Set(examGroups.map((g) => g.section))];
+  const filtered = examGroups.filter((g) => (g.label + g.description).toLowerCase().includes(query.toLowerCase()));
+  const today = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+  const featured = ["final-2026", "promotion-2026", "final-2025", "study-all"]
+    .map((id) => examGroups.find((x) => x.id === id)!).filter(Boolean);
+  const continueSessions = sessions.filter((s) => s.status === "active").slice(0, 3);
+  const tabs = [["today", Home, "Today"], ["library", Library, "Library"], ["sessions", Clock3, "Sessions"], ["more", BookOpen, "More"]] as const;
+  const tabIndex = tabs.findIndex(([id]) => id === tab);
+
+  return (
+    <div className="app">
+      <div className="aurora" aria-hidden><i className="blob b1" /><i className="blob b2" /><i className="blob b3" /></div>
+      <main className="screen" key={tab}>
+        {tab === "today" && (
+          <>
+            <header className="hero rise" style={stagger(0)}>
+              <p className="eyebrow">{today}</p>
+              <h1>Old exams.<br /><span className="grad-text">Real questions.</span></h1>
+              <p className="subtitle">PICU Final & Promotion · {allQuestions.length.toLocaleString()} recalled questions · offline</p>
+            </header>
+
+            <section className="hero-card rise" style={stagger(1)}>
+              <Ring value={stats.accuracy}>
+                <strong><CountUp value={stats.accuracy} suffix="%" /></strong>
+                <small>Accuracy</small>
+              </Ring>
+              <div className="hero-copy">
+                <h2>{stats.answered ? "Keep the momentum" : "Start your review"}</h2>
+                <p>{stats.answered
+                  ? `${stats.correct} correct of ${stats.answered} answered. Pick up where you left off.`
+                  : "Final and Promotion exam questions as recalled, with the exam answer for each."}</p>
+                <button className="pill-btn" onClick={() => setTab("library")}>
+                  <Play size={15} fill="currentColor" /> {stats.answered ? "Continue" : "Practice now"}
+                </button>
+              </div>
+            </section>
+
+            <div className="stat-grid">
+              {[
+                { icon: <Layers size={19} />, v: allQuestions.length, label: "Questions", tint: "#0b3d91" },
+                { icon: <ListChecks size={19} />, v: stats.answered, label: "Answered", tint: "#c9a227" },
+                { icon: <Flame size={19} />, v: stats.activeDays, label: "Active days", tint: "#1559b3" },
+              ].map((s, i) => (
+                <div className="stat glass rise" key={s.label} style={stagger(2 + i)}>
+                  <span className="stat-icon" style={{ background: s.tint }}>{s.icon}</span>
+                  <strong><CountUp value={s.v} /></strong><small>{s.label}</small>
+                </div>
+              ))}
+            </div>
+
+            {continueSessions.length > 0 && (
+              <>
+                <h3 className="section-title rise" style={stagger(5)}>Continue</h3>
+                <div className="grouped glass rise" style={stagger(6)}>
+                  {continueSessions.map((s) => <SessionRow key={s.id} s={s} onOpen={() => setActiveId(s.id)} />)}
+                </div>
+              </>
+            )}
+
+            <h3 className="section-title rise" style={stagger(7)}>Featured exams</h3>
+            <div className="featured-scroll rise" style={stagger(8)}>
+              {featured.map((g) => {
+                const m = sourceMeta(g.id);
+                return (
+                  <button key={g.id} className="feature-card" style={{ background: m.grad }} onClick={() => setSetup(g)}>
+                    <span className="feature-glow" />
+                    <span className="feature-icon"><m.Icon size={24} /></span>
+                    <strong>{g.label}</strong>
+                    <small>{g.description}</small>
+                    <span className="feature-count">{(counts.get(g.id) || 0).toLocaleString()} questions <ChevronRight size={14} /></span>
+                  </button>
+                );
+              })}
+            </div>
+          </>
+        )}
+
+        {tab === "library" && (
+          <>
+            <header className="large-title rise" style={stagger(0)}>
+              <p className="eyebrow">Final & Promotion</p><h1>Library</h1>
+              <p className="subtitle">Choose an exam year to review.</p>
+            </header>
+            <label className="search glass rise" style={stagger(1)}>
+              <Search size={18} />
+              <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search exams" />
+              {query && <button aria-label="Clear" onClick={() => setQuery("")}><X size={16} /></button>}
+            </label>
+            {sections.map((sec, si) => {
+              const items = filtered.filter((g) => g.section === sec && (counts.get(g.id) || 0) > 0);
+              if (!items.length) return null;
+              return (
+                <div key={sec} className="rise" style={stagger(2 + si)}>
+                  <h3 className="section-title">{sec}</h3>
+                  <div className="grouped glass">
+                    {items.map((g) => <GroupRow key={g.id} g={g} count={counts.get(g.id) || 0} onOpen={() => setSetup(g)} />)}
+                  </div>
+                </div>
+              );
+            })}
+            {filtered.length === 0 && <div className="empty"><Search size={34} /><p>No exams match “{query}”.</p></div>}
+          </>
+        )}
+
+        {tab === "sessions" && (
+          <>
+            <header className="large-title rise" style={stagger(0)}>
+              <p className="eyebrow">Your progress</p><h1>Sessions</h1>
+              <p className="subtitle">Saved on this device.</p>
+            </header>
+            {sessions.length === 0
+              ? <div className="empty rise" style={stagger(1)}><span className="empty-icon"><Clock3 size={30} /></span><p>No sessions yet.<br />Start one from the Library.</p>
+                  <button className="pill-btn dark" onClick={() => setTab("library")}><Play size={15} fill="currentColor" /> Browse exams</button></div>
+              : <div className="grouped glass rise" style={stagger(1)}>{sessions.map((s) => (
+                  <SessionRow key={s.id} s={s} onOpen={() => setActiveId(s.id)}
+                    onDelete={() => setSessions((p) => p.filter((x) => x.id !== s.id))} />
+                ))}</div>}
+          </>
+        )}
+
+        {tab === "more" && (
+          <>
+            <header className="large-title rise" style={stagger(0)}>
+              <p className="eyebrow">Settings</p><h1>More</h1>
+            </header>
+            <div className="grouped glass rise" style={stagger(1)}>
+              <button className="row" onClick={() => setDark(!dark)}>
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#071633,#0b3d91)" }}>{dark ? <Sun size={18} /> : <Moon size={18} />}</span>
+                <span className="row-main"><strong>Appearance</strong><small>{dark ? "Dark" : "Light"}</small></span>
+                <span className={`switch ${dark ? "on" : ""}`}><i /></span>
+              </button>
+              <div className="row static">
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#0b3d91,#2b7de0)" }}><GraduationCap size={18} /></span>
+                <span className="row-main"><strong>PICU Exams</strong><small>For education and exam preparation only — not medical advice.</small></span>
+              </div>
+              <button className="row" onClick={() => setInstallOpen(true)}>
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#071633,#c9a227)" }}><Smartphone size={18} /></span>
+                <span className="row-main"><strong>Install the app</strong><small>Add PICU Exams to your Home Screen.</small></span>
+                <ChevronRight size={17} className="chev" />
+              </button>
+              <div className="row static">
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#8a6d1c,#c9a227)" }}><Activity size={18} /></span>
+                <span className="row-main"><strong>Privacy</strong><small>No accounts, no tracking. Progress stays on your device.</small></span>
+              </div>
+            </div>
+            <p className="footnote rise" style={stagger(2)}>Suggestions or notes?<br /><a href="mailto:sajjad.alkadhem@gmail.com">sajjad.alkadhem@gmail.com</a></p>
+          </>
+        )}
+      </main>
+
+      <nav className="tabbar" aria-label="Main">
+        <span className="tab-pill" style={{ transform: `translateX(${tabIndex * 100}%)` }} />
+        {tabs.map(([id, Icon, label]) => (
+          <button key={id} className={tab === id ? "active" : ""} onClick={() => setTab(id)} aria-label={label}>
+            <Icon size={23} strokeWidth={tab === id ? 2.4 : 1.9} /><span>{label}</span>
+          </button>
+        ))}
+      </nav>
+
+      {setup && <SetupSheet group={setup} close={() => setSetup(null)} start={start} />}
+      {installOpen && <InstallSheet close={() => { localStorage.setItem("picu_exams_install_dismissed", "1"); setInstallOpen(false); }} />}
+    </div>
+  );
+}
+
+function GroupRow({ g, count, onOpen }: { g: ExamGroup; count: number; onOpen: () => void }) {
+  const m = sourceMeta(g.id);
+  return (
+    <button className="row" onClick={onOpen}>
+      <span className="row-icon" style={{ background: m.grad }}><m.Icon size={18} /></span>
+      <span className="row-main"><strong>{g.label}</strong><small>{g.description}</small></span>
+      <span className="count">{count.toLocaleString()}</span><ChevronRight size={17} className="chev" />
+    </button>
+  );
+}
+function SessionRow({ s, onOpen, onDelete }: { s: Session; onOpen: () => void; onDelete?: () => void }) {
+  const done = Object.keys(s.progress).length;
+  const m = sourceMeta(s.examId);
+  return (
+    <div className="row-wrap">
+      <button className="row grow" onClick={onOpen}>
+        <span className="row-icon" style={{ background: s.status === "completed" ? "linear-gradient(135deg,#a8841f,#e6c65c)" : m.grad }}>
+          {s.status === "completed" ? <Trophy size={18} /> : <Play size={18} fill="currentColor" />}
+        </span>
+        <span className="row-main">
+          <strong>{s.examLabel}</strong>
+          <small>{s.mode === "study" ? "Practice" : "Test"} · {done}/{s.questionIds.length} answered{s.status === "completed" ? " · Completed" : ""}</small>
+          <span className="mini-bar"><i style={{ width: `${pct(done, s.questionIds.length)}%` }} /></span>
+        </span>
+        <ChevronRight size={17} className="chev" />
+      </button>
+      {onDelete && <button className="delete" aria-label="Delete session" onClick={onDelete}><Trash2 size={18} /></button>}
+    </div>
+  );
+}
+
+
+function InstallSheet({ close }: { close: () => void }) {
+  const [closing, setClosing] = useState(false);
+  const [deferred, setDeferred] = useState<any>(null);
+  const ua = navigator.userAgent;
+  const isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const isAndroid = /Android/.test(ua);
+  useEffect(() => {
+    const h = (e: any) => { e.preventDefault(); setDeferred(e); };
+    window.addEventListener("beforeinstallprompt", h);
+    return () => window.removeEventListener("beforeinstallprompt", h);
+  }, []);
+  const dismiss = () => { setClosing(true); setTimeout(close, 260); };
+  const steps = isIOS
+    ? [
+        { icon: <Share size={19} />, title: "Tap Share", text: "In Safari, tap the Share button in the toolbar." },
+        { icon: <Plus size={19} />, title: "Add to Home Screen", text: "Scroll down and choose “Add to Home Screen”." },
+        { icon: <Check size={19} />, title: "Tap Add", text: "The gold E icon appears on your Home Screen — full-screen, offline." },
+      ]
+    : isAndroid
+    ? [
+        { icon: <MoreVertical size={19} />, title: "Open the browser menu", text: "In Chrome, tap the ⋮ menu at the top right." },
+        { icon: <Download size={19} />, title: "Install app", text: "Choose “Install app” or “Add to Home screen”." },
+        { icon: <Check size={19} />, title: "Confirm", text: "The gold E icon appears on your Home Screen — full-screen, offline." },
+      ]
+    : [
+        { icon: <Smartphone size={19} />, title: "Open on your phone", text: "Open this link in Safari (iPhone) or Chrome (Android)." },
+        { icon: <Share size={19} />, title: "Add to Home Screen", text: "iPhone: Share → Add to Home Screen. Android: menu → Install app." },
+        { icon: <Check size={19} />, title: "Done", text: "It opens full-screen from its own icon and works offline." },
+      ];
+  return (
+    <div className={`sheet-backdrop ${closing ? "closing" : ""}`} onClick={dismiss}>
+      <div className="sheet install-sheet" onClick={(e) => e.stopPropagation()}>
+        <div className="grabber" />
+        <img className="install-icon" src="./icons/icon-192.png" alt="PICU Exams icon" />
+        <h2>Install PICU Exams</h2>
+        <p className="subtitle install-sub">Keep it on your Home Screen — one tap, full-screen, works offline.</p>
+        <div className="install-steps">
+          {steps.map((st, i) => (
+            <div className="install-step rise" key={st.title} style={stagger(i)}>
+              <span className="install-step-icon">{st.icon}</span>
+              <span className="row-main"><strong>{i + 1}. {st.title}</strong><small>{st.text}</small></span>
+            </div>
+          ))}
+        </div>
+        {deferred && (
+          <button className="primary" onClick={async () => { deferred.prompt(); await deferred.userChoice; dismiss(); }}>
+            <Download size={17} /> Install now
+          </button>
+        )}
+        <button className={deferred ? "ghost" : "primary"} onClick={dismiss}>{deferred ? "Not now" : "Got it"}</button>
+      </div>
+    </div>
+  );
+}
+
+function SetupSheet({ group, close, start }: { group: ExamGroup; close: () => void; start: (g: ExamGroup, sub: string, m: Mode, r: boolean) => void }) {
+  const [mode, setMode] = useState<Mode>("study");
+  const [random, setRandom] = useState(false);
+  const [subCat, setSubCat] = useState("all");
+  const [closing, setClosing] = useState(false);
+  const subs = useMemo(() => {
+    if (!group.subCategoryPrefix) return [];
+    return [...new Set(allQuestions.filter(group.match).map((q) => q.category))].sort();
+  }, [group]);
+  const count = allQuestions.filter(group.match).filter((q) => subCat === "all" || q.category === subCat).length;
+  const m = sourceMeta(group.id);
+  const dismiss = () => { setClosing(true); setTimeout(close, 260); };
+  return (
+    <div className={`sheet-backdrop ${closing ? "closing" : ""}`} onClick={dismiss}>
+      <div className="sheet" onClick={(e) => e.stopPropagation()}>
+        <div className="grabber" />
+        <div className="sheet-head">
+          <span className="sheet-icon" style={{ background: m.grad }}><m.Icon size={26} /></span>
+          <div><h2>{group.label}</h2><p className="subtitle">{group.description}</p></div>
+        </div>
+        <div className="segmented">
+          <span className="seg-pill" style={{ transform: mode === "test" ? "translateX(100%)" : "none" }} />
+          <button className={mode === "study" ? "active" : ""} onClick={() => setMode("study")}>Practice</button>
+          <button className={mode === "test" ? "active" : ""} onClick={() => setMode("test")}>Test</button>
+        </div>
+        <p className="hint" key={mode}>{mode === "study" ? "See the explanation after each answer." : "Answer first, review explanations as you go."}</p>
+        <button className="toggle-row" onClick={() => setRandom(!random)}>
+          <span><Shuffle size={18} /> Shuffle questions</span>
+          <span className={`switch ${random ? "on" : ""}`}><i /></span>
+        </button>
+        {subs.length > 1 && (
+          <div className="chips">
+            <button className={subCat === "all" ? "active" : ""} onClick={() => setSubCat("all")}>All</button>
+            {subs.map((s) => <button key={s} className={subCat === s ? "active" : ""} onClick={() => setSubCat(s)}>{s.replace(group.subCategoryPrefix!, "").replace(/^[\s\-–:]+/, "") || s}</button>)}
+          </div>
+        )}
+        <button className="primary" disabled={!count} onClick={() => start(group, subCat, mode, random)}>
+          <Play size={17} fill="currentColor" /> Start · {count.toLocaleString()} questions
+        </button>
+        <button className="ghost" onClick={dismiss}>Cancel</button>
+      </div>
+    </div>
+  );
+}
+
+function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<Session>) => void; close: () => void }) {
+  const questions = session.questionIds.map((id) => byId.get(id)).filter(Boolean) as Question[];
+  const [index, setIndex] = useState(Math.min(session.currentIndex, Math.max(questions.length - 1, 0)));
+  const [selected, setSelected] = useState<string | null>(null);
+  const [revealed, setRevealed] = useState(false);
+  const [summary, setSummary] = useState(session.status === "completed");
+  const [showGrid, setShowGrid] = useState(false);
+  const [dir, setDir] = useState(1);
+  const q = questions[index];
+
+  useEffect(() => {
+    const saved = q ? session.progress[q.id] : undefined;
+    setSelected(saved?.selected || null); setRevealed(!!saved);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [index]);
+
+  if (!q) return <div className="app"><main className="screen"><div className="empty">No questions in this session.</div></main></div>;
+
+  const done = Object.keys(session.progress).length;
+  const correct = Object.values(session.progress).filter((p) => p.state === "correct").length;
+  const marked = session.marked.includes(q.id);
+
+  const record = (sel: string, state: AnswerState) =>
+    patch({ progress: { ...session.progress, [q.id]: { selected: sel, state } } });
+  const submit = () => {
+    if (!selected) return;
+    record(selected, q.correctAnswer ? (selected === q.correctAnswer ? "correct" : "incorrect") : "unkeyed");
+    setRevealed(true);
+  };
+  const reveal = () => {
+    if (q.correctAnswer) { setSelected(q.correctAnswer); record(q.correctAnswer, "revealed"); }
+    else record(selected || "", "unkeyed");
+    setRevealed(true);
+  };
+  const go = (i: number) => { setDir(i >= index ? 1 : -1); setIndex(i); patch({ currentIndex: i }); setShowGrid(false); };
+  const next = () => {
+    if (index + 1 >= questions.length) { patch({ status: "completed", currentIndex: index }); setSummary(true); }
+    else go(index + 1);
+  };
+
+  if (summary) {
+    const wrong = Object.values(session.progress).filter((p) => p.state === "incorrect").length;
+    const score = pct(correct, correct + wrong);
+    return (
+      <div className="app">
+        <div className="aurora" aria-hidden><i className="blob b1" /><i className="blob b2" /><i className="blob b3" /></div>
+        <main className="screen summary">
+          <div className="trophy rise"><Trophy size={42} /></div>
+          <h1 className="rise" style={stagger(1)}>Session complete</h1>
+          <p className="subtitle rise" style={stagger(2)}>{session.examLabel}</p>
+          <div className="summary-ring rise" style={stagger(3)}>
+            <Ring value={score} size={190} stroke={16}>
+              <strong className="big"><CountUp value={score} suffix="%" /></strong><small>Score</small>
+            </Ring>
+          </div>
+          <div className="stat-grid">
+            {[
+              { icon: <Check size={19} />, v: correct, label: "Correct", tint: "#c9a227" },
+              { icon: <X size={19} />, v: wrong, label: "Incorrect", tint: "#b04a44" },
+              { icon: <ListChecks size={19} />, v: done, label: "Answered", tint: "#0b3d91" },
+            ].map((s, i) => (
+              <div className="stat glass rise" key={s.label} style={stagger(4 + i)}>
+                <span className="stat-icon" style={{ background: s.tint }}>{s.icon}</span>
+                <strong><CountUp value={s.v} /></strong><small>{s.label}</small>
+              </div>
+            ))}
+          </div>
+          <button className="primary rise" style={stagger(7)} onClick={() => { patch({ progress: {}, currentIndex: 0, status: "active" }); setSummary(false); setIndex(0); }}>
+            <RotateCcw size={17} /> Restart session
+          </button>
+          <button className="ghost rise" style={stagger(8)} onClick={close}>Done</button>
+        </main>
+      </div>
+    );
+  }
+
+  const figures: QuestionFigure[] = [
+    ...(q.visuals?.question || []),
+    ...(q.images || []).map((src, i) => ({ src, label: `Figure ${i + 1}`, caption: "" })),
+  ];
+  const explanationFigures = q.visuals?.explanation || [];
+  const clinical = q.clinicalData?.length ? q.clinicalData : (inlineClinicalData as any)[q.id] || [];
+  const wasCorrect = revealed && selected === q.correctAnswer;
+
+  return (
+    <div className="app quiz">
+      <header className="quiz-nav glass-bar">
+        <button className="icon-btn" onClick={close} aria-label="Close"><X size={19} /></button>
+        <button className="quiz-title" onClick={() => setShowGrid(true)}>
+          <strong>{session.examLabel}</strong><small>{index + 1} of {questions.length} · {done} answered</small>
+        </button>
+        <button className={`icon-btn ${marked ? "marked" : ""}`} aria-label="Mark question"
+          onClick={() => patch({ marked: marked ? session.marked.filter((id) => id !== q.id) : [...session.marked, q.id] })}>
+          <Bookmark size={19} fill={marked ? "currentColor" : "none"} />
+        </button>
+      </header>
+      <div className="progress"><i style={{ width: `${pct(index + 1, questions.length)}%` }} /></div>
+
+      <main className="screen quiz-screen">
+        <div key={q.id} className={dir >= 0 ? "q-enter" : "q-enter back"}>
+          <p className="eyebrow">{q.category}{q.source ? ` · ${q.source}` : ""}</p>
+          <h2 className="q-title">{q.title}</h2>
+          <p className="scenario">{q.displayScenario || q.scenario}</p>
+          {clinical.map((b: ClinicalDataBlock, i: number) => <DataTable key={i} block={b} />)}
+          <Figures figures={figures} />
+          {!Object.keys(q.choices).length && <p className="hint">As recalled — options were not fully recorded for this item. Think of your answer, then reveal.</p>}
+
+          <div className="choices">
+            {Object.entries(q.choices).map(([letter, text], i) => {
+              const isCorrect = revealed && q.correctAnswer === letter;
+              const isWrong = revealed && selected === letter && q.correctAnswer && q.correctAnswer !== letter;
+              return (
+                <button key={letter} disabled={revealed} style={stagger(i)}
+                  className={`choice glass ${selected === letter ? "selected" : ""} ${isCorrect ? "correct" : ""} ${isWrong ? "wrong shake" : ""} ${revealed && !isCorrect && !isWrong ? "dim" : ""}`}
+                  onClick={() => setSelected(letter)}>
+                  <span className="letter">{isCorrect ? <Check size={16} strokeWidth={3} /> : isWrong ? <X size={16} strokeWidth={3} /> : letter}</span>
+                  <span className="choice-text">{text}</span>
+                </button>
+              );
+            })}
+          </div>
+
+          {revealed && (
+            <section className={`explanation glass ${wasCorrect ? "good" : ""}`}>
+              <div className="exp-head">
+                <span className="exp-badge">{wasCorrect ? <Check size={18} strokeWidth={3} /> : <Sparkles size={18} />}</span>
+                <h3>{q.correctAnswerText ? `${q.correctAnswer ? `Answer ${q.correctAnswer} — ` : "Exam answer: "}${q.correctAnswerText}` : "No answer marked in the recall"}</h3>
+              </div>
+              {q.explanation && <p>{q.explanation}</p>}
+              {(q.explanationData || []).map((b, i) => <DataTable key={i} block={b} />)}
+              <Figures figures={explanationFigures} />
+              {!!q.references?.length && <><h4>References</h4><ul>{q.references.map((r, i) => <li key={i}>{r}</li>)}</ul></>}
+              {!!q.sourceNotes?.length && <><h4>Source notes</h4><ul>{q.sourceNotes.map((r, i) => <li key={i}>{r}</li>)}</ul></>}
+            </section>
+          )}
+        </div>
+      </main>
+
+      <footer className="quiz-footer">
+        <button className="icon-btn glass" disabled={index === 0} onClick={() => go(index - 1)} aria-label="Previous"><ChevronLeft size={22} /></button>
+        {!revealed ? (
+          <>
+            {Object.keys(q.choices).length ? (<>
+            <button className="secondary glass" onClick={reveal}>Reveal</button>
+            <button className="primary grow" disabled={!selected} onClick={submit}>Check answer</button></>)
+            : <button className="primary grow" onClick={reveal}>Reveal exam answer</button>}
+          </>
+        ) : (
+          <button className="primary grow pop" onClick={next}>{index + 1 >= questions.length ? "Finish" : "Next question"} <ChevronRight size={18} /></button>
+        )}
+      </footer>
+
+      {showGrid && (
+        <div className="sheet-backdrop" onClick={() => setShowGrid(false)}>
+          <div className="sheet tall" onClick={(e) => e.stopPropagation()}>
+            <div className="grabber" /><h2>Questions</h2>
+            <p className="subtitle">{done} of {questions.length} answered</p>
+            <div className="grid-nums">
+              {questions.map((qq, i) => {
+                const p = session.progress[qq.id];
+                return <button key={qq.id} style={stagger(Math.min(i, 24))} className={`${i === index ? "current" : ""} ${p?.state || ""} ${session.marked.includes(qq.id) ? "marked" : ""}`} onClick={() => go(i)}>{i + 1}</button>;
+              })}
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function Figures({ figures }: { figures: QuestionFigure[] }) {
+  if (!figures.length) return null;
+  return (
+    <div className="figures">
+      {figures.map((f, i) => (
+        <figure key={i} className="glass"><img src={asset(f.src)} alt={f.label} loading="lazy" />
+          {(f.label || f.caption) && <figcaption>{f.label}{f.caption ? ` — ${f.caption}` : ""}</figcaption>}
+        </figure>
+      ))}
+    </div>
+  );
+}
+function DataTable({ block }: { block: ClinicalDataBlock }) {
+  return (
+    <div className="data-table glass">
+      <h4>{block.title}</h4>
+      <div className="table-scroll"><table>
+        {block.columns && <thead><tr>{block.columns.map((c, i) => <th key={i}>{c}</th>)}</tr></thead>}
+        <tbody>{block.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}>{c}</td>)}</tr>)}</tbody>
+      </table></div>
+    </div>
+  );
+}

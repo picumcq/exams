@@ -1,0 +1,137 @@
+[
+ {
+  "exam": "PICU Final 2025",
+  "questions": 80,
+  "withOptions": 0,
+  "noOptions": 80,
+  "noAnswer": 3,
+  "missingStem": 0,
+  "images": 80
+ },
+ {
+  "exam": "PICU Promotion 2025",
+  "questions": 103,
+  "withOptions": 70,
+  "noOptions": 33,
+  "noAnswer": 2,
+  "missingStem": 0,
+  "images": 103
+ },
+ {
+  "exam": "PICU Promotion 2018",
+  "questions": 39,
+  "withOptions": 12,
+  "noOptions": 27,
+  "noAnswer": 13,
+  "missingStem": 0,
+  "images": 39
+ },
+ {
+  "exam": "PICU Final 2018",
+  "questions": 86,
+  "withOptions": 1,
+  "noOptions": 85,
+  "noAnswer": 25,
+  "missingStem": 0,
+  "images": 86
+ },
+ {
+  "exam": "PICU Final 2024",
+  "questions": 139,
+  "withOptions": 59,
+  "noOptions": 80,
+  "noAnswer": 0,
+  "missingStem": 0,
+  "images": 216
+ },
+ {
+  "exam": "PICU Promotion 2026",
+  "questions": 100,
+  "withOptions": 27,
+  "noOptions": 73,
+  "noAnswer": 18,
+  "missingStem": 0,
+  "images": 105
+ },
+ {
+  "exam": "PICU Final 2026",
+  "questions": 119,
+  "withOptions": 96,
+  "noOptions": 23,
+  "noAnswer": 2,
+  "missingStem": 3,
+  "images": 5
+ },
+ {
+  "exam": "PICU Promotion 2022",
+  "questions": 105,
+  "withOptions": 46,
+  "noOptions": 59,
+  "noAnswer": 15,
+  "missingStem": 0,
+  "images": 104
+ },
+ {
+  "exam": "PICU Final 2017",
+  "questions": 69,
+  "withOptions": 0,
+  "noOptions": 69,
+  "noAnswer": 35,
+  "missingStem": 0,
+  "images": 69
+ },
+ {
+  "exam": "PICU Promotion 2019",
+  "questions": 90,
+  "withOptions": 19,
+  "noOptions": 71,
+  "noAnswer": 26,
+  "missingStem": 0,
+  "images": 90
+ },
+ {
+  "exam": "PICU Final 2023",
+  "questions": 137,
+  "withOptions": 63,
+  "noOptions": 74,
+  "noAnswer": 0,
+  "missingStem": 0,
+  "images": 115
+ },
+ {
+  "exam": "PICU Final 2021",
+  "questions": 100,
+  "withOptions": 37,
+  "noOptions": 63,
+  "noAnswer": 3,
+  "missingStem": 1,
+  "images": 100
+ },
+ {
+  "exam": "PICU Final 2022",
+  "questions": 96,
+  "withOptions": 60,
+  "noOptions": 36,
+  "noAnswer": 2,
+  "missingStem": 0,
+  "images": 5
+ },
+ {
+  "exam": "PICU Final 2020",
+  "questions": 93,
+  "withOptions": 11,
+  "noOptions": 82,
+  "noAnswer": 13,
+  "missingStem": 0,
+  "images": 93
+ },
+ {
+  "exam": "PICU Promotion 2021",
+  "questions": 98,
+  "withOptions": 18,
+  "noOptions": 80,
+  "noAnswer": 16,
+  "missingStem": 0,
+  "images": 98
+ }
+]
