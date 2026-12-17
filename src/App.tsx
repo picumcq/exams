@@ -473,6 +473,23 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
     else go(index + 1);
   };
 
+
+  useEffect(() => {
+    const h = (e: KeyboardEvent) => {
+      if (showGrid || summary || e.metaKey || e.ctrlKey || e.altKey) return;
+      const letters = Object.keys(q.choices);
+      const k = e.key.toLowerCase();
+      if (!revealed && letters.includes(k.toUpperCase())) setSelected(k.toUpperCase());
+      else if (!revealed && /^[1-9]$/.test(k) && letters[+k - 1]) setSelected(letters[+k - 1]);
+      else if (e.key === "Enter") { e.preventDefault(); revealed ? next() : submit(); }
+      else if (e.key === "ArrowRight" && revealed) next();
+      else if (e.key === "ArrowLeft" && index > 0) go(index - 1);
+      else if (k === "r" && !revealed) reveal();
+    };
+    window.addEventListener("keydown", h);
+    return () => window.removeEventListener("keydown", h);
+  });
+
   if (summary) {
     const wrong = Object.values(session.progress).filter((p) => p.state === "incorrect").length;
     const score = pct(correct, correct + wrong);
@@ -572,6 +589,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
       </main>
 
       <footer className="quiz-footer">
+        <span className="kbd-hint">A–E select · Enter check / next · ← → navigate</span>
         <button className="icon-btn glass" disabled={index === 0} onClick={() => go(index - 1)} aria-label="Previous"><ChevronLeft size={22} /></button>
         {!revealed ? (
           <>
