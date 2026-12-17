@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Activity, BookOpen, Bookmark, Brain, Check, ChevronLeft, ChevronRight, Clock3,
   Flame, GraduationCap, HeartPulse, Home, Layers, Library, ListChecks, Moon, Play,
-  Download, MoreVertical, Plus, RotateCcw, Search, Share, Shuffle, Smartphone, Sparkles, Stethoscope, Sun, Target, Trash2, Trophy, X, Zap,
+  Crown, Download, MoreVertical, Plus, RotateCcw, Search, Share, Shuffle, Smartphone, Sparkles, Stethoscope, Sun, Target, Trash2, Trophy, X, Zap,
 } from "lucide-react";
 import { questions as allQuestions } from "@/data/questions";
 import { inlineClinicalData } from "@/lib/inline-clinical-data";
@@ -38,6 +38,8 @@ const PALETTES: [string, string][] = [
 ];
 const ICONS = [HeartPulse, Brain, Stethoscope, Activity, Zap, GraduationCap, Layers, Sparkles, BookOpen, Target];
 function sourceMeta(id: string) {
+  if (id === "master-2017-2026")
+    return { grad: "linear-gradient(135deg, #071633, #8a6d1c 55%, #c9a227)", a: "#071633", b: "#c9a227", Icon: Crown };
   let h = 0; for (const c of id) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   const [a, b] = PALETTES[h % PALETTES.length];
   return { grad: `linear-gradient(135deg, ${a}, ${b})`, a, b, Icon: ICONS[h % ICONS.length] };
@@ -138,7 +140,7 @@ export default function App() {
   const sections = [...new Set(examGroups.map((g) => g.section))];
   const filtered = examGroups.filter((g) => (g.label + g.description).toLowerCase().includes(query.toLowerCase()));
   const today = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
-  const featured = ["final-2026", "promotion-2026", "final-2025", "study-all"]
+  const featured = ["master-2017-2026", "final-2026", "promotion-2026", "final-2025"]
     .map((id) => examGroups.find((x) => x.id === id)!).filter(Boolean);
   const continueSessions = sessions.filter((s) => s.status === "active").slice(0, 3);
   const tabs = [["today", Home, "Today"], ["library", Library, "Library"], ["sessions", Clock3, "Sessions"], ["more", BookOpen, "More"]] as const;
@@ -153,7 +155,7 @@ export default function App() {
             <header className="hero rise" style={stagger(0)}>
               <p className="eyebrow">{today}</p>
               <h1>Old exams.<br /><span className="grad-text">Real questions.</span></h1>
-              <p className="subtitle">PICU Final & Promotion · {allQuestions.length.toLocaleString()} recalled questions · offline</p>
+              <p className="subtitle">PICU Final & Promotion · Master 2017–2026 · offline</p>
             </header>
 
             <section className="hero-card rise" style={stagger(1)}>
@@ -216,7 +218,7 @@ export default function App() {
           <>
             <header className="large-title rise" style={stagger(0)}>
               <p className="eyebrow">Final & Promotion</p><h1>Library</h1>
-              <p className="subtitle">Choose an exam year to review.</p>
+              <p className="subtitle">Start with the Master file, or choose an exam year.</p>
             </header>
             <label className="search glass rise" style={stagger(1)}>
               <Search size={18} />

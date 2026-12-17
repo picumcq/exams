@@ -1,4 +1,4 @@
-const CACHE = "picu-exams-v1";
+const CACHE = "picu-exams-v2";
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png"])).then(() => self.skipWaiting()));
 });

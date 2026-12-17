@@ -133,5 +133,14 @@
   "noAnswer": 16,
   "missingStem": 0,
   "images": 98
+ },
+ {
+  "exam": "Master 2017–2026",
+  "questions": 823,
+  "withOptions": 256,
+  "noOptions": 567,
+  "noAnswer": 103,
+  "missingStem": 2,
+  "images": 1335
  }
 ]
