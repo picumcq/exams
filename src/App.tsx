@@ -140,7 +140,8 @@ export default function App() {
   const sections = [...new Set(examGroups.map((g) => g.section))];
   const filtered = examGroups.filter((g) => (g.label + g.description).toLowerCase().includes(query.toLowerCase()));
   const today = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
-  const featured = ["master-2017-2026", "final-2026", "promotion-2026", "final-2025"]
+  const masterGroup = examGroups.find((x) => x.id === "master-2017-2026")!;
+  const featured = ["final-2026", "promotion-2026", "final-2025", "promotion-2025"]
     .map((id) => examGroups.find((x) => x.id === id)!).filter(Boolean);
   const continueSessions = sessions.filter((s) => s.status === "active").slice(0, 3);
   const tabs = [["today", Home, "Today"], ["library", Library, "Library"], ["sessions", Clock3, "Sessions"], ["more", BookOpen, "More"]] as const;
@@ -196,8 +197,20 @@ export default function App() {
               </>
             )}
 
-            <h3 className="section-title rise" style={stagger(7)}>Featured exams</h3>
-            <div className="featured-scroll rise" style={stagger(8)}>
+            <h3 className="section-title rise" style={stagger(7)}>Master</h3>
+            <button className="master-card rise" style={{ ...stagger(8), background: sourceMeta(masterGroup.id).grad }}
+              onClick={() => setSetup(masterGroup)}>
+              <span className="feature-glow" />
+              <span className="master-icon"><Crown size={30} /></span>
+              <span className="master-copy">
+                <strong>Master 2017–2026 · {(counts.get(masterGroup.id) || 0).toLocaleString()} questions</strong>
+                <small>{masterGroup.description}</small>
+              </span>
+              <span className="master-go">Start <ChevronRight size={16} /></span>
+            </button>
+
+            <h3 className="section-title rise" style={stagger(9)}>Featured exams</h3>
+            <div className="featured-scroll rise" style={stagger(10)}>
               {featured.map((g) => {
                 const m = sourceMeta(g.id);
                 return (

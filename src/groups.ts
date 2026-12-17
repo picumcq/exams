@@ -8,7 +8,7 @@ const promos = [2026,2025,2022,2021,2019,2018];
 export const examGroups: ExamGroup[] = [
   { id: "master-2017-2026", label: "Master 2017–2026",
     description: "All old MCQs in one file — every repeat merged, asked once",
-    section: "Master Collection",
+    section: "Master",
     match: (q: Question) => q.category === "Master 2017–2026" },
   ...finals.map((y) => ({
     id: `final-${y}`, label: `PICU Final ${y}`,
