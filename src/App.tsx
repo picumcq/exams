@@ -725,8 +725,13 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
 
       <main className="screen quiz-screen">
         <div key={q.id} className={dir >= 0 ? "q-enter" : "q-enter back"}>
-          <p className="eyebrow">{q.category}{q.source ? ` · ${q.source}` : ""}</p>
-          <h2 className="q-title">{q.title}</h2>
+          <div className="q-head">
+            <span className="q-chip">Question {(q.title.match(/\bQ\s?(\d+)\b/i)?.[1]) || index + 1}</span>
+            {(() => { const norm = (t?: string) => (t || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+              const label = norm(session.examLabel);
+              const meta = [q.category, q.source].filter((t, i, a) => t && norm(t) !== label && !label.includes(norm(t)) && a.findIndex((x) => norm(x) === norm(t)) === i);
+              return meta.length ? <span className="q-meta">{meta.join(" · ")}</span> : null; })()}
+          </div>
           <p className="scenario">{q.displayScenario || q.scenario}</p>
           {clinical.map((b: ClinicalDataBlock, i: number) => <DataTable key={i} block={b} />)}
           <Figures figures={figures} />
