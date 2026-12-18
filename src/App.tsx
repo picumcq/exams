@@ -309,7 +309,6 @@ export default function App() {
                 <span className="row-main"><strong>Privacy</strong><small>No accounts, no tracking. Progress stays on your device.</small></span>
               </div>
             </div>
-            <p className="footnote rise" style={stagger(2)}>Suggestions or notes?<br /><a href="mailto:sajjad.alkadhem@gmail.com">sajjad.alkadhem@gmail.com</a></p>
           </>
         )}
       </main>
