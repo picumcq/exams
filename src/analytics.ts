@@ -9,7 +9,7 @@ function refBucket(){try{const u=new URLSearchParams(location.search).get("utm_s
 function cityBucket(c){const s=(c||"").toLowerCase();if(s.includes("riyadh"))return"riyadh";if(s.includes("jeddah")||s.includes("jiddah"))return"jeddah";if(s.includes("mecca")||s.includes("makkah"))return"makkah";if(s.includes("medina")||s.includes("madinah"))return"madinah";if(s.includes("dammam"))return"dammam";if(s.includes("khobar"))return"khobar";if(s.includes("hofuf")||s.includes("hufuf")||s.includes("ahsa")||s.includes("hasa"))return"hofuf";return"other"}
 export function trackVisit(){
  try{
-  if(location.hostname==="localhost"||location.search.includes("stats"))return;
+  if(location.hostname==="localhost"||/[?&#]stats\b/.test(location.search+location.hash))return;
   if(sessionStorage.getItem("sj_visit"))return;sessionStorage.setItem("sj_visit","1");
   hit("visits");hit("day-"+new Date().toISOString().slice(0,10));hit("ref-"+refBucket());
   if(!localStorage.getItem("sj_visitor")){localStorage.setItem("sj_visitor","1");hit("uniques")}

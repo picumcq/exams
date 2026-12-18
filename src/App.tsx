@@ -8,6 +8,7 @@ import { questions as allQuestions } from "@/data/questions";
 import { inlineClinicalData } from "@/lib/inline-clinical-data";
 import type { ClinicalDataBlock, Question, QuestionFigure } from "@/types/question";
 import { examGroups, type ExamGroup } from "./groups";
+import StatsView from "./StatsView";
 
 type Mode = "study" | "test";
 type Tab = "today" | "library" | "sessions" | "more";
@@ -87,7 +88,13 @@ const stagger = (i: number) => ({ animationDelay: `${Math.min(i * 70, 560)}ms` }
 
 export default function App() {
   const [tab, setTab] = useState<Tab>("today");
-  const [statsOpen, setStatsOpen] = useState(() => location.search.includes("stats"));
+  const [statsOpen, setStatsOpen] = useState(() => /[?&#]stats\b/.test(location.search + location.hash));
+  useEffect(() => {
+    const check = () => { if (/[?&#]stats\b/.test(location.search + location.hash)) setStatsOpen(true); };
+    check();
+    window.addEventListener("hashchange", check);
+    return () => window.removeEventListener("hashchange", check);
+  }, []);
   const [sessions, setSessions] = useState<Session[]>(loadSessions);
   const [activeId, setActiveId] = useState<string | null>(null);
   const [setup, setSetup] = useState<ExamGroup | null>(null);
@@ -147,6 +154,7 @@ export default function App() {
     setSessions((prev) => [s, ...prev]); setSearchOpen(false); setActiveId(s.id);
   };
 
+  if (statsOpen) return <StatsView close={() => setStatsOpen(false)} />;
   if (active) return <Quiz session={active} patch={(p) => patch(active.id, p)} close={() => setActiveId(null)} />;
 
   const sections = [...new Set(examGroups.map((g) => g.section))];
