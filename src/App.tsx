@@ -332,6 +332,30 @@ export default function App() {
 }
 
 
+
+/* Strip any leading source/category metadata line embedded in scenario text
+   (e.g. "PREP 2026 - BLOCK 1 · PREP 2026 — ICU BLOCK 1"), never real stem. */
+function cleanScenario(raw?: string): string {
+  let s = (raw || "").trim();
+  for (let i = 0; i < 3; i++) {
+    const m = s.match(/^([^\n]{8,180}?)(?:\n+|\s{2,})([\s\S]+)$/);
+    // inline form: "<META> · <META> A 6-month-old ..." on one line
+    const inline = s.match(/^([A-Z][A-Z0-9 ,\-\u2014\u2013/&()]{8,140}?\u00b7\s*[A-Z][A-Z0-9 ,\-\u2014\u2013/&()]{4,140}?)\s+(?=(?:A|An|The)\s+\d)/);
+    if (inline && /(PREP|PICU|BLOCK|SOURCE|QUESTION|FINAL|PROMOTION|MASTER|PDF)/.test(inline[1])) {
+      const rest = s.slice(inline[0].length).trim();
+      if (rest.length > 40) { s = rest; continue; }
+    }
+    if (!m) break;
+    const head = m[1].trim(), rest = m[2].trim();
+    const letters = head.replace(/[^A-Za-z]/g, "");
+    const upperRatio = letters ? (head.replace(/[^A-Z]/g, "").length / letters.length) : 0;
+    const isMeta = upperRatio > 0.85 && /(\u00b7|SOURCE|PDF PAGES|QUESTION\s*\d|BLOCK\s*\d|PREP|PICU|FINAL|PROMOTION|MASTER)/.test(head);
+    if (isMeta && rest.length > 40) { s = rest; continue; }
+    break;
+  }
+  return s;
+}
+
 /* ---------- global search ---------- */
 const searchGroups = examGroups.filter((g) => g.section !== "Collections");
 const questionHome = new Map<number, { group: ExamGroup; num: number }>();
@@ -728,7 +752,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
           <div className="q-head">
             <span className="q-chip">Question {(q.title.match(/\bQ\s?(\d+)\b/i)?.[1]) || index + 1}</span>
           </div>
-          <p className="scenario">{q.displayScenario || q.scenario}</p>
+          <p className="scenario">{cleanScenario(q.displayScenario || q.scenario)}</p>
           {clinical.map((b: ClinicalDataBlock, i: number) => <DataTable key={i} block={b} />)}
           <Figures figures={figures} />
           {!Object.keys(q.choices).length && <p className="hint">As recalled — options were not fully recorded for this item. Think of your answer, then reveal.</p>}
@@ -805,7 +829,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
             <div className="drawer-list" ref={listRef}>
               {questions.map((qq, i) => {
                 const p = session.progress[qq.id];
-                const stem = (qq.displayScenario || qq.scenario || qq.title || "").replace(/\s+/g, " ").trim();
+                const stem = (cleanScenario(qq.displayScenario || qq.scenario) || qq.title || "").replace(/\s+/g, " ").trim();
                 const q2 = listQuery.trim().toLowerCase();
                 if (q2 && String(i + 1) !== q2 && !stem.toLowerCase().includes(q2) && !(qq.title || "").toLowerCase().includes(q2)) return null;
                 const status = p?.state || "";
@@ -821,7 +845,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
                 );
               })}
               {listQuery && !questions.some((qq, i) => {
-                const stem = (qq.displayScenario || qq.scenario || qq.title || "").toLowerCase();
+                const stem = (cleanScenario(qq.displayScenario || qq.scenario) || qq.title || "").toLowerCase();
                 const q2 = listQuery.trim().toLowerCase();
                 return String(i + 1) === q2 || stem.includes(q2) || (qq.title || "").toLowerCase().includes(q2);
               }) && <p className="drawer-empty">No question matches “{listQuery}”.</p>}
