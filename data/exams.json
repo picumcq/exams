@@ -7240,9 +7240,9 @@
    "C": "50",
    "D": "55"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "40",
-  "explanation": "BTF 2019: keep CPP at least 40 mm Hg",
+  "correctAnswer": "C",
+  "correctAnswerText": "50",
+  "explanation": "Exam answer: C. 50\n\nBTF 2019: keep CPP at least 40 mm Hg; target 50 mm Hg for a 4-year-old.",
   "references": [
    "BTF pediatric TBI guidelines 2019"
   ],
@@ -35407,9 +35407,9 @@
    "C": "55",
    "D": "60"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "45",
-  "explanation": "Exam answer: A. 45",
+  "correctAnswer": "B",
+  "correctAnswerText": "50",
+  "explanation": "Exam answer: B. 50",
   "references": [
    "Kochanek PM et al. BTF pediatric severe TBI guidelines 2019"
   ],
@@ -40906,9 +40906,9 @@
    "C": "50",
    "D": "55"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "40",
-  "explanation": "Exam answer: A. 40\n\nBTF 2019: keep CPP at least 40 mm Hg\n\nKey point: Both 40 and 50 lie within the guideline range.\n\nCalculation:\nCPP = MAP − ICP\nICP 20 → MAP ≥ 60–70 for CPP 40–50",
+  "correctAnswer": "C",
+  "correctAnswerText": "50",
+  "explanation": "Exam answer: C. 50\n\nBTF 2019: keep CPP at least 40 mm Hg; target 50 mm Hg for a 4-year-old.\n\nKey point: BTF threshold range is 40–50 mm Hg, with 50 the target here.\n\nCalculation:\nCPP = MAP − ICP\nICP 20 → MAP ≥ 70 for CPP 50",
   "references": [
    "Rogers 5e, PDF p. 1889  ·  BTF pediatric TBI guidelines 2019\n“The 2012 Brain Trauma Foundation guidelines document concludes the following Level III recommendation: a minimum CPP of 40 mm Hg may be considered in children with TBI; and a CPP threshold of 40-50 mm …”"
   ],
