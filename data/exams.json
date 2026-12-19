@@ -74427,9 +74427,9 @@
    "C": "Hydrochlorothiazide",
    "D": "Furosemide (Lasix)"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Sodium nitroprusside — best of the recalled options",
-  "explanation": "Exam answer: Sodium nitroprusside — best of the recalled options\n\nHypertensive emergency with encephalopathy and AKI requires a titratable IV infusion with controlled MAP reduction (≤25% in first hours). Among the options nitroprusside fits; in practice nicardipine/labetalol are preferred and nitroprusside needs caution in renal failure (cyanide). ⚠ Bank disagreement: Bank match key is 'esmolol'; esmolol alone is not standard for hypertensive emergency with AKI/encephalopathy — flagged for review.",
+  "correctAnswer": "A",
+  "correctAnswerText": "Esmolol to decrease rate and improve diastolic filling",
+  "explanation": "Exam answer: Esmolol to decrease rate and improve diastolic filling\n\nHypertensive emergency with tachycardia, AKI and encephalopathy features (headache, sleepiness). Esmolol is a short-acting, titratable beta-blocker: it reduces heart rate, improves diastolic filling and coronary perfusion, and allows controlled blood-pressure reduction. Avoid sodium nitroprusside with renal failure (cyanide toxicity risk) and raised intracranial pressure concern; hydrochlorothiazide is ineffective in AKI, and furosemide is not the primary intervention.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — hypertensive emergency (chapter-level)."
   ],
@@ -76079,9 +76079,9 @@
    "C": "Hydrochlorothiazide",
    "D": "Furosemide (Lasix)"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Sodium nitroprusside — best of the recalled options",
-  "explanation": "Exam answer: Sodium nitroprusside — best of the recalled options\n\nHypertensive emergency with encephalopathy and AKI requires a titratable IV infusion with controlled MAP reduction (≤25% in first hours). Among the options nitroprusside fits; in practice nicardipine/labetalol are preferred and nitroprusside needs caution in renal failure (cyanide). ⚠ Bank disagreement: Bank match key is 'esmolol'; esmolol alone is not standard for hypertensive emergency with AKI/encephalopathy — flagged for review.",
+  "correctAnswer": "A",
+  "correctAnswerText": "Esmolol to decrease rate and improve diastolic filling",
+  "explanation": "Exam answer: Esmolol to decrease rate and improve diastolic filling\n\nHypertensive emergency with tachycardia, AKI and encephalopathy features (headache, sleepiness). Esmolol is a short-acting, titratable beta-blocker: it reduces heart rate, improves diastolic filling and coronary perfusion, and allows controlled blood-pressure reduction. Avoid sodium nitroprusside with renal failure (cyanide toxicity risk) and raised intracranial pressure concern; hydrochlorothiazide is ineffective in AKI, and furosemide is not the primary intervention.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — hypertensive emergency (chapter-level)."
   ],
