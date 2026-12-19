@@ -782,6 +782,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
             <span className="q-chip">Question {(q.title.match(/\bQ\s?(\d+)\b/i)?.[1]) || index + 1}</span>
           </div>
           <p className="scenario">{cleanScenario(q.displayScenario || q.scenario)}</p>
+          {!!q.appearedIn?.length && <p className="appeared-in">Appeared in: {q.appearedIn.join(" · ")}</p>}
           {clinical.map((b: ClinicalDataBlock, i: number) => <DataTable key={i} block={b} />)}
           <Figures figures={figures} />
           {!Object.keys(q.choices).length && <p className="hint">As recalled — options were not fully recorded for this item. Think of your answer, then reveal.</p>}

@@ -26,6 +26,7 @@ export interface Question {
   explanation: string | null;
   references?: string[];
   sourceNotes?: string[];
+  appearedIn?: string[];
   answerOnly?: boolean;
   source: string | null;
   category: string;
