@@ -49840,9 +49840,9 @@
    "C": "Reperfusion after ischemia time",
    "D": "Hypocalcemia"
   },
-  "correctAnswer": null,
-  "correctAnswerText": "Ischemia–reperfusion injury (IRI)",
-  "explanation": "Exam answer: Ischemia–reperfusion injury (IRI)\n\nKey point: Hyperacute rejection is rare with ABO/crossmatch screening; acute rejection appears days to months later.",
+  "correctAnswer": "C",
+  "correctAnswerText": "Reperfusion injury (ischemia–reperfusion injury)",
+  "explanation": "Exam answer: Reperfusion injury (ischemia–reperfusion injury)\n\nPrimary graft dysfunction / myocardial stunning from ischemia–reperfusion after prolonged ischemic time causes heart failure immediately after cadaveric heart transplantation. Acute rejection appears days to months later.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 611  ·  V03 book question; Fuhrman & Zimmerman, 6e, heart transplantation\n“Reasons for primary graft dysfunction include myocardial injury from inadequate organ preservation or long ischemic times, and elevated pulmonary vascular resistance (PVR) with pulmonary hypertension causing right ventricular failure.”"
   ],
@@ -74449,9 +74449,9 @@
    "C": "Reperfusion injury",
    "D": "Hypokalemia"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Hyperacute rejection",
-  "explanation": "Exam answer: Hyperacute rejection\n\nHeart failure immediately after transplant (minutes–hours) from preformed donor-specific antibodies is hyperacute rejection. Acute cellular rejection occurs days–weeks later; reperfusion injury causes graft dysfunction but the classic exam answer for immediate failure is hyperacute rejection. ⚠ Bank disagreement: Bank match key is 'reperfusion injury'; timing after transplant decides between reperfusion injury and hyperacute rejection.",
+  "correctAnswer": "C",
+  "correctAnswerText": "Reperfusion injury",
+  "explanation": "Exam answer: Reperfusion injury\n\nHeart failure immediately after cadaveric heart transplantation is most likely primary graft dysfunction from ischemia–reperfusion injury: myocardial stunning after prolonged ischemic time and reperfusion of the donor heart. Acute rejection occurs days to weeks later.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — heart transplantation (chapter-level)."
   ],
