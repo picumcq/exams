@@ -869,7 +869,7 @@ function Figures({ figures }: { figures: QuestionFigure[] }) {
     <div className="figures">
       {figures.map((f, i) => (
         <figure key={i} className="glass"><img src={asset(f.src)} alt={f.label} loading="lazy" />
-          {(f.label || f.caption) && <figcaption>{f.label}{f.caption ? ` — ${f.caption}` : ""}</figcaption>}
+          {(f.label || f.caption) && <figcaption>{[f.label, f.caption].filter(Boolean).join(" — ")}</figcaption>}
         </figure>
       ))}
     </div>
