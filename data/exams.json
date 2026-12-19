@@ -6072,11 +6072,11 @@
   "title": "PICU Final 2018 Q7",
   "scenario": "Hypertension with liver injury, kidney injury and MODS:",
   "choices": {
-   "A": "Esmolol (most likely)",
+   "A": "Esmolol",
    "B": "Nitroprusside"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Esmolol (most likely)",
+  "correctAnswerText": "Esmolol",
   "explanation": "Exam answer: A. Esmolol",
   "references": [
    "AAP pediatric hypertension guideline 2017; V03 note"
@@ -6176,7 +6176,7 @@
   "scenario": "Sickle cell disease, acute chest syndrome, Hb 9, ventilated — management:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Exchange transfusion (most likely)",
+  "correctAnswerText": "Exchange transfusion",
   "explanation": "Exam answer: A. Exchange transfusion",
   "references": [
    "NHLBI sickle cell expert panel 2014; ASH 2020"
@@ -6328,12 +6328,12 @@
   "title": "PICU Final 2018 Q17",
   "scenario": "Hypokalemia — management:",
   "choices": {
-   "A": "Ca gluconate (author)",
-   "B": "KCl (V01 red correction)"
+   "A": "Ca gluconate",
+   "B": "KCl"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Ca gluconate (author)).",
-  "explanation": "Exam answer: A. Ca gluconate (author)).",
+  "correctAnswerText": "Ca gluconate).",
+  "explanation": "Exam answer: A. Ca gluconate).",
   "references": [
    "Fuhrman & Zimmerman, 6e (potassium disorders)"
   ],
@@ -8229,7 +8229,7 @@
    "C": "Add propofol."
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Haloperidol (recorded key (review)).",
+  "correctAnswerText": "Haloperidol.",
   "explanation": null,
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 382.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 491."
@@ -8463,7 +8463,7 @@
   "scenario": "Calculate oxygenation index:",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Oxygenation index (recorded key (review)).",
+  "correctAnswerText": "Oxygenation index.",
   "explanation": "Exam answer: Oxygenation index (exam key (review)).",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 90.; PALICC-2/PARDS reference file, PDF page 6."
@@ -8596,7 +8596,7 @@
    "C": "Continue insulin and give bonus potassium."
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Continue insulin and give a potassium bolus (recorded key (review)).",
+  "correctAnswerText": "Continue insulin and give a potassium bolus.",
   "explanation": null,
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 1485.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 3231."
@@ -9094,7 +9094,7 @@
    "D": "Increase flow"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Change the circuit (recorded key (review)).",
+  "correctAnswerText": "Change the circuit.",
   "explanation": null,
   "references": [
    "ELSO Red Book, 6th ed., PDF page 364.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1328."
@@ -10036,7 +10036,7 @@
   "scenario": "post fontan procedure , prought to PICU ventilated , PEEP 4 , rate 25 , ABG Ph 7.3 Paco2 35 decrease rate to 20 ( for extubation )",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Decrease ventilator rate toward extubation (recorded key (review)).",
+  "correctAnswerText": "Decrease ventilator rate toward extubation.",
   "explanation": "Exam answer: Decrease ventilator rate toward extubation (exam key (review)).",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 587.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2389."
@@ -10061,7 +10061,7 @@
   "scenario": "ARDS with Ph 7.25 Paco2 60 Fio2 90 % what to do next ? no change in the ventilatory setting",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "No ventilator change (recorded key (review)).",
+  "correctAnswerText": "No ventilator change.",
   "explanation": "Exam answer: No ventilator change (exam key (review)).\n\nA pH around 7.25 with PaCO2 60 mm Hg may be acceptable during lung-protective ventilation, but FiO2 0.90 demands reassessment of oxygenation, PEEP, recruitment and rescue strategy rather than a blanket no-change answer",
   "references": [
    "PALICC-2/PARDS reference file, PDF page 12.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 237."
@@ -10086,7 +10086,7 @@
   "scenario": "12y old , pneumonia with ARDS required HFOV , still with ventilation failure , although maintain oxygen, HFOV setting MAP 30 , P 90 , H 7 ABG PH 7.1 , Paco2 80 , Pao2. 75 Hco3 22 Next step :",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Decrease frequency (recorded key (review)).",
+  "correctAnswerText": "Decrease frequency.",
   "explanation": "Exam answer: Decrease frequency (exam key (review)).",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 912.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 230."
@@ -10170,7 +10170,7 @@
   "scenario": "10 y , asthma patient , ventilated , rate 16 , Peep 5 , pic of ETco2 ( do not go to the baseline ) intervention ? decrease vent rate",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Decrease ventilator rate (recorded key (review)).",
+  "correctAnswerText": "Decrease ventilator rate.",
   "explanation": "Exam answer: Decrease ventilator rate (exam key (review)).",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 1441.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 745."
@@ -10355,7 +10355,7 @@
   "scenario": "post Norwood , sat 95 % , what to do ? decrease fio2 to 0.21",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Reduce FiO2 to 0.21 (recorded key (review)).",
+  "correctAnswerText": "Reduce FiO2 to 0.21.",
   "explanation": "Exam answer: Reduce FiO2 to 0.21 (exam key (review)).",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2389.; Paediatric Cardiac Handbook, PDF page 18."
@@ -10451,7 +10451,7 @@
   "scenario": "scenario of acute abdomen with US showed donut sign Diagnosis ? intussusception",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Intussusception (recorded key (review)).",
+  "correctAnswerText": "Intussusception.",
   "explanation": "Exam answer: Intussusception (exam key (review)).",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 3137.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1024."
@@ -10719,7 +10719,7 @@
   "scenario": "house fire came with headache , decrease LOC next 100% o2 ( co poisoning )",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "100% oxygen (recorded key (review)).",
+  "correctAnswerText": "100% oxygen.",
   "explanation": "Exam answer: 100% oxygen (exam key (review)).",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 1021.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 65."
@@ -10804,7 +10804,7 @@
   "scenario": "patient trauma scenario , principle of damage control : control hemostasis",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Control hemorrhage (recorded key (review)).",
+  "correctAnswerText": "Control hemorrhage.",
   "explanation": "Exam answer: Control hemorrhage (exam key (review)).",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1080.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 90."
@@ -10829,7 +10829,7 @@
   "scenario": "patient with GBS , normal breathing , weak cough , no secretion : close monitor + IVIG",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "PICU monitoring and IVIG (recorded key (review)).",
+  "correctAnswerText": "PICU monitoring and IVIG.",
   "explanation": "Exam answer: PICU monitoring and IVIG (exam key (review)).",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 455.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 1261."
@@ -10979,7 +10979,7 @@
   "scenario": "13y playing basketball , syncope , Murmur best treatment : propranolol",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Propranolol (recorded key (review)).",
+  "correctAnswerText": "Propranolol.",
   "explanation": "Exam answer: Propranolol (exam key (review)).",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 335.; Harriet Lane Handbook, 2026, PDF page 245."
@@ -11004,7 +11004,7 @@
   "scenario": "pompe disease , presented to the ER in shock , vital sign pre and post fluid showed decrease HR , increase BP . mechanism ? increase preload Lt ventricle myocardial stretching",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Increased LV preload and myocardial-fiber stretch (recorded key (review)).",
+  "correctAnswerText": "Increased LV preload and myocardial-fiber stretch.",
   "explanation": "Exam answer: Increased LV preload and myocardial-fiber stretch (exam key (review)).",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 343.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2160."
@@ -11114,7 +11114,7 @@
   "scenario": "patient with fontan , post op , desaturating , ECHO normal , fenestration patent , Next ? extubate",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Extubate (recorded key (review)).",
+  "correctAnswerText": "Extubate.",
   "explanation": "Exam answer: Extubate (exam key (review)).",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2143.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 587."
@@ -11268,7 +11268,7 @@
   "scenario": "TSS to be add ? clindamycin",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Clindamycin (recorded key (review)).",
+  "correctAnswerText": "Clindamycin.",
   "explanation": "Exam answer: Clindamycin (exam key (review)).",
   "references": [
    "AAP Red Book, 2024, PDF page 845.; Harriet Lane Handbook, 2026, PDF page 298."
@@ -11322,7 +11322,7 @@
   "scenario": "Echo in patient with DCM IVC dilated and fixed",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Dilated and fixed IVC (recorded key (review)).",
+  "correctAnswerText": "Dilated and fixed IVC.",
   "explanation": "Exam answer: Dilated and fixed IVC (exam key (review)).",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 300.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2135."
@@ -11352,7 +11352,7 @@
    "D": "Arterial system is disconnected Answer: A."
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Air in the system (embedded answer)",
+  "correctAnswerText": "Air in the system",
   "explanation": null,
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2157.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1345."
@@ -11398,7 +11398,7 @@
    "D": "Methylmalonic acidemia Answer: B."
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Nonketotic hyperglycinemia (embedded answer)",
+  "correctAnswerText": "Nonketotic hyperglycinemia",
   "explanation": null,
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 1824.; Harriet Lane Handbook, 2026, PDF page 472."
@@ -11423,7 +11423,7 @@
   "scenario": "post chemotherapy with cardiomyopathy anthracycline",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Anthracycline (recorded key (review)).",
+  "correctAnswerText": "Anthracycline.",
   "explanation": "Exam answer: Anthracycline (exam key (review)).",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 3443.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 335."
@@ -11453,7 +11453,7 @@
   "scenario": "congenital heart disease post op with cardiac dysfunction , for cardiac assessment ? cardiac catheterization",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Cardiac catheterization (recorded key (review)).",
+  "correctAnswerText": "Cardiac catheterization.",
   "explanation": "Exam answer: Cardiac catheterization (exam key (review)).",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 335.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 402."
@@ -11484,7 +11484,7 @@
    "E": "Administer IV fluids"
   },
   "correctAnswer": "D",
-  "correctAnswerText": "Catheterize the bladder (embedded answer)",
+  "correctAnswerText": "Catheterize the bladder",
   "explanation": null,
   "references": [
    "Pediatric Nephrology, 8th ed., PDF page 1398.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 134."
@@ -11530,7 +11530,7 @@
   "scenario": "action of precedix : central 2 agonist",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Central alpha-2 agonist (recorded key (review)).",
+  "correctAnswerText": "Central alpha-2 agonist.",
   "explanation": "Exam answer: Central alpha-2 agonist (exam key (review)).",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 2603.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1304."
@@ -11614,7 +11614,7 @@
   "scenario": "patient on TPN with high k stop TPN",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Stop the potassium-containing TPN (recorded key (review)).",
+  "correctAnswerText": "Stop the potassium-containing TPN.",
   "explanation": "Exam answer: Stop the potassium-containing TPN (exam key (review)).",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 3573.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 1255."
@@ -11639,7 +11639,7 @@
   "scenario": "picture of loope with overdistension decrease PEEP and PIP",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Reduce distending pressure and tidal volume (recorded key (review)).",
+  "correctAnswerText": "Reduce distending pressure and tidal volume.",
   "explanation": "Exam answer: Reduce distending pressure and tidal volume (exam key (review)).",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 1416.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 96."
@@ -11664,7 +11664,7 @@
   "scenario": "patient on fire house has cherry red skin what next ? start hydroxocobalamin",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Hydroxocobalamin (recorded key (review)).",
+  "correctAnswerText": "Hydroxocobalamin.",
   "explanation": "Exam answer: Hydroxocobalamin (exam key (review)).",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 3511.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1210."
@@ -11806,7 +11806,7 @@
   "scenario": "ECHO picture seems to be Ebstein anomaly, what is common?",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Tachyarrhythmia is common (recorded key (review)).",
+  "correctAnswerText": "Tachyarrhythmia is common.",
   "explanation": "Exam answer: Tachyarrhythmia is common (exam key (review)).",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2448.; Harriet Lane Handbook, 2026, PDF page 231."
@@ -12171,7 +12171,7 @@
    "D": "increase LV contractility"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Increase LV preload (handwritten; no printed key) (recorded key (review)).",
+  "correctAnswerText": "Increase LV preload.",
   "explanation": "Maintain or cautiously increase LV preload once echocardiography confirms dynamic LVOT obstruction, while avoiding tachycardia, afterload reduction and added inotropy",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 402.; AHA/ACC hypertrophic cardiomyopathy guideline, 2024."
@@ -12196,7 +12196,7 @@
   "scenario": "Status Asthmaticus on IV Salbutamol, IV MgSO4, IV Aminophylline, CXR SHOWS hyperinflated lungs and small heart. Developed hypotension and tachypnea;",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Lung overdistension decreasing venous return (recorded key (review)).",
+  "correctAnswerText": "Lung overdistension decreasing venous return.",
   "explanation": "Exam answer: Lung overdistension decreasing venous return (exam key (review)).",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 800."
@@ -21851,7 +21851,7 @@
    "D": "Send culture and wait"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Change to vancomycin and cefepime (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Change to vancomycin and cefepime.",
   "explanation": "Escalate to broad-spectrum anti-pseudomonal cover with vancomycin (e.g., cefepime) after cultures",
   "references": [
    "IDSA febrile neutropenia guideline (Freifeld 2011); Fuhrman & Zimmerman, 6e"
@@ -21964,7 +21964,7 @@
    "B": "Cohort"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Cohort (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Cohort.",
   "explanation": "Exam answer: B. Cohort (yellow highlight in V01/V02 (the old corrected key)).",
   "references": [
    "Gordis Epidemiology, 6e"
@@ -21994,7 +21994,7 @@
    "D": "Peripheral line insertion"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Gut and mouth (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Gut and mouth.",
   "explanation": null,
   "references": [
    "V01 sticky note; IDSA febrile neutropenia guideline 2011"
@@ -22048,7 +22048,7 @@
   "scenario": "Sickle cell disease with acute chest syndrome, Hb 9 — next step:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Exchange transfusion (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Exchange transfusion.",
   "explanation": "Exam answer: A. Exchange transfusion (yellow highlight in V01/V02 (the old corrected key)).\n\nMost ACS is treated with simple transfusion to Hb ≈ 10",
   "references": [
    "V03 typed note (Fuhrman & Zimmerman p. 1440); NHLBI expert panel 2014"
@@ -22248,7 +22248,7 @@
   "scenario": "Viral pneumonia — histopathology:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Mononuclear infiltration (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Mononuclear infiltration.",
   "explanation": "Exam answer: A. Mononuclear infiltration (yellow highlight in V01/V02 (the old corrected key)).",
   "references": [
    "V01 sticky note; V03 inserted page"
@@ -22483,7 +22483,7 @@
    "C": "RSV"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Chickenpox (VZIG) (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Chickenpox (VZIG).",
   "explanation": null,
   "references": [
    "AAP Red Book 2024–2027"
@@ -22608,7 +22608,7 @@
   "scenario": "Pressure-limited mode with decreased compliance:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Tidal volume decreases (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Tidal volume decreases.",
   "explanation": "Exam answer: A. Tidal volume decreases (yellow highlight in V01/V02 (the old corrected key)).",
   "references": [
    "Fuhrman & Zimmerman, 6e (mechanical ventilation)"
@@ -22693,7 +22693,7 @@
    "D": "Transplant"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "DNR (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "DNR.",
   "explanation": "Management depends on lung hypoplasia and comorbidity: comfort care (DNR) when lungs are inadequate",
   "references": [
    "IPNA neonatal dialysis consensus; Fuhrman & Zimmerman, 6e"
@@ -22852,7 +22852,7 @@
    "D": "Repeat culture and wait"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Antifungal and BAL (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Antifungal and BAL.",
   "explanation": "Bronchoscopy/BAL with empiric cover for the main gap: fungal (antifungal) and Pneumocystis (TMP-SMX) in steroid-treated patients",
   "references": [
    "IDSA aspergillosis 2016; Fuhrman & Zimmerman, 6e"
@@ -22882,7 +22882,7 @@
    "D": "Permissive hypoxia"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Mild hyperventilation (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Mild hyperventilation.",
   "explanation": "Avoid prophylactic hyperventilation",
   "references": [
    "BTF pediatric TBI guidelines 2019"
@@ -22907,7 +22907,7 @@
   "scenario": "Most likely at risk of tumour lysis syndrome:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Burkitt lymphoma (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Burkitt lymphoma.",
   "explanation": "Exam answer: A. Burkitt lymphoma (yellow highlight in V01/V02 (the old corrected key)).",
   "references": [
    "Cairo TLS guideline 2010; V01 sticky note"
@@ -22936,7 +22936,7 @@
    "C": "Re-culture and wait"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Remove the line + amphotericin (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Remove the line + amphotericin.",
   "explanation": "Remove the CVC and start an echinocandin (preferred initial therapy) or amphotericin",
   "references": [
    "IDSA candidiasis guideline 2016"
@@ -22966,7 +22966,7 @@
    "D": "Repeat cultures and wait for sensitivity"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Upgrade to vancomycin and cefepime (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Upgrade to vancomycin and cefepime.",
   "explanation": "Broaden to anti-pseudomonal cover with vancomycin",
   "references": [
    "IDSA guidance; Fuhrman & Zimmerman, 6e"
@@ -23070,7 +23070,7 @@
    "C": "PPV"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Dantrolene (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Dantrolene.",
   "explanation": null,
   "references": [
    "MHAUS guideline"
@@ -23424,7 +23424,7 @@
    "C": "Basal skull fracture"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Basal skull fracture (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Basal skull fracture.",
   "explanation": "Expanding intracranial hematoma (epidural or subdural) causing uncal herniation",
   "references": [
    "V01 sticky note; BTF pediatric TBI guidelines 2019"
@@ -23503,7 +23503,7 @@
    "C": "Hydralazine"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Esmolol (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "Esmolol.",
   "explanation": null,
   "references": [
    "ACC/AHA aortic disease guideline 2022"
@@ -23681,7 +23681,7 @@
    "B": "Stool toxin"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "EMG (yellow highlight/V02 (the old corrected key)).",
+  "correctAnswerText": "EMG.",
   "explanation": "Exam answer: A. EMG (yellow highlight in V01/V02 (the old corrected key)).\n\nStool (or serum) botulinum toxin/C",
   "references": [
    "V03 inserted PREP question 25; CDC botulism guidance"
@@ -24227,7 +24227,7 @@
    "D": "10"
   },
   "correctAnswer": "D",
-  "correctAnswerText": "None of the printed options (D – 10 added by hand) (recorded key).",
+  "correctAnswerText": "None of the printed options (D – 10 added by hand).",
   "explanation": null,
   "references": [
    "Mean airway pressure formulas by waveform, trial protocol appendix; Fuhrman & Zimmerman, 6e, ch. 54"
@@ -24282,7 +24282,7 @@
    "D": "420"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "390 (recorded key).",
+  "correctAnswerText": "390.",
   "explanation": null,
   "references": [
    "AHA/AAP PALS guideline 2025; Fuhrman & Zimmerman, 6e, ch. 27"
@@ -24424,7 +24424,7 @@
   "scenario": "pt with TCA toxicity , roll of medication that you will give :",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Alkalinization to increase protein binding and decrease toxicity (recorded key).",
+  "correctAnswerText": "Alkalinization to increase protein binding and decrease toxicity.",
   "explanation": "Exam answer: A – Alkalinization to increase protein binding and decrease toxicity (exam key).",
   "references": [
    "AHA resuscitation in special circumstances 2025; Fuhrman & Zimmerman, 6e, ch. 126"
@@ -24452,7 +24452,7 @@
    "B": "D5 NS"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "3% NaCL bolus (recorded key).",
+  "correctAnswerText": "3% NaCL bolus.",
   "explanation": "Exam answer: A – 3% NaCL bolus (exam key).",
   "references": [
    "NICE acute symptomatic hyponatremia in children; Fuhrman & Zimmerman, 6e, ch. 71"
@@ -24587,7 +24587,7 @@
   "scenario": "pt post cardiac surgery repair ( coaorcation of aorta repair) , started feeding then started to have distended abdomen, not tolerate feeding , they give abdomen x ray show pneumatosis intestinalis What is most likely diagnosis :",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "NEC (recorded key).",
+  "correctAnswerText": "NEC.",
   "explanation": "Exam answer: A – NEC (exam key).",
   "references": [
    "Surviving Sepsis Campaign in children 2026; Fuhrman & Zimmerman, 6e, ch. 95"
@@ -24641,7 +24641,7 @@
   "scenario": "pt with rt isomerism most likely cause of infection:",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "No key recorded in the recall (recorded key).",
+  "correctAnswerText": "No key recorded in the recall.",
   "explanation": "Exam answer: No key recorded in the recall (exam key).\n\nInvasive infection from encapsulated bacteria, especially pneumococcus, meningococcus and Hib",
   "references": [
    "Multidisciplinary management of children with heterotaxy; Canadian Paediatric Society asplenia guidance; Fuhrman & Zimmerman, 6e, ch. 103"
@@ -24776,7 +24776,7 @@
   "scenario": "pt after electrical injury has brown urine , AKI and decrease UOP Urinalysis no RBC , Cr kinase high Most likely cause:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Myoglobinuria (recorded key).",
+  "correctAnswerText": "Myoglobinuria.",
   "explanation": "Exam answer: A – Myoglobinuria (exam key).",
   "references": [
    "KDIGO acute kidney injury guideline; Fuhrman & Zimmerman, 6e, ch. 74"
@@ -24859,7 +24859,7 @@
   "scenario": "scenario ; patient on Ecmo , Pre-membranous pressure high, post membranous Normal Next step",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "No option marked (recorded key).",
+  "correctAnswerText": "No option marked.",
   "explanation": "Exam answer: No option marked (exam key).",
   "references": [
    "ELSO pediatric respiratory ECMO guideline; Fuhrman & Zimmerman, 6e, ch. 56"
@@ -25026,7 +25026,7 @@
   "scenario": "Pt presented with ingested of unknown amount of iron pills , he vomited and lethargic Xray showed multiple opacities on the stomach and intestine What is your next step in mangement :",
   "choices": {},
   "correctAnswer": "C",
-  "correctAnswerText": "IV deferoxamine (recorded key).",
+  "correctAnswerText": "IV deferoxamine.",
   "explanation": "Exam answer: C – IV deferoxamine (exam key).\n\nObtain urgent toxicology advice, assess for systemic iron toxicity and give IV deferoxamine when severe poisoning is suspected",
   "references": [
    "Royal Children's Hospital iron poisoning guideline; Fuhrman & Zimmerman, 6e, ch. 126"
@@ -25105,7 +25105,7 @@
   "scenario": "Neonate intubated in OR due to Respiratory distress After intubation has a wheeze CXR cT angio showed vascular ring Options Most likely will require trachestomy",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Will most likely require tracheostomy (recorded key).",
+  "correctAnswerText": "Will most likely require tracheostomy.",
   "explanation": "Exam answer: Will most likely require tracheostomy (exam key).\n\nAnatomy-directed surgical release is definitive for the ring",
   "references": [
    "Multidisciplinary approach to vascular rings and vascular-related aerodigestive compression; Fuhrman & Zimmerman, 6e, ch. 47"
@@ -25565,7 +25565,7 @@
    "D": "Lt femoral"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Right radial (recorded key).",
+  "correctAnswerText": "Right radial.",
   "explanation": null,
   "references": [
    "AHA/AAP PALS guideline 2025; Fuhrman & Zimmerman, 6e, ch. 27"
@@ -25654,7 +25654,7 @@
    "D": "PaO2"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "CPP (recorded key).",
+  "correctAnswerText": "CPP.",
   "explanation": null,
   "references": [
    "Brain Trauma Foundation pediatric severe TBI; Fuhrman & Zimmerman, 6e, ch. 63"
@@ -25768,7 +25768,7 @@
    "C": "Open drain and arrange for neuroimaging"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Recalibrate the system (recorded key).",
+  "correctAnswerText": "Recalibrate the system.",
   "explanation": "Verify monitor zero, reference height, units, stopcock configuration, waveform and a valid ICP measurement",
   "references": [
    "Brain Trauma Foundation pediatric severe TBI; Fuhrman & Zimmerman, 6e, ch. 63"
@@ -25877,7 +25877,7 @@
   "scenario": "Patient was at a party then he was brought to the hospital with decrease LOC what to do before intubation :",
   "choices": {},
   "correctAnswer": "B",
-  "correctAnswerText": "Preoxygenate with 100% FiO₂ (recorded key).",
+  "correctAnswerText": "Preoxygenate with 100% FiO₂.",
   "explanation": "Exam answer: B – Preoxygenate with 100% FiO₂ (exam key).",
   "references": [
    "AHA/AAP PALS guideline 2025; AAP/AAPD pediatric procedural sedation guidance"
@@ -25964,7 +25964,7 @@
    "C": "check for ischemic GIT"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Check for GI ischemia (recorded key).",
+  "correctAnswerText": "Check for GI ischemia.",
   "explanation": "Systemic hypoperfusion, including possible bowel ischemia",
   "references": [
    "ELSO pediatric respiratory ECMO guideline; Critical pertussis illness in children, multicenter prospective cohort; Fuhrman & Zimmerman, 6e, ch. 56"
@@ -26174,7 +26174,7 @@
   "scenario": "scenario of Abdominal compartment syndrome , RFT were normal , IAP 12 , UOP decrease what to do :",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Manage ACS (recorded key).",
+  "correctAnswerText": "Manage ACS.",
   "explanation": "Exam answer: A – Manage ACS (exam key).",
   "references": [
    "WSACS pediatric abdominal compartment syndrome definitions; Fuhrman & Zimmerman, 6e, ch. 74"
@@ -26261,7 +26261,7 @@
    "C": "Stabilize and start AB"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Stabilize, then call GI (recorded key).",
+  "correctAnswerText": "Stabilize, then call GI.",
   "explanation": null,
   "references": [
    "ESPGHAN button battery position paper; Fuhrman & Zimmerman, 6e, ch. 95"
@@ -26565,7 +26565,7 @@
   "scenario": "patient with persistent fever and positive fungemia despite antibiotics and 3 weeks anti fungal, ECHO showed vegetation what to do :",
   "choices": {},
   "correctAnswer": "B",
-  "correctAnswerText": "Surgical vegetectomy (recorded key).",
+  "correctAnswerText": "Surgical vegetectomy.",
   "explanation": "Exam answer: B – Surgical vegetectomy (exam key).\n\nEndocarditis-team and cardiac surgical evaluation for source control, alongside appropriate antifungal therapy",
   "references": [
    "IDSA candidiasis guideline; ESC endocarditis guideline 2023; Fuhrman & Zimmerman, 6e, ch. 107"
@@ -26594,7 +26594,7 @@
    "C": "High TV for age"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Obstructive lung disease (recorded key).",
+  "correctAnswerText": "Obstructive lung disease.",
   "explanation": "25 mL is 6.25 mL/kg and is not inherently large",
   "references": [
    "PALICC-2 executive summary; Fuhrman & Zimmerman, 6e, ch. 54"
@@ -26708,7 +26708,7 @@
   "scenario": "Case of TBI , Picture of wave showing :",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Brain compliance is poor (recorded key).",
+  "correctAnswerText": "Brain compliance is poor.",
   "explanation": "Exam answer: A – Brain compliance is poor (exam key).",
   "references": [
    "Brain Trauma Foundation pediatric severe TBI; Fuhrman & Zimmerman, 6e, ch. 63"
@@ -26867,7 +26867,7 @@
   "scenario": "Patient with picture of irregular breathing ….etc “ herniation” , what type of herniation : 1- Tonsillar herniation",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Tonsillar herniation (recorded key).",
+  "correctAnswerText": "Tonsillar herniation.",
   "explanation": "Exam answer: A – Tonsillar herniation (exam key).",
   "references": [
    "Brain Trauma Foundation pediatric severe TBI; Fuhrman & Zimmerman, 6e, ch. 63"
@@ -26926,7 +26926,7 @@
    "D": "the pathogen migrated through the patient's intestinal M cells"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Antibiotic pressure changed the patient's bile acid composition (recorded key).",
+  "correctAnswerText": "Antibiotic pressure changed the patient's bile acid composition.",
   "explanation": null,
   "references": [
    "IDSA/SHEA C. difficile guideline including pediatrics; Abt et al., C. difficile pathogenesis and host defence; Fuhrman & Zimmerman, 6e, ch. 95"
@@ -27001,7 +27001,7 @@
   "scenario": "1 fenestrate Fontan post OR , ECHO good Rt side function , borderline BP and normal spo2 what to do ?",
   "choices": {},
   "correctAnswer": "B",
-  "correctAnswerText": "Extubate (recorded key).",
+  "correctAnswerText": "Extubate.",
   "explanation": "Exam answer: B – Extubate (exam key).\n\nWhen otherwise ready and hemodynamics are optimized, early extubation can improve passive pulmonary blood flow",
   "references": [
    "AHA Fontan circulation scientific statement; Fuhrman & Zimmerman, 6e, ch. 36"
@@ -27076,7 +27076,7 @@
   "scenario": "Patient on sedation , he was hypertensive and tachycardic then Bradycardia and low BP , what is the most likely agents used :",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Dexmedetomidine (recorded key).",
+  "correctAnswerText": "Dexmedetomidine.",
   "explanation": "Exam answer: A – Dexmedetomidine (exam key).",
   "references": [
    "SCCM PANDEM guidelines; Fuhrman & Zimmerman, 6e, ch. 132"
@@ -27130,7 +27130,7 @@
   "scenario": "scenario of CSW , CVP 3 , high UOP what to do :",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Replace fluid + hypertonic saline (recorded key).",
+  "correctAnswerText": "Replace fluid + hypertonic saline.",
   "explanation": "Exam answer: A – Replace fluid + hypertonic saline (exam key).",
   "references": [
    "NICE acute symptomatic hyponatremia in children; Fuhrman & Zimmerman, 6e, ch. 71"
@@ -27243,7 +27243,7 @@
    "C": "Post operative will be cyanotic"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Tracheostomy may be required later (recorded key).",
+  "correctAnswerText": "Tracheostomy may be required later.",
   "explanation": null,
   "references": [
    "Multidisciplinary approach to vascular rings and vascular-related aerodigestive compression; Fuhrman & Zimmerman, 6e, ch. 47"
@@ -30894,7 +30894,7 @@
   "scenario": "Case of recurrent infection had normal to low IgG, positive Serratia what is the pathophysiology:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Defect in gene to produce oxygen peroxidase and… (highlighted, V08, V03 reader (no red key)).",
+  "correctAnswerText": "Defect in gene to produce oxygen peroxidase and….",
   "explanation": "Exam answer: A. Defect in gene to produce oxygen peroxidase and…).",
   "references": [
    "Fuhrman PICU review Q (V02 box: preferred A); GeneReviews CGD"
@@ -31391,7 +31391,7 @@
    "D": "PaO2"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "CPP (highlighted, V08, V03 reader (no red key)).",
+  "correctAnswerText": "CPP.",
   "explanation": null,
   "references": [
    "BTF pediatric severe TBI guidelines 2019; 2023 deck Q54"
@@ -31420,7 +31420,7 @@
    "C": "Antibodies against platelet protein"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Antibodies against platelet protein (highlighted, V03 reader (no red key)).",
+  "correctAnswerText": "Antibodies against platelet protein.",
   "explanation": "Three mechanisms were offered",
   "references": [
    "V03 handwritten notes; ASH HIT guideline 2018; Fuhrman & Zimmerman, 6e, ch. 63"
@@ -31460,7 +31460,7 @@
    "C": "Pneumonia"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Myocarditis (highlighted, V08, V03 reader (no red key)).",
+  "correctAnswerText": "Myocarditis.",
   "explanation": "Two causes compete",
   "references": [
    "V03 book box (preferred B); TIF thalassemia guideline 2021; Fuhrman & Zimmerman, 6e, ch. 36"
@@ -31700,7 +31700,7 @@
    "D": "CRRT"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "High Flux dialysis (highlighted, V03 reader (no red key)).",
+  "correctAnswerText": "High Flux dialysis.",
   "explanation": null,
   "references": [
    "Fuhrman PICU review Q, ch. 74 (V03 box, preferred B); Bunchman 1999"
@@ -32105,7 +32105,7 @@
    "D": "General anesthesia"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Deep (highlighted, V03 reader (no red key)).",
+  "correctAnswerText": "Deep.",
   "explanation": "Deep sedation if the patient responds purposefully only after repeated or painful stimulation",
   "references": [
    "ASA continuum of depth of sedation (2019 amendment); AAP/AAPD sedation guideline 2019"
@@ -32674,7 +32674,7 @@
    "C": "↓ Sedation"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "↓ Sedation (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "↓ Sedation.",
   "explanation": null,
   "references": [
    "Fuhrman & Zimmerman, 6e (sedation and airway)"
@@ -32749,7 +32749,7 @@
   "scenario": "Gastroenteritis; graph of pulsus paradoxus — cause:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Hypovolemia (pulsus paradoxus) (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "Hypovolemia (pulsus paradoxus).",
   "explanation": "Exam answer: A. Hypovolemia (pulsus paradoxus)).",
   "references": [
    "V01 sticky note; Fuhrman & Zimmerman, 6e (hemodynamic monitoring)"
@@ -32774,7 +32774,7 @@
   "scenario": "Pompe disease in the ER with respiratory distress, in shock; vitals before and after fluids: HR ↓, BP ↑. Mechanism:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "↑ Preload of the left ventricle (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "↑ Preload of the left ventricle.",
   "explanation": "Exam answer: A. ↑ Preload of the left ventricle).",
   "references": [
    "Fuhrman & Zimmerman, 6e (cardiomyopathy); V08 note"
@@ -32799,7 +32799,7 @@
   "scenario": "13-year-old playing basketball, syncope and a murmur — best treatment:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Β-blocker (propranolol) (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "Β-blocker (propranolol).",
   "explanation": "Exam answer: A. Β-blocker (propranolol)).\n\nHypertrophic cardiomyopathy: β-blockade (propranolol) is first-line medical therapy",
   "references": [
    "AHA/ACC HCM guideline 2024"
@@ -33049,7 +33049,7 @@
   "scenario": "Abdominal X-ray distended, on morphine, ↓ K⁺:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Ileus (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "Ileus.",
   "explanation": "Exam answer: A. Ileus).",
   "references": [
    "V01 sticky note; Fuhrman & Zimmerman, 6e"
@@ -33124,7 +33124,7 @@
   "scenario": "Leukemia on antibiotics with diarrhea and abdominal pain, normal neutrophils; colonoscopy → pseudomembranous colitis:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Bile excretion – translocation of flora (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "Bile excretion – translocation of flora.",
   "explanation": "Exam answer: A. Bile excretion – translocation of flora).\n\nClostridioides difficile infection: antibiotics disrupt the normal colonic flora, allowing C",
   "references": [
    "IDSA/SHEA C. difficile guideline 2017 (2021 update); PREP 2018 p. 253 (V01 note)"
@@ -33149,7 +33149,7 @@
   "scenario": "Mechanism of clonidine:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Presynaptic α₂ agonist (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "Presynaptic α₂ agonist.",
   "explanation": "Exam answer: A. Presynaptic α₂ agonist).",
   "references": [
    "Fuhrman & Zimmerman, 6e (sedation)"
@@ -33174,7 +33174,7 @@
   "scenario": "On sedation → tachycardia + ↑ BP, then bradycardia + ↓ BP:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Dexmedetomidine (Precedex) (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "Dexmedetomidine (Precedex).",
   "explanation": "Exam answer: A. Dexmedetomidine (Precedex)).\n\nDexmedetomidine — a loading dose can cause transient hypertension (peripheral α₂B vasoconstriction) followed by hypotension and bradycardia",
   "references": [
    "V01 sticky note; dexmedetomidine prescribing information"
@@ -34002,7 +34002,7 @@
   "scenario": "95% CI statistic for PRISM:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "95% confident the result will be 5–10 (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "95% confident the result will be 5–10.",
   "explanation": "Exam answer: A. 95% confident the result will be 5–10).\n\nIf the study were repeated many times, 95% of such intervals would contain the true value",
   "references": [
    "Gordis Epidemiology, 6e"
@@ -34057,7 +34057,7 @@
   "scenario": "Outcome of stroke in patients with a central line — study design:",
   "choices": {},
   "correctAnswer": "B",
-  "correctAnswerText": "Retrospective cohort (added) (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "Retrospective cohort.",
   "explanation": "Exam answer: B. Retrospective cohort (added in V08)).\n\nFollow patients with central lines for the outcome → cohort (retrospective cohort, V08)",
   "references": [
    "Gordis Epidemiology, 6e"
@@ -34136,7 +34136,7 @@
    "C": "Nitroprusside"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Labetalol (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "Labetalol.",
   "explanation": "Nicardipine (or labetalol) infusion is preferred",
   "references": [
    "AAP pediatric hypertension guideline 2017; V02 book Q84; V04 book Q83; Mcckap pp. 165, 169 (V01 note)"
@@ -34189,7 +34189,7 @@
   "scenario": "Child abuse with rib fracture. Next action:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "?? Foster family (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "?? Foster family.",
   "explanation": "Exam answer: A. ?? Foster family).\n\nReport to child protective services, complete the evaluation (skeletal survey, head imaging, eye exam) and ensure a safe discharge",
   "references": [
    "AAP evaluation of suspected child physical abuse 2015; V02 book Q3"
@@ -34218,7 +34218,7 @@
    "C": "Ophthalmology exam"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Ophthalmology exam (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "Ophthalmology exam.",
   "explanation": "If abuse is suspected → skeletal survey and ophthalmology (retinal hemorrhage)",
   "references": [
    "V02 typed note; V02 book Q3 (child abuse, CT first); AAP 2015"
@@ -34514,7 +34514,7 @@
   "scenario": "Child with CP, sepsis, pneumonia, respiratory failure; pH 6.9, CO₂ 100; plan for intubation:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Resuscitate, then if failed discuss end-of-life care ?? (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "Resuscitate, then if failed discuss end-of-life care ??.",
   "explanation": "Exam answer: A. Resuscitate, then if failed discuss end-of-life care ??).\n\nResuscitate (intubate) and in parallel discuss goals of care with the family",
   "references": [
    "AAP palliative care policy; PALS 2025"
@@ -34568,7 +34568,7 @@
    "C": "Mother's permission before informing"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Inform with the mother present (V08 reader's highlight (no corrected key)).",
+  "correctAnswerText": "Inform with the mother present.",
   "explanation": "Confidentiality: health information is disclosed only with the legal guardian's (mother's) permission",
   "references": [
    "AAP disclosure of HIV status to children and caregivers"
@@ -34622,7 +34622,7 @@
    "C": "Synchronized cardioversion 2J/kg"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Synchronized cardioversion 2J/kg (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Synchronized cardioversion 2J/kg.",
   "explanation": "Synchronized cardioversion — start at 0.5–1 J/kg, increase to 2 J/kg if ineffective",
   "references": [
    "PALS 2025 (AHA/AAP), tachycardia with a pulse and poor perfusion; Fuhrman & Zimmerman, 6e"
@@ -34647,7 +34647,7 @@
   "scenario": "Mean arterial blood pressure calculation:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "70 (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "70.",
   "explanation": "Exam answer: A. 70 (green highlight in V01 (yellow in Q1 and Q62)).\n\nMAP ≈ DBP + ⅓(SBP − DBP) = ⅓ SBP + ⅔ DBP",
   "references": [
    "Fuhrman & Zimmerman, 6e, hemodynamic monitoring"
@@ -34672,7 +34672,7 @@
   "scenario": "Septic shock, warm:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Norepinephrine (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Norepinephrine.",
   "explanation": "Exam answer: A. Norepinephrine (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Weiss SL et al. SSC pediatric guidelines, Pediatr Crit Care Med 2020"
@@ -34701,7 +34701,7 @@
    "C": "Works on alpha 2"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Increase MAP to and effect auto-regulation (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Increase MAP to and effect auto-regulation.",
   "explanation": "Exam answer: A. Increase MAP to and effect auto-regulation (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Kochanek PM et al. BTF pediatric severe TBI guidelines, 3rd ed., 2019; Fuhrman & Zimmerman, 6e"
@@ -34726,7 +34726,7 @@
   "scenario": "Cardiac tamponade, next intervention:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Normal saline bolus (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Normal saline bolus.",
   "explanation": "Exam answer: A. Normal saline bolus (green highlight in V01 (yellow in Q1 and Q62)).\n\nA cautious isotonic bolus is a temporizing measure",
   "references": [
    "Fuhrman & Zimmerman, 6e, obstructive shock and pericardial disease"
@@ -34751,7 +34751,7 @@
   "scenario": "TOF (post-op), bradycardic HR 50, arrhythmia, management:",
   "choices": {},
   "correctAnswer": "B",
-  "correctAnswerText": "Ventricular pacing 140 (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Ventricular pacing 140.",
   "explanation": "Exam answer: B. Ventricular pacing 140 (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "V03 book question; Fuhrman & Zimmerman, 6e, post-operative arrhythmias"
@@ -34780,7 +34780,7 @@
    "C": "Transfuse blood to a hemoglobin of 12"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Give normal saline bolus to increase cardiac index to 3 (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Give normal saline bolus to increase cardiac index to 3.",
   "explanation": null,
   "references": [
    "V03 book question; Fuhrman & Zimmerman, 6e, single-ventricle physiology"
@@ -34805,7 +34805,7 @@
   "scenario": "Glenn, respiratory alkalosis pH 7.46, CO2 25, to improve oxygenation:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Decrease rate (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Decrease rate.",
   "explanation": "Exam answer: A. Decrease rate (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, bidirectional Glenn physiology"
@@ -34835,7 +34835,7 @@
    "D": "IVIG"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "NSAID (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "NSAID.",
   "explanation": null,
   "references": [
    "Fuhrman & Zimmerman, 6e; Adler Y et al. ESC pericardial diseases guideline 2015"
@@ -34860,7 +34860,7 @@
   "scenario": "HTN with CKD, SBP 199, headache, on PD, missed 3 sessions of dialysis:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Labetalol (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Labetalol.",
   "explanation": "Exam answer: A. Labetalol (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Flynn JT et al. AAP clinical practice guideline 2017; Fuhrman & Zimmerman, 6e"
@@ -34885,7 +34885,7 @@
   "scenario": "Chronic HTN, came with headache and oliguria (UOP 0.5), SBP 190, intervention:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Esmolol (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Esmolol.",
   "explanation": "Exam answer: A. Esmolol (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "V03 book question; Fuhrman & Zimmerman, 6e, hypertensive emergencies"
@@ -34915,7 +34915,7 @@
    "D": "Hypocalcemia"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Reperfusion after ischemia time (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Reperfusion after ischemia time.",
   "explanation": null,
   "references": [
    "V03 book question; Fuhrman & Zimmerman, 6e, heart transplantation"
@@ -34940,7 +34940,7 @@
   "scenario": "CVP prominent a wave:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Tricuspid stenosis (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Tricuspid stenosis.",
   "explanation": "Exam answer: A. Tricuspid stenosis (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, hemodynamic monitoring"
@@ -34965,7 +34965,7 @@
   "scenario": "7-year-old boy, syncope during exercise, recurrent syncope within the last 10 days:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "LVOT (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "LVOT.",
   "explanation": "Exam answer: A. LVOT (green highlight in V01 (yellow in Q1 and Q62)).\n\nExertional syncope is high risk: think LVOT obstruction (HCM, aortic stenosis) or a channelopathy (CPVT, LQTS) — the stem alone cannot separate them",
   "references": [
    "Ommen SR et al. AHA/ACC HCM guideline 2024; Fuhrman & Zimmerman, 6e"
@@ -35040,7 +35040,7 @@
   "scenario": "ARDS on HFOV, to adjust setting:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Increase delta-P (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Increase delta-P.",
   "explanation": "Exam answer: A. Increase delta-P (green highlight in V01 (yellow in Q1 and Q62)).\n\nΔP (amplitude) adjusts ventilation/CO₂",
   "references": [
    "PALICC-2, Pediatr Crit Care Med 2023; Fuhrman & Zimmerman, 6e"
@@ -35065,7 +35065,7 @@
   "scenario": "Ventilator flow waveform:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Dyssynchrony (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Dyssynchrony.",
   "explanation": "Exam answer: A. Dyssynchrony (green highlight in V01 (yellow in Q1 and Q62)).\n\nPatient–ventilator dyssynchrony (e.g., double triggering, flow starvation, auto-PEEP) is read from scalloped or irregular flow curves — the image was not recalled",
   "references": [
    "Fuhrman & Zimmerman, 6e, mechanical ventilation"
@@ -35090,7 +35090,7 @@
   "scenario": "Trauma; two weeks later came with shortness of breath, chest X-ray opacity:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Medium-chain triglycerides (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Medium-chain triglycerides.",
   "explanation": "Exam answer: A. Medium-chain triglycerides (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "V03 book question; Fuhrman & Zimmerman, 6e, chylothorax"
@@ -35120,7 +35120,7 @@
    "D": "Intubation"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Chest physiotherapy (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Chest physiotherapy.",
   "explanation": null,
   "references": [
    "V03 book question; Finkel RS et al. SMA standards of care 2018"
@@ -35145,7 +35145,7 @@
   "scenario": "Mediastinal mass, investigation for further assessment:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "CT chest (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "CT chest.",
   "explanation": "Exam answer: A. CT chest (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, oncologic emergencies"
@@ -35170,7 +35170,7 @@
   "scenario": "Asthma intubation:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Ketamine with rocuronium (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Ketamine with rocuronium.",
   "explanation": "Exam answer: A. Ketamine with rocuronium (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, status asthmaticus"
@@ -35195,7 +35195,7 @@
   "scenario": "Asthma, for intubation:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Fluid bolus + ketamine (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Fluid bolus + ketamine.",
   "explanation": "Exam answer: A. Fluid bolus + ketamine (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, status asthmaticus"
@@ -35224,7 +35224,7 @@
    "C": "Intubation"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "NIV (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "NIV.",
   "explanation": null,
   "references": [
    "Fuhrman & Zimmerman, 6e, life-threatening asthma"
@@ -35253,7 +35253,7 @@
    "C": "Call surgical resident"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Local sedation chest tube insertion (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Local sedation chest tube insertion.",
   "explanation": "Exam answer: A. Local sedation chest tube insertion (green highlight in V01 (yellow in Q1 and Q62)).\n\nLarge or complicated effusion → chest drain",
   "references": [
    "Balfour-Lynn IM et al. BTS paediatric pleural infection guideline 2005"
@@ -35278,7 +35278,7 @@
   "scenario": "Pneumonia, select ventilator setting:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "PC 18, PEEP 6, rate 16, FiO2 100 (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "PC 18, PEEP 6, rate 16, FiO2 100.",
   "explanation": "Exam answer: A. PC 18, PEEP 6, rate 16, FiO2 100 (green highlight in V01 (yellow in Q1 and Q62)).\n\nPC 18, PEEP 6, rate 16, FiO₂ 1.0 is acceptable as a start, then titrate FiO₂ down quickly (SpO₂ 92–97%) and keep Vt 5–8 mL/kg PBW",
   "references": [
    "PALICC-2, Pediatr Crit Care Med 2023"
@@ -35303,7 +35303,7 @@
   "scenario": "Respiratory failure, to improve oxygenation:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Increase PEEP by 2 (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Increase PEEP by 2.",
   "explanation": "Exam answer: A. Increase PEEP by 2 (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "PALICC-2, Pediatr Crit Care Med 2023"
@@ -35328,7 +35328,7 @@
   "scenario": "Head trauma, Cushing triad:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Intubate (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Intubate.",
   "explanation": "Exam answer: A. Intubate (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "BTF pediatric TBI guidelines 2019"
@@ -35353,7 +35353,7 @@
   "scenario": "Brain edema, next action:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Mild hyperventilation (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Mild hyperventilation.",
   "explanation": "Exam answer: A. Mild hyperventilation (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Kochanek PM et al. BTF pediatric severe TBI guidelines 2019"
@@ -35382,7 +35382,7 @@
    "C": "Subdural hematoma"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Basal skull fracture (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Basal skull fracture.",
   "explanation": "Exam answer: A. Basal skull fracture (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, head trauma"
@@ -35412,7 +35412,7 @@
    "D": "Strong recommendation to start phenytoin in all trauma patients"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Most seizures occur within the first 24 hours (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Most seizures occur within the first 24 hours.",
   "explanation": null,
   "references": [
    "Kochanek PM et al. BTF pediatric severe TBI guidelines 2019"
@@ -35467,7 +35467,7 @@
   "scenario": "Epidural hemorrhage, brain herniation (CT image of subfalcine herniation), warning signs:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Unequal pupils (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Unequal pupils.",
   "explanation": "Exam answer: A. Unequal pupils (green highlight in V01 (yellow in Q1 and Q62)).\n\nWith an epidural hematoma the expected pattern is uncal (transtentorial) herniation — ipsilateral dilated pupil (CN III), then contralateral hemiparesis",
   "references": [
    "Fuhrman & Zimmerman, 6e, cerebral herniation syndromes"
@@ -35492,7 +35492,7 @@
   "scenario": "Head trauma, correct statement:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "EVD for CSF drainage and ICP (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "EVD for CSF drainage and ICP.",
   "explanation": "Exam answer: A. EVD for CSF drainage and ICP (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Kochanek PM et al. BTF pediatric severe TBI guidelines 2019"
@@ -35517,7 +35517,7 @@
   "scenario": "ICP waveform:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Poor compliance (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Poor compliance.",
   "explanation": "Exam answer: A. Poor compliance (green highlight in V01 (yellow in Q1 and Q62)).\n\nPoor intracranial compliance: P2 (tidal wave) equals or exceeds P1 (percussion wave)",
   "references": [
    "Fuhrman & Zimmerman, 6e, ICP monitoring"
@@ -35592,7 +35592,7 @@
   "scenario": "Post-surgical, NPO on D5 ½NS, developed convulsion, Na 112:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Low sodium intake (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Low sodium intake.",
   "explanation": "Exam answer: A. Low sodium intake (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Feld LG et al. AAP maintenance IV fluids guideline, Pediatrics 2018"
@@ -35647,7 +35647,7 @@
   "scenario": "Neonate with absent right kidney, left kidney with PCKD, plan of care:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Family counseling and DNR (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Family counseling and DNR.",
   "explanation": "Exam answer: A. Family counseling and DNR (green highlight in V01 (yellow in Q1 and Q62)).\n\nAbsent right kidney + polycystic left kidney = renal failure from birth",
   "references": [
    "Fuhrman & Zimmerman, 6e, ethics; Pediatric Nephrology 8e"
@@ -35676,7 +35676,7 @@
    "C": "Encephalopathy"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Encephalopathy (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Encephalopathy.",
   "explanation": "Extreme leukocytosis (lymphocytosis) predicts pulmonary hypertension and death in young infants",
   "references": [
    "AAP Red Book 2024–2027, pertussis"
@@ -35776,7 +35776,7 @@
   "scenario": "Hyperkalemia, ECG changes: peaked T wave, prolonged PR interval:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Calcium chloride (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Calcium chloride.",
   "explanation": "Exam answer: A. Calcium chloride (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, hyperkalemia"
@@ -35805,7 +35805,7 @@
    "C": "Rocuronium"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Atracurium (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Atracurium.",
   "explanation": "Exam answer: A. Atracurium (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Murray MJ et al. SCCM NMB guideline 2016"
@@ -35830,7 +35830,7 @@
   "scenario": "Abdominal compartment syndrome, intervention:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Radiology intervention for pigtail insertion (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Radiology intervention for pigtail insertion.",
   "explanation": "Exam answer: A. Radiology intervention for pigtail insertion (green highlight in V01 (yellow in Q1 and Q62)).\n\nPercutaneous catheter drainage when there is free fluid",
   "references": [
    "Kirkpatrick AW et al. WSACS guidelines 2013"
@@ -35860,7 +35860,7 @@
    "D": "Colonoscopy and insertion of tube"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Surgical assessment (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Surgical assessment.",
   "explanation": "Exam answer: A. Surgical assessment (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, surgical abdomen"
@@ -35890,7 +35890,7 @@
    "D": "Repeat cultures and wait"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "BAL, start antifungal (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "BAL, start antifungal.",
   "explanation": "Exam answer: A. BAL, start antifungal (green highlight in V01 (yellow in Q1 and Q62)).\n\nLook for fungal or atypical infection (including PJP): imaging, BAL, and start antifungal therapy if fungal infection is likely",
   "references": [
    "Fuhrman & Zimmerman, 6e, infections in immunocompromised"
@@ -35920,7 +35920,7 @@
    "D": "Mastoiditis"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Cavernous sinus thrombosis (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Cavernous sinus thrombosis.",
   "explanation": null,
   "references": [
    "AAP Red Book 2024–2027; Fuhrman & Zimmerman, 6e"
@@ -35945,7 +35945,7 @@
   "scenario": "Went for Umrah, heat stroke, family history of malignant hyperthermia:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Dark urine (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Dark urine.",
   "explanation": "Exam answer: A. Dark urine (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, heat stroke and malignant hyperthermia"
@@ -35974,7 +35974,7 @@
    "C": "Rewire the line"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Remove line, amphotericin B (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Remove line, amphotericin B.",
   "explanation": "Remove the line and start an echinocandin (first line in neutropenia) or lipid amphotericin B",
   "references": [
    "Pappas PG et al. IDSA candidiasis guideline 2016"
@@ -35999,7 +35999,7 @@
   "scenario": "Received propofol for a procedure; no response to voice, maintaining breathing; level of sedation:",
   "choices": {},
   "correctAnswer": "B",
-  "correctAnswerText": "Deep sedation (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Deep sedation.",
   "explanation": "Exam answer: B. Deep sedation (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "ASA continuum of depth of sedation 2019"
@@ -36028,7 +36028,7 @@
    "C": "Absent peripheral reflexes"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Improves in 2–4 weeks (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Improves in 2–4 weeks.",
   "explanation": null,
   "references": [
    "van den Berg B et al. Nat Rev Neurol 2014; Fuhrman & Zimmerman, 6e"
@@ -36056,7 +36056,7 @@
    "B": "No role of IVIG Vs absent peripheral nerve"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Thymectomy in early stage improves the outcome (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Thymectomy in early stage improves the outcome.",
   "explanation": "Exam answer: A. Thymectomy in early stage improves the outcome (green highlight in V01 (yellow in Q1 and Q62)).\n\nThymectomy improves outcomes in AChR-antibody-positive generalized MG (MGTX trial, adults 18–65)",
   "references": [
    "Wolfe GI et al. MGTX, N Engl J Med 2016"
@@ -36081,7 +36081,7 @@
   "scenario": "Progressive weakness after URTI, next management:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Elective intubation (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Elective intubation.",
   "explanation": "Exam answer: A. Elective intubation (green highlight in V01 (yellow in Q1 and Q62)).\n\nElective intubation when respiratory failure is approaching: VC < 15–20 mL/kg, NIF > −20 to −30 cm H₂O, bulbar failure or rising PaCO₂",
   "references": [
    "Fuhrman & Zimmerman, 6e, acute neuromuscular disease"
@@ -36106,7 +36106,7 @@
   "scenario": "Interrupted aortic arch, recurrent infection:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "DiGeorge (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "DiGeorge.",
   "explanation": "Exam answer: A. DiGeorge (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, congenital heart disease"
@@ -36136,7 +36136,7 @@
    "D": "Wait for culture sensitivity"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Convert to cefepime, vancomycin, metronidazole (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Convert to cefepime, vancomycin, metronidazole.",
   "explanation": "Broaden to an anti-pseudomonal β-lactam (cefepime) ± vancomycin and drain the empyema",
   "references": [
    "AAP Red Book 2024–2027"
@@ -36186,7 +36186,7 @@
   "scenario": "Botulism, correct statement:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Irreversible inhibition of acetylcholine release at the presynaptic nerve (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Irreversible inhibition of acetylcholine release at the presynaptic nerve.",
   "explanation": "Exam answer: A. Irreversible inhibition of acetylcholine release at the presynaptic nerve (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "AAP Red Book 2024–2027, botulism"
@@ -36211,7 +36211,7 @@
   "scenario": "2-day-old, acute abdomen, not passing stool:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Volvulus and malrotation (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Volvulus and malrotation.",
   "explanation": "Exam answer: A. Volvulus and malrotation (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, neonatal GI emergencies"
@@ -36240,7 +36240,7 @@
    "C": "HbS less than 70"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Hb target more than 100 (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Hb target more than 100.",
   "explanation": null,
   "references": [
    "Chou ST et al. ASH SCD transfusion guideline 2020"
@@ -36265,7 +36265,7 @@
   "scenario": "SCD, exchange transfusion, Hb 8.8:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Exchange transfusion (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Exchange transfusion.",
   "explanation": "Exam answer: A. Exchange transfusion (green highlight in V01 (yellow in Q1 and Q62)).\n\nAt Hb 8.8, simple transfusion to ~10 is usual",
   "references": [
    "Chou ST et al. ASH 2020; NHLBI SCD expert panel 2014"
@@ -36295,7 +36295,7 @@
    "D": "Hemodialysis"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Calcium chloride (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Calcium chloride.",
   "explanation": "Exam answer: A. Calcium chloride (green highlight in V01 (yellow in Q1 and Q62)).\n\nCalcium is given for hyperkalaemic arrhythmia or symptomatic hypocalcaemia",
   "references": [
    "Cairo MS et al. TLS consensus, Br J Haematol 2010"
@@ -36324,7 +36324,7 @@
    "C": "Cryoprecipitate"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Recombinant activated factor VII (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Recombinant activated factor VII.",
   "explanation": "Exam answer: A. Recombinant activated factor VII (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Srivastava A et al. WFH hemophilia guideline 2020"
@@ -36382,7 +36382,7 @@
    "C": "Multi-organ failure"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Hyperglycemia (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Hyperglycemia.",
   "explanation": "Risk factors: sepsis/multi-organ failure, steroids, neuromuscular blockers, hyperglycaemia, immobility",
   "references": [
    "Fuhrman & Zimmerman, 6e, ICU-acquired weakness"
@@ -36407,7 +36407,7 @@
   "scenario": "For OR, drank water 3 hours ago:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Proceed for the procedure (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Proceed for the procedure.",
   "explanation": "Exam answer: A. Proceed for the procedure (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "ASA preoperative fasting guideline 2023"
@@ -36432,7 +36432,7 @@
   "scenario": "Neonate, lethargic, hyperammonemia, low BUN:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Urea cycle defect (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Urea cycle defect.",
   "explanation": "Exam answer: A. Urea cycle defect (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Häberle J et al. UCD guideline, J Inherit Metab Dis 2019"
@@ -36457,7 +36457,7 @@
   "scenario": "Epidural bupivacaine toxicity, arrest:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Lipid emulsion 20% (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Lipid emulsion 20%.",
   "explanation": "Exam answer: A. Lipid emulsion 20% (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Neal JM et al. ASRA LAST checklist 2020"
@@ -36482,7 +36482,7 @@
   "scenario": "Snake bite, 30 min away from hospital:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Position (immobilize) (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Position (immobilize).",
   "explanation": "Exam answer: A. Position (immobilize) (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "WHO guidelines for snakebite management 2016"
@@ -36512,7 +36512,7 @@
    "D": "Blood gas"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Admission for cardiac (ECG) monitoring (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Admission for cardiac (ECG) monitoring.",
   "explanation": "Exam answer: C. Admission for cardiac (ECG) monitoring (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, toxicology"
@@ -36537,7 +36537,7 @@
   "scenario": "Scald burn, stridor:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Intubation (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Intubation.",
   "explanation": "Exam answer: A. Intubation (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, burns"
@@ -36567,7 +36567,7 @@
    "D": "Reassure and discharge home"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Urgent esophagoscopy (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Urgent esophagoscopy.",
   "explanation": "Endoscopy within 12–48 h (ideally 24 h) when ingestion is significant or uncertain, even without oral lesions",
   "references": [
    "V03 book question; ESPGHAN position paper on caustic ingestion 2017"
@@ -36592,7 +36592,7 @@
   "scenario": "Acetaminophen and NAC:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Early start within 8 hours reduce mortality (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Early start within 8 hours reduce mortality.",
   "explanation": "Exam answer: A. Early start within 8 hours reduce mortality (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Smilkstein MJ et al. N Engl J Med 1988; Fuhrman & Zimmerman, 6e"
@@ -36617,7 +36617,7 @@
   "scenario": "Severe deep abdominal pain, CT image of inflamed pancreas, diagnostic test:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Lipase (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Lipase.",
   "explanation": "Exam answer: A. Lipase (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Morinville VD et al. INSPPIRE, J Pediatr Gastroenterol Nutr 2012"
@@ -36642,7 +36642,7 @@
   "scenario": "CRRT, abnormal movements:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Hypocalcemia (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Hypocalcemia.",
   "explanation": "Exam answer: A. Hypocalcemia (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, CRRT"
@@ -36667,7 +36667,7 @@
   "scenario": "2-month-old, colicky pain, US finding:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Intussusception (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Intussusception.",
   "explanation": "Exam answer: A. Intussusception (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Fuhrman & Zimmerman, 6e, pediatric surgery"
@@ -36692,7 +36692,7 @@
   "scenario": "Brain hemorrhage, assessment for aneurysm:",
   "choices": {},
   "correctAnswer": "B",
-  "correctAnswerText": "Four-vessel angiography (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Four-vessel angiography.",
   "explanation": "Exam answer: B. Four-vessel angiography (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "V03 book question; Fuhrman & Zimmerman, 6e"
@@ -36717,7 +36717,7 @@
   "scenario": "TSS:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Clindamycin, penicillin (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Clindamycin, penicillin.",
   "explanation": "Exam answer: A. Clindamycin, penicillin (green highlight in V01 (yellow in Q1 and Q62)).\n\nStreptococcal TSS: penicillin + clindamycin",
   "references": [
    "Stevens DL et al. IDSA SSTI guideline 2014"
@@ -36742,7 +36742,7 @@
   "scenario": "3-year-old with fever, headache, neck stiffness; normal platelets and coagulation profile:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Start antibiotics immediately if LP and CT need to be delayed (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Start antibiotics immediately if LP and CT need to be delayed.",
   "explanation": "Exam answer: A. Start antibiotics immediately if LP and CT need to be delayed (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Tunkel AR et al. IDSA bacterial meningitis guideline 2004"
@@ -36767,7 +36767,7 @@
   "scenario": "Fulminant hepatitis A, lethargic, hyperreflexia, hepatic encephalopathy grade:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Grade III (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Grade III.",
   "explanation": "Exam answer: A. Grade III (green highlight in V01 (yellow in Q1 and Q62)).\n\nGrade II: drowsy/lethargic",
   "references": [
    "Fuhrman & Zimmerman, 6e, acute liver failure"
@@ -36792,7 +36792,7 @@
   "scenario": "8-month-old with intracranial hemorrhage and ecchymosis:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Screen for retinal hemorrhage (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Screen for retinal hemorrhage.",
   "explanation": "Exam answer: A. Screen for retinal hemorrhage (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Christian CW. AAP evaluation of suspected physical abuse, Pediatrics 2015"
@@ -36871,7 +36871,7 @@
    "C": "Rocuronium"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Hydromorphone (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Hydromorphone.",
   "explanation": "Exam answer: A. Hydromorphone (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "V03 book question; Fuhrman & Zimmerman, 6e, palliative care"
@@ -36896,7 +36896,7 @@
   "scenario": "Status epilepticus on ketamine and thiopental with burst suppression for 50 hours:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Weaning of thiopental by 25% every 3 h (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Weaning of thiopental by 25% every 3 h.",
   "explanation": "Exam answer: A. Weaning of thiopental by 25% every 3 h (green highlight in V01 (yellow in Q1 and Q62)).\n\nAfter 24–48 h of seizure control, wean anaesthetic infusions gradually (rates vary by protocol)",
   "references": [
    "Brophy GM et al. NCS status epilepticus guideline 2012"
@@ -36977,7 +36977,7 @@
   "scenario": "Kayexalate mistakenly given:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Fishbone — root cause analysis (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Fishbone — root cause analysis.",
   "explanation": "Exam answer: A. Fishbone — root cause analysis (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Joint Commission sentinel event policy"
@@ -37002,7 +37002,7 @@
   "scenario": "International patient safety goals:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Identify patients correctly, reduce the risk of falls, reduce the risk of health care-associated infections, safe surgery, safety of high-alert medications, effective communication (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Identify patients correctly, reduce the risk of falls, reduce the risk of health care-associated infections, safe surgery, safety of high-alert medications, effective communication.",
   "explanation": "Exam answer: A. Identify patients correctly, reduce the risk of falls, reduce the risk of health care-associated infections, safe surgery, safety of high-alert medications, effective communication (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Joint Commission International IPSG"
@@ -37027,7 +37027,7 @@
   "scenario": "Domains of quality:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Safe, effective, timely, efficient (avoiding waste), equitable, patient-centred (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Safe, effective, timely, efficient (avoiding waste), equitable, patient-centred.",
   "explanation": "Exam answer: A. Safe, effective, timely, efficient (avoiding waste), equitable, patient-centred (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "Institute of Medicine. Crossing the Quality Chasm, 2001"
@@ -37102,7 +37102,7 @@
   "scenario": "Oncology patient, medical error:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Disclose to the family (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Disclose to the family.",
   "explanation": "Exam answer: A. Disclose to the family (green highlight in V01 (yellow in Q1 and Q62)).",
   "references": [
    "AAP disclosure of adverse events, Pediatrics 2016"
@@ -37127,7 +37127,7 @@
   "scenario": "Cardiac patient, pre-procedure, had contact with (a patient with) RSV respiratory failure:",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Reassure, let the mother wear gloves and gown, hand washing, and proceed with the procedure (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Reassure, let the mother wear gloves and gown, hand washing, and proceed with the procedure.",
   "explanation": "Exam answer: A. Reassure, let the mother wear gloves and gown, hand washing, and proceed with the procedure (green highlight in V01 (yellow in Q1 and Q62)).\n\nAn exposed asymptomatic child may proceed if the procedure is urgent",
   "references": [
    "AAP Red Book 2024–2027, RSV"
@@ -37180,7 +37180,7 @@
    "B": "Larger sample size make the study more precise"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Larger sample size make the study more strong (green highlight (yellow in Q1 and Q62)).",
+  "correctAnswerText": "Larger sample size make the study more strong.",
   "explanation": "Exam answer: A. Larger sample size make the study more strong (green highlight in V01 (yellow in Q1 and Q62)).\n\nLarger sample size increases precision (narrower confidence intervals) and power",
   "references": [
    "Gordis Epidemiology 6e"
@@ -39497,12 +39497,12 @@
   "title": "Master 2017–2026 Q74",
   "scenario": "Hypertension with liver injury, kidney injury and MODS:",
   "choices": {
-   "A": "Esmolol (most likely)",
+   "A": "Esmolol",
    "B": "Nitroprusside"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Esmolol (most likely)",
-  "explanation": "Exam answer: A. Esmolol (most likely)\n\nKey point: Nitroprusside releases cyanide (cleared by the liver) and thiocyanate (cleared by the kidney); both accumulate in hepatic and renal failure (example).",
+  "correctAnswerText": "Esmolol",
+  "explanation": "Exam answer: A. Esmolol\n\nKey point: Nitroprusside releases cyanide (cleared by the liver) and thiocyanate (cleared by the kidney); both accumulate in hepatic and renal failure (example).",
   "references": [
    "Rogers 5e, PDF p. 3394  ·  AAP pediatric hypertension guideline 2017; V03 note\n“If the systolic BP remains above the desired range despite an adequate esmolol infusion, then nitroprusside, nicardipine, or dilitiazem may be added.”"
   ],
@@ -39821,12 +39821,12 @@
   "title": "Master 2017–2026 Q83",
   "scenario": "Hypokalemia — management:",
   "choices": {
-   "A": "Ca gluconate (author)",
-   "B": "KCl (V01 red correction)"
+   "A": "Ca gluconate",
+   "B": "KCl"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Ca gluconate (author)",
-  "explanation": "Exam answer: A. Ca gluconate (author)\n\nKey point: Hypokalemia is treated with K⁺ (oral, or IV 0.25–0.5 mEq/kg over 1–2 h for severe cases); calcium gluconate is for hyperkalemia.\n\nCalculation:\nIV KCl 0.25–0.5 mEq/kg over 1–2 h\nmax 1 mEq/kg/h with monitoring",
+  "correctAnswerText": "Ca gluconate",
+  "explanation": "Exam answer: A. Ca gluconate\n\nKey point: Hypokalemia is treated with K⁺ (oral, or IV 0.25–0.5 mEq/kg over 1–2 h for severe cases); calcium gluconate is for hyperkalemia.\n\nCalculation:\nIV KCl 0.25–0.5 mEq/kg over 1–2 h\nmax 1 mEq/kg/h with monitoring",
   "references": [
    "Rogers 5e, PDF p. 3226  ·  Fuhrman & Zimmerman, 6e (potassium disorders)\n“Early potassium replacement is important to correct the deficit.”"
   ],
@@ -47422,7 +47422,7 @@
    "B": "Retrospective cohort (added in V08)"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Retrospective cohort (added)",
+  "correctAnswerText": "Retrospective cohort",
   "explanation": "Exam answer: B. Retrospective cohort (added in V08)\n\nFollow patients with central lines for the outcome → cohort (retrospective cohort, V08)\n\nKey point: Cohort designs start with the exposure and measure incidence/relative risk; case–control starts with the outcome and gives odds ratios.\n\nCalculation:\nCohort: RR = [a/(a+b)] / [c/(c+d)]\nCase–control: OR = ad / bc",
   "references": [
    "Rogers 5e, PDF p. 251  ·  Gordis Epidemiology, 6e\n“If an investigator tries to conduct an RCT or cohort study for a rare disease or outcome of interest, a great deal of time and money would have to be expended, perhaps enrolling thousands …”"
@@ -52215,8 +52215,8 @@
    "D": "Methylmalonic acidemia Answer: B."
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Nonketotic hyperglycinemia (embedded answer)",
-  "explanation": "Exam answer: B. Nonketotic hyperglycinemia (embedded answer)\n\nKey point: Metabolic decompensation requires immediate catabolism reversal and toxin removal before the exact molecular diagnosis is complete.\n\nCalculation:\nCSF : plasma glycine ratio\n> 0.08 → diagnostic of NKH\n> 0.04 → suggestive\n(both samples drawn at the same time)",
+  "correctAnswerText": "Nonketotic hyperglycinemia",
+  "explanation": "Exam answer: B. Nonketotic hyperglycinemia\n\nKey point: Metabolic decompensation requires immediate catabolism reversal and toxin removal before the exact molecular diagnosis is complete.\n\nCalculation:\nCSF : plasma glycine ratio\n> 0.08 → diagnostic of NKH\n> 0.04 → suggestive\n(both samples drawn at the same time)",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 1824.; Harriet Lane Handbook, 2026, PDF page 472."
   ],
@@ -56567,8 +56567,8 @@
    "D": "Arterial system is disconnected Answer: A."
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Air in the system (embedded answer)",
-  "explanation": "Exam answer: A. Air in the system (embedded answer)\n\nKey point: Reliable invasive monitoring depends on correct anatomy, ultrasound technique and a distortion-free pressure system.",
+  "correctAnswerText": "Air in the system",
+  "explanation": "Exam answer: A. Air in the system\n\nKey point: Reliable invasive monitoring depends on correct anatomy, ultrasound technique and a distortion-free pressure system.",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2157.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1345."
   ],
@@ -56687,8 +56687,8 @@
    "E": "Administer IV fluids"
   },
   "correctAnswer": "D",
-  "correctAnswerText": "Catheterize the bladder (embedded answer)",
-  "explanation": "Exam answer: D. Catheterize the bladder (embedded answer)\n\nKey point: Kidney support is initiated for physiology-threatening complications, not an isolated creatinine value.",
+  "correctAnswerText": "Catheterize the bladder",
+  "explanation": "Exam answer: D. Catheterize the bladder\n\nKey point: Kidney support is initiated for physiology-threatening complications, not an isolated creatinine value.",
   "references": [
    "Pediatric Nephrology, 8th ed., PDF page 1398.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 134."
   ],
@@ -57081,8 +57081,8 @@
    "D": "increase LV contractility"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "Increase LV preload (handwritten; no printed key)",
-  "explanation": "Exam answer: Increase LV preload (handwritten; no printed key)\n\nMaintain or cautiously increase LV preload once echocardiography confirms dynamic LVOT obstruction, while avoiding tachycardia, afterload reduction and added inotropy\n\nKey point: Dynamic obstruction worsens when the ventricle is small, fast and hypercontractile; filling and slowing the heart widen the outflow tract.",
+  "correctAnswerText": "Increase LV preload",
+  "explanation": "Exam answer: Increase LV preload\n\nMaintain or cautiously increase LV preload once echocardiography confirms dynamic LVOT obstruction, while avoiding tachycardia, afterload reduction and added inotropy\n\nKey point: Dynamic obstruction worsens when the ventricle is small, fast and hypercontractile; filling and slowing the heart widen the outflow tract.",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 402.; AHA/ACC hypertrophic cardiomyopathy guideline, 2024."
   ],
