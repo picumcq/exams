@@ -5301,7 +5301,10 @@
   "id": 168,
   "title": "PICU Promotion 2025 Q88",
   "scenario": "You have brain dead patient in preparation for organ donation, what is needed from the following:",
-  "choices": {},
+  "choices": {
+   "A": "Thyroxine, steroid, desmopressin, insulin",
+   "B": "Thyroxine, steroid, insulin, erythropoietin"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Thyroxine, steroid, desmopressin, insulin",
   "explanation": "Exam answer: A. Thyroxine, steroid, desmopressin, insulin",
@@ -5314,7 +5317,7 @@
    "V02 (Noor's highlight · N32): A. Thyroxine, steroid, desmopressin, insulin",
    "V02 ink (Noor's handwriting): arabic note"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -28279,14 +28282,12 @@
   "title": "PICU Promotion 2019 Q83",
   "scenario": "Brain-dead donor being prepared for donation — what is needed?",
   "choices": {
-   "A": "Thyroxine",
-   "B": "Steroid",
-   "C": "Endothelin",
-   "D": "Insulin"
+   "A": "Thyroxine, steroid, desmopressin, insulin",
+   "B": "Thyroxine, steroid, insulin, erythropoietin"
   },
-  "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: No yellow key",
+  "correctAnswer": "A",
+  "correctAnswerText": "Thyroxine, steroid, desmopressin, insulin",
+  "explanation": "Exam answer: A. Thyroxine, steroid, desmopressin, insulin",
   "references": [
    "SCCM/AOPO donor management consensus 2015"
   ],
@@ -45497,14 +45498,12 @@
   "title": "Master 2017–2026 Q34",
   "scenario": "Brain-dead donor management\n\nBrain-dead donor being prepared for donation — what is needed?",
   "choices": {
-   "A": "Thyroxine",
-   "B": "Steroid",
-   "C": "Endothelin",
-   "D": "Insulin"
+   "A": "Thyroxine, steroid, desmopressin, insulin",
+   "B": "Thyroxine, steroid, insulin, erythropoietin"
   },
-  "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: No yellow key\n\nKey point: Loss of pituitary function causes DI and hemodynamic instability.",
+  "correctAnswer": "A",
+  "correctAnswerText": "Thyroxine, steroid, desmopressin, insulin",
+  "explanation": "Exam answer: A. Thyroxine, steroid, desmopressin, insulin\n\nKey point: Loss of pituitary function causes DI and hemodynamic instability.",
   "references": [
    "Rogers 5e, PDF p. 469  ·  SCCM/AOPO donor management consensus 2015\n“Many transplant centers and OPOs routinely administer triiodothyronine (T3) or thyroxine (T4) in addition to steroids (methylprednisolone), vasopressin, and, often, insulin to stable and unstable braindead donors.”"
   ],
