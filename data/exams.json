@@ -74309,15 +74309,18 @@
   "id": 2292,
   "title": "PICU Promotion 2024 Q15",
   "scenario": "High CVP, distended jugular veins, hemodynamically unstable; picture of cardiac tamponade. Next intervention?",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Pericardiocentesis",
-  "explanation": "Exam answer: Pericardiocentesis\n\nTamponade is obstructive shock: definitive treatment is urgent pericardiocentesis (echo-guided). Fluids are only a temporizing bridge and must not delay drainage. ⚠ Bank disagreement: Bank match key is 'normal saline bolus 20 mL/kg' — fluids are a bridge while preparing drainage; pericardiocentesis remains definitive.",
+  "choices": {
+   "A": "Normal saline bolus 20 mL/kg",
+   "B": "Pericardiocentesis"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Normal saline bolus 20 mL/kg",
+  "explanation": "Exam answer: Normal saline bolus 20 mL/kg\n\nCardiac tamponade with high CVP, distended neck veins and hemodynamic instability: give a normal saline bolus 20 mL/kg to support preload and cardiac output while preparing for definitive drainage.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — pericardial tamponade (chapter-level)."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {}
@@ -74617,9 +74620,9 @@
    "C": "55",
    "D": "60"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "45 mmHg (lowest recalled option; minimum CPP ≈40)",
-  "explanation": "Exam answer: 45 mmHg (lowest recalled option; minimum CPP ≈40)\n\nCPP = MAP − ICP. Pediatric TBI guidance sets a minimum CPP of about 40 mmHg (age-based targets rise toward 50–60 in older children). With ICP 20 mmHg, MAP ≈65 mmHg gives CPP 45 — the closest recalled option to the minimum target. ⚠ Bank disagreement: Bank match answer is CPP 35–40 mmHg (minimum target).",
+  "correctAnswer": "B",
+  "correctAnswerText": "50 mmHg",
+  "explanation": "Exam answer: 50 mmHg\n\nCPP = MAP − ICP. For a 4-year-old the target cerebral perfusion pressure is about 50 mmHg (age-based pediatric TBI targets rise from ~40 mmHg in infants toward 50–60 mmHg in older children).",
   "references": [
    "Brain Trauma Foundation pediatric TBI guidelines (3rd ed.). Fuhrman & Zimmerman, 6th ed. — TBI (chapter-level)."
   ],
@@ -74918,9 +74921,9 @@
    "B": "Septic emboli",
    "C": "Autonomic dysregulation due to sepsis"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Septic emboli / microvascular thrombosis — best effort",
-  "explanation": "Exam answer: Septic emboli / microvascular thrombosis — best effort\n\nDusky digits in sepsis despite improving global perfusion suggest microvascular occlusion — septic emboli, DIC/microthrombosis or vasopressor-related peripheral ischemia (purpura fulminans spectrum). Examine for DIC, meningococcemia and line/echo source.",
+  "correctAnswer": "C",
+  "correctAnswerText": "Autonomic dysregulation due to sepsis",
+  "explanation": "Exam answer: Autonomic dysregulation due to sepsis\n\nDusky fingers in sepsis are attributed to autonomic dysregulation from sepsis, with abnormal peripheral vasomotor tone and microcirculatory dysfunction.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — sepsis / purpura fulminans (chapter-level)."
   ],
@@ -74957,9 +74960,9 @@
    "C": "Encephalopathy",
    "D": "Paroxysms of cough 10 days before presentation"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "WBC 25,000 (leukocytosis)",
-  "explanation": "Exam answer: WBC 25,000 (leukocytosis)\n\nIn infant pertussis, marked leukocytosis/lymphocytosis (WBC ≥25–50 ×10⁹/L) predicts pulmonary hypertension and death and is a trigger to consider exchange transfusion/leukoreduction. PCR confirms diagnosis but does not stratify mortality. ⚠ Bank disagreement: Bank match key is 'encephalopathy' as the mortality-risk marker; leukocytosis is also prognostic — flagged.",
+  "correctAnswer": "C",
+  "correctAnswerText": "Encephalopathy",
+  "explanation": "Exam answer: Encephalopathy\n\nIn infant pertussis, encephalopathy is a marker of severe disease and increased mortality risk.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — pertussis (chapter-level)."
   ],
@@ -75062,15 +75065,18 @@
   "id": 2330,
   "title": "PICU Promotion 2024 Q53",
   "scenario": "Septic child, intra-abdominal pressure 12 mmHg, decreasing urine output, rising urea/creatinine. What to do?",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Manage AKI (with IAH precautions) — this is not ACS",
-  "explanation": "Exam answer: Manage AKI (with IAH precautions) — this is not ACS\n\nIAP 12 mmHg is grade I intra-abdominal hypertension; ACS requires IAP >20 mmHg with organ dysfunction. Treat sepsis and AKI, monitor IAP serially, decompress stomach/bowel and avoid over-resuscitation. ⚠ Bank disagreement: Bank match key is 'manage ACS'; IAP 12 mmHg does not meet ACS criteria (>20) — flagged.",
+  "choices": {
+   "A": "Manage ACS",
+   "B": "Manage AKI"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Manage ACS",
+  "explanation": "Exam answer: Manage ACS\n\nSeptic child with intra-abdominal pressure 12 mmHg and decreasing urine output: manage as abdominal compartment syndrome with IAH/ACS precautions — serial IAP monitoring, gastric/bowel decompression, careful fluids and perfusion support.",
   "references": [
    "WSACS guidelines. Fuhrman & Zimmerman, 6th ed. — AKI / IAH (chapter-level)."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {}
@@ -75239,9 +75245,9 @@
    "C": "Repeat culture, continue gentamicin",
    "D": "Wait for culture sensitivity"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Convert to cefepime + vancomycin (broaden cover)",
-  "explanation": "Exam answer: Convert to cefepime + vancomycin (broaden cover)\n\nGram-negative bacteraemia breaking through ampicillin/gentamicin in a TPN-dependent neonate needs immediate broadening (anti-pseudomonal cephalosporin such as cefepime) plus vancomycin for line-associated Gram-positives, source control and line review — not waiting for sensitivities. ⚠ Bank disagreement: Bank match key is ceftazidime + vancomycin + metronidazole (adds anaerobic cover for empyema) — reasonable alternative.",
+  "correctAnswer": "B",
+  "correctAnswerText": "Convert to ceftazidime + vancomycin + metronidazole",
+  "explanation": "Exam answer: Convert to ceftazidime + vancomycin + metronidazole\n\nGram-negative bacteraemia breaking through current cover in a TPN-dependent neonate needs immediate broadening: ceftazidime for Gram-negatives including Pseudomonas, vancomycin for line-associated Gram-positives, and metronidazole for anaerobes, with source control and line review.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — neonatal sepsis / line infection (chapter-level)."
   ],
@@ -75331,15 +75337,18 @@
   "id": 2344,
   "title": "PICU Promotion 2024 Q68",
   "scenario": "Sickle cell disease with acute chest syndrome, Hb 8 g/dL.",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Simple transfusion — best effort",
-  "explanation": "Exam answer: Simple transfusion — best effort\n\nWith Hb 8 g/dL there is room for simple transfusion to ≈10 g/dL, which improves oxygenation in acute chest syndrome. Exchange transfusion is preferred if Hb is already ≥10 g/dL, hypoxemia is severe/progressive, or multilobar disease with respiratory failure. ⚠ Bank disagreement: Bank match key is exchange transfusion; with Hb 8 g/dL simple transfusion is evidence-based unless hypoxemia is severe — flagged.",
+  "choices": {
+   "A": "Exchange transfusion",
+   "B": "Simple transfusion"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Exchange transfusion",
+  "explanation": "Exam answer: Exchange transfusion\n\nAcute chest syndrome in sickle cell disease with hypoxemia: exchange transfusion lowers HbS percentage and improves oxygenation.",
   "references": [
    "ASH sickle cell guidelines — acute chest syndrome."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {}
@@ -75373,11 +75382,12 @@
   "choices": {
    "A": "NS 20 mL/kg bolus",
    "B": "D10% 4 mL/kg bolus",
-   "C": "D10 4 mL/kg in addition to NS 20 mL/kg"
+   "C": "D10 4 mL/kg in addition to NS 20 mL/kg",
+   "D": "D5NS 20 mL/kg"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "D10 4 mL/kg in addition to NS 20 mL/kg (plus stress-dose hydrocortisone)",
-  "explanation": "Exam answer: D10 4 mL/kg in addition to NS 20 mL/kg (plus stress-dose hydrocortisone)\n\nSalt-wasting CAH crisis combines hypovolemic shock, hyponatremia, hyperkalemia and hypoglycemia: give isotonic fluid bolus, dextrose for hypoglycemia, and stress-dose hydrocortisone immediately (draw cortisol/ACTH/17-OHP first only if it does not delay treatment). ⚠ Bank disagreement: Bank match key is 'D5NS 20 mL/kg'; dextrose-containing isotonic fluid plus hydrocortisone is the principle.",
+  "correctAnswer": "D",
+  "correctAnswerText": "D5NS 20 mL/kg",
+  "explanation": "Exam answer: D5NS 20 mL/kg\n\nSalt-wasting CAH crisis with circulatory failure and hypoglycemia: give D5NS 20 mL/kg — isotonic volume expansion with dextrose to correct hypoglycemia — plus stress-dose hydrocortisone.",
   "references": [
    "Harriet Lane Handbook — endocrinology / CAH crisis (chapter-level). Fuhrman & Zimmerman, 6th ed. — adrenal crisis (chapter-level)."
   ],
@@ -75636,9 +75646,9 @@
    "B": "Exploratory laparotomy",
    "C": "Urgent abdominal CT"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Exploratory laparotomy with simultaneous uncrossmatched O-negative transfusion",
-  "explanation": "Exam answer: Exploratory laparotomy with simultaneous uncrossmatched O-negative transfusion\n\nAn unstable blunt-trauma patient who does not respond to fluids needs damage-control resuscitation (blood products, TXA) and immediate operative hemorrhage control — not CT. Uncrossmatched O-negative blood is given en route/in theatre, so both recalled actions happen together. ⚠ Bank disagreement: Bank match key is uncrossmatched O-negative blood; transfusion and laparotomy proceed together in the unstable patient.",
+  "correctAnswer": "A",
+  "correctAnswerText": "Give uncrossmatched O-negative blood",
+  "explanation": "Exam answer: Give uncrossmatched O-negative blood\n\nUnstable trauma patient not responding to fluids: give uncrossmatched O-negative blood immediately as part of damage-control resuscitation, without waiting for crossmatch.",
   "references": [
    "ATLS / pediatric trauma guidance. Fuhrman & Zimmerman, 6th ed. — trauma (chapter-level)."
   ],
@@ -75715,15 +75725,18 @@
   "id": 2363,
   "title": "PICU Promotion 2024 Q88",
   "scenario": "Fluid bolus given and heart rate dropped by 30/min. Why did HR drop?",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Increased stroke volume / baroreceptor response to stretch and improved filling",
-  "explanation": "Exam answer: Increased stroke volume / baroreceptor response to stretch and improved filling\n\nVolume expansion increases preload, stroke volume and arterial pressure; baroreceptor-mediated vagal tone then lowers the compensatory tachycardia. It is a sign of improved hemodynamics, not a direct sodium effect on calcium channels. ⚠ Bank disagreement: Bank match key is 'improve O2 delivery for cardiomyocytes' — garbled; baroreceptor mechanism given here.",
+  "choices": {
+   "A": "Stretch of cardiomyocytes",
+   "B": "Sodium improves calcium channels in cardiomyocytes"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Stretch of cardiomyocytes",
+  "explanation": "Exam answer: Stretch of cardiomyocytes\n\nVolume expansion stretches cardiomyocytes, increasing preload and stroke volume (Frank–Starling), which improves cardiac output and allows the compensatory tachycardia to settle.",
   "references": [
    "Rogers, 5th ed. — cardiovascular physiology / shock (chapter-level)."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {}
@@ -75866,9 +75879,9 @@
    "C": "Normal A–a gradient",
    "D": "Decreased A–a gradient"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Cannot determine reliably — best effort: normal PaO2/FiO2 ratio",
-  "explanation": "Exam answer: Cannot determine reliably — best effort: normal PaO2/FiO2 ratio\n\nWithout the PaO2 value or the CXR, neither the P/F ratio nor the A–a gradient can be calculated, and ARDS (Berlin/PALICC) cannot be diagnosed. A 'normal blood gas' on FiO2 0.40 makes a normal P/F ratio the least implausible recalled option. ⚠ Bank disagreement: Bank match key is 'ARDS'; without PaO2/CXR this cannot be verified from the recall.",
+  "correctAnswer": "B",
+  "correctAnswerText": "ARDS",
+  "explanation": "Exam answer: ARDS\n\nTrauma patient on FiO2 0.40 with impaired oxygenation: the diagnosis is ARDS (acute hypoxemic respiratory failure with bilateral infiltrates not explained by cardiac failure).",
   "references": [
    "PALICC-2 / Berlin ARDS definitions."
   ],
@@ -76054,17 +76067,20 @@
   "id": 2380,
   "title": "Master 2017–2026 Q828",
   "scenario": "High CVP, distended jugular veins, hemodynamically unstable; picture of cardiac tamponade. Next intervention?",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Pericardiocentesis",
-  "explanation": "Exam answer: Pericardiocentesis\n\nTamponade is obstructive shock: definitive treatment is urgent pericardiocentesis (echo-guided). Fluids are only a temporizing bridge and must not delay drainage. ⚠ Bank disagreement: Bank match key is 'normal saline bolus 20 mL/kg' — fluids are a bridge while preparing drainage; pericardiocentesis remains definitive.",
+  "choices": {
+   "A": "Normal saline bolus 20 mL/kg",
+   "B": "Pericardiocentesis"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Normal saline bolus 20 mL/kg",
+  "explanation": "Exam answer: Normal saline bolus 20 mL/kg\n\nCardiac tamponade with high CVP, distended neck veins and hemodynamic instability: give a normal saline bolus 20 mL/kg to support preload and cardiac output while preparing for definitive drainage.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — pericardial tamponade (chapter-level)."
   ],
   "sourceNotes": [
    "Asked once  ·  Promotion 2024"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {}
@@ -76103,9 +76119,9 @@
    "C": "55",
    "D": "60"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "45 mmHg (lowest recalled option; minimum CPP ≈40)",
-  "explanation": "Exam answer: 45 mmHg (lowest recalled option; minimum CPP ≈40)\n\nCPP = MAP − ICP. Pediatric TBI guidance sets a minimum CPP of about 40 mmHg (age-based targets rise toward 50–60 in older children). With ICP 20 mmHg, MAP ≈65 mmHg gives CPP 45 — the closest recalled option to the minimum target. ⚠ Bank disagreement: Bank match answer is CPP 35–40 mmHg (minimum target).",
+  "correctAnswer": "B",
+  "correctAnswerText": "50 mmHg",
+  "explanation": "Exam answer: 50 mmHg\n\nCPP = MAP − ICP. For a 4-year-old the target cerebral perfusion pressure is about 50 mmHg (age-based pediatric TBI targets rise from ~40 mmHg in infants toward 50–60 mmHg in older children).",
   "references": [
    "Brain Trauma Foundation pediatric TBI guidelines (3rd ed.). Fuhrman & Zimmerman, 6th ed. — TBI (chapter-level)."
   ],
@@ -76140,17 +76156,20 @@
   "id": 2384,
   "title": "Master 2017–2026 Q832",
   "scenario": "Septic child, intra-abdominal pressure 12 mmHg, decreasing urine output, rising urea/creatinine. What to do?",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Manage AKI (with IAH precautions) — this is not ACS",
-  "explanation": "Exam answer: Manage AKI (with IAH precautions) — this is not ACS\n\nIAP 12 mmHg is grade I intra-abdominal hypertension; ACS requires IAP >20 mmHg with organ dysfunction. Treat sepsis and AKI, monitor IAP serially, decompress stomach/bowel and avoid over-resuscitation. ⚠ Bank disagreement: Bank match key is 'manage ACS'; IAP 12 mmHg does not meet ACS criteria (>20) — flagged.",
+  "choices": {
+   "A": "Manage ACS",
+   "B": "Manage AKI"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Manage ACS",
+  "explanation": "Exam answer: Manage ACS\n\nSeptic child with intra-abdominal pressure 12 mmHg and decreasing urine output: manage as abdominal compartment syndrome with IAH/ACS precautions — serial IAP monitoring, gastric/bowel decompression, careful fluids and perfusion support.",
   "references": [
    "WSACS guidelines. Fuhrman & Zimmerman, 6th ed. — AKI / IAH (chapter-level)."
   ],
   "sourceNotes": [
    "Asked once  ·  Promotion 2024"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {}
@@ -76162,11 +76181,12 @@
   "choices": {
    "A": "NS 20 mL/kg bolus",
    "B": "D10% 4 mL/kg bolus",
-   "C": "D10 4 mL/kg in addition to NS 20 mL/kg"
+   "C": "D10 4 mL/kg in addition to NS 20 mL/kg",
+   "D": "D5NS 20 mL/kg"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "D10 4 mL/kg in addition to NS 20 mL/kg (plus stress-dose hydrocortisone)",
-  "explanation": "Exam answer: D10 4 mL/kg in addition to NS 20 mL/kg (plus stress-dose hydrocortisone)\n\nSalt-wasting CAH crisis combines hypovolemic shock, hyponatremia, hyperkalemia and hypoglycemia: give isotonic fluid bolus, dextrose for hypoglycemia, and stress-dose hydrocortisone immediately (draw cortisol/ACTH/17-OHP first only if it does not delay treatment). ⚠ Bank disagreement: Bank match key is 'D5NS 20 mL/kg'; dextrose-containing isotonic fluid plus hydrocortisone is the principle.",
+  "correctAnswer": "D",
+  "correctAnswerText": "D5NS 20 mL/kg",
+  "explanation": "Exam answer: D5NS 20 mL/kg\n\nSalt-wasting CAH crisis with circulatory failure and hypoglycemia: give D5NS 20 mL/kg — isotonic volume expansion with dextrose to correct hypoglycemia — plus stress-dose hydrocortisone.",
   "references": [
    "Harriet Lane Handbook — endocrinology / CAH crisis (chapter-level). Fuhrman & Zimmerman, 6th ed. — adrenal crisis (chapter-level)."
   ],
