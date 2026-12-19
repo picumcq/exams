@@ -74039,10 +74039,10 @@
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {
-   "explanation": [
+   "question": [
     {
      "src": "images/exams/promotion-2024-q3.png",
-     "label": "Original recall image",
+     "label": "Question image",
      "caption": "PICU Promotion 2024 Q3"
     }
    ]
@@ -74179,10 +74179,10 @@
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {
-   "explanation": [
+   "question": [
     {
      "src": "images/exams/promotion-2024-q9.png",
-     "label": "Original recall image",
+     "label": "Question image",
      "caption": "PICU Promotion 2024 Q9"
     }
    ]
@@ -74209,10 +74209,10 @@
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {
-   "explanation": [
+   "question": [
     {
      "src": "images/exams/promotion-2024-q10.png",
-     "label": "Original recall image",
+     "label": "Question image",
      "caption": "PICU Promotion 2024 Q10"
     }
    ]
@@ -74477,10 +74477,10 @@
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {
-   "explanation": [
+   "question": [
     {
      "src": "images/exams/promotion-2024-q23.png",
-     "label": "Original recall image",
+     "label": "Question image",
      "caption": "PICU Promotion 2024 Q23"
     }
    ]
@@ -74862,10 +74862,10 @@
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {
-   "explanation": [
+   "question": [
     {
      "src": "images/exams/promotion-2024-q42.png",
-     "label": "Original recall image",
+     "label": "Question image",
      "caption": "PICU Promotion 2024 Q42"
     }
    ]
@@ -76041,10 +76041,10 @@
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
-   "explanation": [
+   "question": [
     {
      "src": "images/exams/promotion-2024-q9.png",
-     "label": "Original recall image",
+     "label": "Question image",
      "caption": "PICU Promotion 2024 Q9"
     }
    ]
