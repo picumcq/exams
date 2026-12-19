@@ -708,3 +708,72 @@ a{color:var(--blue);text-decoration:none}
   font-size:12.5px;font-weight:600;color:#aebadd}
 @media (max-width:520px){.lightbox-nav{width:42px;height:42px}.lightbox-nav.prev{left:6px}.lightbox-nav.next{right:6px}}
 @media (prefers-reduced-motion:reduce){.lightbox{animation:none}}
+
+/* ---------- Aa: whole-app text scaling ---------- */
+:root{--app-font-scale:1}
+body{font-size:calc(16px * var(--app-font-scale,1))}
+.eyebrow{font-size:calc(13px * var(--app-font-scale,1))}
+.last-update{font-size:calc(13px * var(--app-font-scale,1))}
+.subtitle{font-size:calc(16px * var(--app-font-scale,1))}
+.section-title{font-size:calc(22px * var(--app-font-scale,1))}
+.hero-copy h2{font-size:calc(25px * var(--app-font-scale,1))}
+.hero-copy p{font-size:calc(15.5px * var(--app-font-scale,1))}
+.pill-btn{font-size:calc(15.5px * var(--app-font-scale,1))}
+.stat strong{font-size:calc(26px * var(--app-font-scale,1))}
+.stat small{font-size:calc(13px * var(--app-font-scale,1))}
+.row-main strong{font-size:calc(16.5px * var(--app-font-scale,1))}
+.row-main small{font-size:calc(13.5px * var(--app-font-scale,1))}
+.count{font-size:calc(15px * var(--app-font-scale,1))}
+.feature-card strong{font-size:calc(22px * var(--app-font-scale,1))}
+.feature-card small{font-size:calc(13.5px * var(--app-font-scale,1))}
+.feature-count{font-size:calc(13.5px * var(--app-font-scale,1))}
+.search input{font-size:calc(16.5px * var(--app-font-scale,1))}
+.master-copy strong{font-size:calc(23px * var(--app-font-scale,1))}
+.master-copy small{font-size:calc(14px * var(--app-font-scale,1))}
+.master-go{font-size:calc(14px * var(--app-font-scale,1))}
+.sheet h2{font-size:calc(27px * var(--app-font-scale,1))}
+.segmented button{font-size:calc(15.5px * var(--app-font-scale,1))}
+.hint{font-size:calc(14.5px * var(--app-font-scale,1))}
+.toggle-row{font-size:calc(16px * var(--app-font-scale,1))}
+.chips button{font-size:calc(14px * var(--app-font-scale,1))}
+.primary{font-size:calc(17px * var(--app-font-scale,1))}
+.ghost{font-size:calc(16.5px * var(--app-font-scale,1))}
+.quiz-title strong{font-size:calc(16.5px * var(--app-font-scale,1))}
+.quiz-title small{font-size:calc(12.5px * var(--app-font-scale,1))}
+.q-chip{font-size:calc(13px * var(--app-font-scale,1))}
+.appeared-in{font-size:calc(13px * var(--app-font-scale,1))}
+.explanation h4{font-size:calc(15px * var(--app-font-scale,1))}
+.figures figcaption{font-size:calc(13.5px * var(--app-font-scale,1))}
+.data-table table{font-size:calc(14px * var(--app-font-scale,1))}
+.grid-nums button{font-size:calc(15.5px * var(--app-font-scale,1))}
+.drawer-head h2{font-size:calc(26px * var(--app-font-scale,1))}
+.drawer-search input{font-size:calc(15.5px * var(--app-font-scale,1))}
+.drawer-stem{font-size:calc(14.5px * var(--app-font-scale,1))}
+.drawer-empty{font-size:calc(15px * var(--app-font-scale,1))}
+.search-head h1{font-size:calc(34px * var(--app-font-scale,1))}
+.search-head .subtitle{font-size:calc(14.5px * var(--app-font-scale,1))}
+.search-big input{font-size:calc(17.5px * var(--app-font-scale,1))}
+.filter-chips button{font-size:calc(13.5px * var(--app-font-scale,1))}
+.suggest-chips button{font-size:calc(14px * var(--app-font-scale,1))}
+.search-count{font-size:calc(13.5px * var(--app-font-scale,1))}
+.search-result-meta{font-size:calc(12.5px * var(--app-font-scale,1))}
+.search-result-snippet{font-size:calc(15px * var(--app-font-scale,1))}
+.continue-copy strong{font-size:calc(23px * var(--app-font-scale,1))}
+.continue-copy small{font-size:calc(14px * var(--app-font-scale,1))}
+.continue-go{font-size:calc(14px * var(--app-font-scale,1))}
+.search-more{margin-top:14px}
+/* ---------- sticky note: dark variant ---------- */
+[data-theme="dark"] .note-panel{color:#f2e7bd;background:linear-gradient(180deg,#2b2410,#221b09);border-color:rgba(201,162,39,.55);box-shadow:0 30px 80px rgba(0,0,0,.65)}
+[data-theme="dark"] .note-title{color:#e6c65c}
+[data-theme="dark"] .note-title small{color:#cdb872;background:rgba(201,162,39,.18)}
+[data-theme="dark"] .note-modes{background:rgba(201,162,39,.14)}
+[data-theme="dark"] .note-modes button{color:#cdb872}
+[data-theme="dark"] .note-modes button.active{background:#3a2f14;color:#f5eeda;box-shadow:0 3px 10px rgba(0,0,0,.4)}
+[data-theme="dark"] .note-close{background:rgba(201,162,39,.16);color:#e6c65c}
+[data-theme="dark"] .note-tool{color:#e6c65c;background:rgba(201,162,39,.12)}
+[data-theme="dark"] .note-tools-sep{background:rgba(201,162,39,.3)}
+[data-theme="dark"] .note-resize i{background:rgba(230,198,92,.5)}
+[data-theme="dark"] .note-canvas-wrap{background:repeating-linear-gradient(180deg,transparent,transparent 35px,rgba(230,198,92,.13) 35px,rgba(230,198,92,.13) 36px),#1d1810;border-color:rgba(201,162,39,.3);box-shadow:inset 0 2px 10px rgba(0,0,0,.35)}
+[data-theme="dark"] .note-text{background:repeating-linear-gradient(180deg,transparent,transparent 35px,rgba(230,198,92,.13) 35px,rgba(230,198,92,.13) 36px),#1d1810;color:#f5eeda;border-color:rgba(201,162,39,.3)}
+[data-theme="dark"] .note-empty{color:#a08c4f}
+[data-theme="dark"] .note-foot{color:#cdb872}

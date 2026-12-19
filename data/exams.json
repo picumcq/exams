@@ -233,7 +233,7 @@
   "correctAnswerText": "decreased oxygen delivery",
   "explanation": "Exam answer: decreased oxygen delivery",
   "references": [
-   "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 600.; Paediatric Cardiac Handbook, PDF page 26."
+   "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 600.; Pediatric Cardiac Handbook, PDF page 26."
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -258,7 +258,7 @@
   "correctAnswerText": "heparin bolus",
   "explanation": "Exam answer: heparin bolus\n\nGive IV unfractionated heparin if bleeding risk permits and urgently activate the shunt-obstruction pathway",
   "references": [
-   "Paediatric Cardiac Handbook, PDF page 18.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2431."
+   "Pediatric Cardiac Handbook, PDF page 18.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2431."
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -2314,7 +2314,7 @@
  {
   "id": 92,
   "title": "PICU Promotion 2025 Q12",
-  "scenario": "13 years came with vomitingg , abdominal pain Dyspnea , Echo shows anterior moderate to sever pericardial effusion , blood pressure 95/60 , HR 144 , what is next step of management ?",
+  "scenario": "13 years came with vomitingg , abdominal pain Dyspnea , Echo shows anterior moderate to severe pericardial effusion , blood pressure 95/60 , HR 144 , what is next step of management ?",
   "choices": {
    "A": "Colchicine",
    "B": "Lasix",
@@ -2681,7 +2681,7 @@
   "correctAnswerText": "Calcium gluconate",
   "explanation": null,
   "references": [
-   "Fuhrman & Zimmerman, 6e, hyperkalaemia"
+   "Fuhrman & Zimmerman, 6e, hyperkalemia"
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -3116,7 +3116,7 @@
  {
   "id": 120,
   "title": "PICU Promotion 2025 Q40",
-  "scenario": "4 years , with vomiting and diarrhoea , jaundice and ascites , coagulopathy , What different liver failure from DIC ?",
+  "scenario": "4 years , with vomiting and diarrhea , jaundice and ascites , coagulopathy , What different liver failure from DIC ?",
   "choices": {
    "A": "Thrombocytopenia predominant in AFLF",
    "B": "Factor VII,VIII,PT,PTT will affected in AFLF",
@@ -3350,7 +3350,7 @@
  {
   "id": 128,
   "title": "PICU Promotion 2025 Q48",
-  "scenario": "sever ARDS on mechanical ventilation required FiO2 0.9, PEEP 10, PaO2 still 45. Most effective next intervention?",
+  "scenario": "severe ARDS on mechanical ventilation required FiO2 0.9, PEEP 10, PaO2 still 45. Most effective next intervention?",
   "choices": {
    "A": "Increase FiO2",
    "B": "Prone positioning",
@@ -3379,7 +3379,7 @@
  {
   "id": 129,
   "title": "PICU Promotion 2025 Q49",
-  "scenario": "case of bronchiolitis admitted to general pediatric ward on HFNC with co2 retention 75 with sever distress and desaturation 88%, hypoactive immediate management ?",
+  "scenario": "case of bronchiolitis admitted to general pediatric ward on HFNC with co2 retention 75 with severe distress and desaturation 88%, hypoactive immediate management ?",
   "choices": {
    "A": "Increase FiO2",
    "B": "Intubate",
@@ -3926,7 +3926,7 @@
  {
   "id": 148,
   "title": "PICU Promotion 2025 Q68",
-  "scenario": "Alkali ingestion with sever stridor , what best next management ?",
+  "scenario": "Alkali ingestion with severe stridor , what best next management ?",
   "choices": {
    "A": "Intubate with emergent tracheostomy",
    "B": "Observe",
@@ -4062,8 +4062,8 @@
   "scenario": "Toxic Shock Syndrome with group A streptococcus , what best abx ?",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Clindamycin, penicillin",
-  "explanation": "Exam answer: A. Clindamycin, penicillin",
+  "correctAnswerText": "Vancomycin, ceftriaxone, clindamycin",
+  "explanation": "Exam answer: Vancomycin, ceftriaxone, clindamycin",
   "references": [
    "Stevens DL et al. IDSA SSTI 2014"
   ],
@@ -5051,7 +5051,7 @@
  {
   "id": 190,
   "title": "PICU Promotion 2018 Q7",
-  "scenario": "Child with a recurrent brain tumour; decision for DNR. What is the concept of DNR in this patient?",
+  "scenario": "Child with a recurrent brain tumor; decision for DNR. What is the concept of DNR in this patient?",
   "choices": {
    "A": "Beneficence",
    "B": "Non-maleficence",
@@ -6683,7 +6683,7 @@
  {
   "id": 253,
   "title": "PICU Final 2018 Q31",
-  "scenario": "Advanced terminal brain tumour; DNR to be signed based on:",
+  "scenario": "Advanced terminal brain tumor; DNR to be signed based on:",
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "Justice, beneficence, non-maleficence",
@@ -8690,7 +8690,7 @@
   "correctAnswerText": "Administer a 100-U/kg bolus of heparin",
   "explanation": null,
   "references": [
-   "Paediatric Cardiac Handbook, PDF page 18.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 600."
+   "Pediatric Cardiac Handbook, PDF page 18.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 600."
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -8809,7 +8809,7 @@
   "correctAnswerText": "Start prostaglandin",
   "explanation": "Exam answer: Start prostaglandin",
   "references": [
-   "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2396.; Paediatric Cardiac Handbook, PDF page 36."
+   "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2396.; Pediatric Cardiac Handbook, PDF page 36."
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -9204,7 +9204,7 @@
  {
   "id": 345,
   "title": "PICU Final 2024 Q37",
-  "scenario": "10 yrs old female with sever myocarditis, deteriorating further and she booked for heart transplant the best bridging option is:",
+  "scenario": "10 yrs old female with severe myocarditis, deteriorating further and she booked for heart transplant the best bridging option is:",
   "choices": {
    "A": "VA ECMO",
    "B": "LVAD",
@@ -9333,7 +9333,7 @@
  {
   "id": 349,
   "title": "PICU Final 2024 Q41",
-  "scenario": "Case with acute abdomen sever lower abdominal pain with guarding, Lab RBS high, HCO3 10, PH 7.1, What to do next",
+  "scenario": "Case with acute abdomen severe lower abdominal pain with guarding, Lab RBS high, HCO3 10, PH 7.1, What to do next",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Ultrasound and pediatric surgical consultation",
@@ -9684,7 +9684,7 @@
   "scenario": "Case of toxic shock syndrome, picuture , what most feared complication",
   "choices": {
    "A": "Necrotizing fasciitis",
-   "B": "Sever myalgia",
+   "B": "Severe myalgia",
    "C": "Skin blisters"
   },
   "correctAnswer": "A",
@@ -9877,7 +9877,7 @@
  {
   "id": 366,
   "title": "PICU Final 2024 Q58",
-  "scenario": "Patient post OR intubated had sever abdominal pain , given 1 mcg/kg fentanyl then another dose of 3mcg/kg for pain the developed high PIP 32, what next step",
+  "scenario": "Patient post OR intubated had severe abdominal pain , given 1 mcg/kg fentanyl then another dose of 3mcg/kg for pain the developed high PIP 32, what next step",
   "choices": {
    "A": "Muscle relaxant",
    "B": "Naloxone",
@@ -10356,7 +10356,7 @@
   "correctAnswerText": "Reduce FiO2 to 0.21.",
   "explanation": "Exam answer: Reduce FiO2 to 0.21.",
   "references": [
-   "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2389.; Paediatric Cardiac Handbook, PDF page 18."
+   "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2389.; Pediatric Cardiac Handbook, PDF page 18."
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -10653,8 +10653,9 @@
   "scenario": "patient with mediastinal mass in the CT chest what is your concern during management ?",
   "choices": {
    "A": "tracheostomy",
-   "B": "neuromuscular blocker -fiberoptic scope",
-   "C": "bigger size intubation"
+   "B": "neuromuscular blocker",
+   "C": "fiberoptic scope",
+   "D": "bigger size intubation"
   },
   "correctAnswer": "B",
   "correctAnswerText": "Neuromuscular blocker",
@@ -11055,7 +11056,7 @@
   "correctAnswerText": "phenylephrine",
   "explanation": "Exam answer: A. phenylephrine",
   "references": [
-   "Paediatric Cardiac Handbook, PDF page 48.; Harriet Lane Handbook, 2026, PDF page 241."
+   "Pediatric Cardiac Handbook, PDF page 48.; Harriet Lane Handbook, 2026, PDF page 241."
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -12295,7 +12296,7 @@
  {
   "id": 451,
   "title": "PICU Promotion 2026 Q4",
-  "scenario": "2-year-old, 2 days of fever, vomiting and diarrhoea: CRT 5 s, weak pulses, cold. Received 20 ml/kg NS, then HR ↓ by 30.",
+  "scenario": "2-year-old, 2 days of fever, vomiting and diarrhea: CRT 5 s, weak pulses, cold. Received 20 ml/kg NS, then HR ↓ by 30.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Sodium in cardiomyocyte → ↑ Ca2+ co-transport + contractility",
@@ -12952,7 +12953,7 @@
    "A": "↑ RR",
    "B": "↑ IT",
    "C": "↓ DP",
-   "D": "Recruitment manoeuvres"
+   "D": "Recruitment maneuvers"
   },
   "correctAnswer": "C",
   "correctAnswerText": "↓ DP",
@@ -13057,7 +13058,7 @@
  {
   "id": 479,
   "title": "PICU Promotion 2026 Q32",
-  "scenario": "8-year-old with orthopnoea, tachypnoea (CXR wide mediastinum). Most helpful for safety and intubation of airway?",
+  "scenario": "8-year-old with orthopnea, tachypnea (CXR wide mediastinum). Most helpful for safety and intubation of airway?",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Cross-sectional airway CT",
@@ -13088,7 +13089,7 @@
   "correctAnswerText": "Most seizures occur within 24 h",
   "explanation": "Exam answer: Most seizures occur within 24 h\n\nAntiseizure prophylaxis is intended to reduce early seizures, not late epilepsy",
   "references": [
-   "Rogers’ Textbook of Pediatric Intensive Care, 5e, Post-traumatic seizures, PDF p. 497; Canadian Paediatric Society — acute head trauma, post-traumatic seizures"
+   "Rogers’ Textbook of Pediatric Intensive Care, 5e, Post-traumatic seizures, PDF p. 497; Canadian Pediatric Society — acute head trauma, post-traumatic seizures"
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -13217,11 +13218,11 @@
  {
   "id": 485,
   "title": "PICU Promotion 2026 Q38",
-  "scenario": "9-year-old in PICU post posterior fossa tumour resection: overnight ↑BP, ↓HR, vomiting + seizure, ALOC.",
+  "scenario": "9-year-old in PICU post posterior fossa tumor resection: overnight ↑BP, ↓HR, vomiting + seizure, ALOC.",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Seizure / HTN / ↓HR should be treated as possible acute ↑ICP or haemorrhage until proven",
-  "explanation": "Exam answer: Seizure / HTN / ↓HR should be treated as possible acute ↑ICP or haemorrhage until proven",
+  "correctAnswerText": "Seizure / HTN / ↓HR should be treated as possible acute ↑ICP or hemorrhage until proven",
+  "explanation": "Exam answer: Seizure / HTN / ↓HR should be treated as possible acute ↑ICP or hemorrhage until proven",
   "references": [
    "SCCM Comprehensive Critical Care: Pediatric, 3e (2025), PDF pp. 852; Wheeler et al., Pediatric Critical Care Medicine, Vol. 4, 2e, PDF pp. 173"
   ],
@@ -13346,7 +13347,7 @@
  {
   "id": 490,
   "title": "PICU Promotion 2026 Q43",
-  "scenario": "10-year-old hit by car, LOC at site, GCS 7 (ER). CT: punctate haemorrhage + frontal haemorrhage. 2019 guidelines for management of paediatric severe TBI:",
+  "scenario": "10-year-old hit by car, LOC at site, GCS 7 (ER). CT: punctate hemorrhage + frontal hemorrhage. 2019 guidelines for management of pediatric severe TBI:",
   "choices": {
    "A": "Maintain CPP minimum 20",
    "B": "ICP target < 10",
@@ -13379,8 +13380,8 @@
   "scenario": "6-year-old hit by car → intubated → GCS 6, cough + gag present. Next?",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "CT: diffuse oedema",
-  "explanation": "Exam answer: CT: diffuse oedema\n\nThe recalled image report cannot be confirmed because CT is not supplied",
+  "correctAnswerText": "CT: diffuse edema",
+  "explanation": "Exam answer: CT: diffuse edema\n\nThe recalled image report cannot be confirmed because CT is not supplied",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, TBI imaging, PDF p. 2078-2079"
   ],
@@ -13401,7 +13402,7 @@
  {
   "id": 492,
   "title": "PICU Promotion 2026 Q45",
-  "scenario": "9-year-old with ICP 26–30 on HOB, sedation, analgesia, ↓CO2, MAP adequate. CT: no bleed, diffuse oedema. Next?",
+  "scenario": "9-year-old with ICP 26–30 on HOB, sedation, analgesia, ↓CO2, MAP adequate. CT: no bleed, diffuse edema. Next?",
   "choices": {
    "A": "Start 3% for acute ICP control",
    "B": "Immediate hypothermia 33 for 24 h only"
@@ -13529,7 +13530,7 @@
  {
   "id": 497,
   "title": "PICU Promotion 2026 Q50",
-  "scenario": "4-year-old, 18 min cardiac arrest following near-drowning; 24 h later comatose, no movements, pupils 4 mm bilateral, GCS 3/15. CT brain: diffuse oedema.",
+  "scenario": "4-year-old, 18 min cardiac arrest following near-drowning; 24 h later comatose, no movements, pupils 4 mm bilateral, GCS 3/15. CT brain: diffuse edema.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Diffuse loss of grey–white matter → poor outcome",
@@ -13819,7 +13820,7 @@
  {
   "id": 508,
   "title": "PICU Promotion 2026 Q61",
-  "scenario": "7-year-old on CRRT (AKI → MOF from septicaemia) developed significant ↓ platelets (30), Hb 7.8, PTT 32. Most appropriate?",
+  "scenario": "7-year-old on CRRT (AKI → MOF from septicemia) developed significant ↓ platelets (30), Hb 7.8, PTT 32. Most appropriate?",
   "choices": {
    "A": "Use half dose of unfractionated heparin",
    "B": "Discontinue heparin + use citrate dialysate",
@@ -14194,7 +14195,7 @@
  {
   "id": 522,
   "title": "PICU Promotion 2026 Q75",
-  "scenario": "12-year-old girl: headache, dyspnoea, cyanosis after topical anaesthetic (dental pain). Cyanosis doesn’t improve with O2; blood chocolate brown, MetHb 31%.",
+  "scenario": "12-year-old girl: headache, dyspnea, cyanosis after topical anaesthetic (dental pain). Cyanosis doesn’t improve with O2; blood chocolate brown, MetHb 31%.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Methylene blue",
@@ -14388,7 +14389,7 @@
  {
   "id": 529,
   "title": "PICU Promotion 2026 Q82",
-  "scenario": "4-day-old: tachypnoea, minimal response; ABG 7.5/12, ammonia 370. Diagnosis?",
+  "scenario": "4-day-old: tachypnea, minimal response; ABG 7.5/12, ammonia 370. Diagnosis?",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Urea cycle disorder",
@@ -14651,7 +14652,7 @@
  {
   "id": 539,
   "title": "PICU Promotion 2026 Q92",
-  "scenario": "7-year-old with dyspnoea, massive effusion.",
+  "scenario": "7-year-old with dyspnea, massive effusion.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Conscious sedation + local anaesthesia for chest tube",
@@ -17251,7 +17252,7 @@
   "correctAnswerText": "5% albumin bolus",
   "explanation": "Give a small, reassessed volume bolus while obtaining an urgent bedside echocardiogram",
   "references": [
-   "Kantor PF, et al. CCS paediatric heart failure guidelines (Can J Cardiol 2013); Fuhrman & Zimmerman, pericardial disease."
+   "Kantor PF, et al. CCS pediatric heart failure guidelines (Can J Cardiol 2013); Fuhrman & Zimmerman, pericardial disease."
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -17969,7 +17970,7 @@
   "correctAnswerText": "Local sedation chest tube insertion",
   "explanation": "With complete opacity and respiratory compromise, drain in a controlled setting with airway expertise",
   "references": [
-   "Fuhrman & Zimmerman, 6e; BTS paediatric pleural infection guideline 2005"
+   "Fuhrman & Zimmerman, 6e; BTS pediatric pleural infection guideline 2005"
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -19008,7 +19009,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Calcium chloride",
-  "explanation": "Calcium is given for hyperkalaemic arrhythmia or symptomatic hypocalcaemia",
+  "explanation": "Calcium is given for hyperkalaemic arrhythmia or symptomatic hypocalcemia",
   "references": [
    "Cairo MS et al. TLS consensus, Br J Haematol 2010"
   ],
@@ -19661,8 +19662,8 @@
   "scenario": "Bolus of fluid and drop Heart Rate by 30. Why HR dropped;",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Improve of O2 Delivery for cardiomyocytes",
-  "explanation": "Exam answer: A. Improve of O2 Delivery for cardiomyocytes.",
+  "correctAnswerText": "Stretch of cardiomyocytes",
+  "explanation": "Exam answer: Stretch of cardiomyocytes.",
   "references": [
    "Fuhrman & Zimmerman, 6e; book question (2021 file)"
   ],
@@ -20102,7 +20103,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Phenytoin (IV, especially extravasation or small veins) — oedema, discoloration and pain distal to the site",
+  "explanation": "Phenytoin (IV, especially extravasation or small veins) — edema, discoloration and pain distal to the site",
   "references": [
    "Fuhrman & Zimmerman, 6e, status epilepticus"
   ],
@@ -20305,7 +20306,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall only. Key point: Stable: vagal manoeuvres → adenosine",
+  "explanation": "Recall only. Key point: Stable: vagal maneuvers → adenosine",
   "references": [
    "PALS 2025"
   ],
@@ -21524,7 +21525,7 @@
  {
   "id": 828,
   "title": "PICU Final 2017 Q57",
-  "scenario": "Tumour lysis syndrome — rasburicase mechanism of action.",
+  "scenario": "Tumor lysis syndrome — rasburicase mechanism of action.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
@@ -21624,7 +21625,7 @@
  {
   "id": 832,
   "title": "PICU Final 2017 Q61",
-  "scenario": "Brain tumour scenario — prognostication and risks.",
+  "scenario": "Brain tumor scenario — prognostication and risks.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
@@ -21649,11 +21650,11 @@
  {
   "id": 833,
   "title": "PICU Final 2017 Q62",
-  "scenario": "Posterior fossa tumour — most common.",
+  "scenario": "Posterior fossa tumor — most common.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall only. Key point: Most childhood brain tumours are infratentorial",
+  "explanation": "Recall only. Key point: Most childhood brain tumors are infratentorial",
   "references": [
    "CBTRUS statistical report"
   ],
@@ -21909,7 +21910,7 @@
  {
   "id": 843,
   "title": "PICU Promotion 2019 Q3",
-  "scenario": "Recurrent brain tumour, already DNR, deteriorated; family request intubation. Next step:",
+  "scenario": "Recurrent brain tumor, already DNR, deteriorated; family request intubation. Next step:",
   "choices": {
    "A": "Talk to the patient",
    "B": "Talk to the parents",
@@ -22022,7 +22023,7 @@
  {
   "id": 847,
   "title": "PICU Promotion 2019 Q7",
-  "scenario": "Recurrent tumour with terminal disease, signed No Code. Rationale behind this decision:",
+  "scenario": "Recurrent tumor with terminal disease, signed No Code. Rationale behind this decision:",
   "choices": {
    "A": "Beneficence",
    "B": "Non-maleficence",
@@ -22906,7 +22907,7 @@
  {
   "id": 881,
   "title": "PICU Promotion 2019 Q41",
-  "scenario": "Most likely at risk of tumour lysis syndrome:",
+  "scenario": "Most likely at risk of tumor lysis syndrome:",
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "Burkitt lymphoma.",
@@ -24642,7 +24643,7 @@
   "correctAnswerText": "Answer not recorded in the recall.",
   "explanation": "Exam answer: Answer not recorded in the recall.\n\nInvasive infection from encapsulated bacteria, especially pneumococcus, meningococcus and Hib",
   "references": [
-   "Multidisciplinary management of children with heterotaxy; Canadian Paediatric Society asplenia guidance; Fuhrman & Zimmerman, 6e, ch. 103"
+   "Multidisciplinary management of children with heterotaxy; Canadian Pediatric Society asplenia guidance; Fuhrman & Zimmerman, 6e, ch. 103"
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -25100,7 +25101,7 @@
  {
   "id": 964,
   "title": "PICU Final 2023 Q34",
-  "scenario": "Neonate intubated in OR due to Respiratory distress After intubation has a wheeze CXR cT angio showed vascular ring Options Most likely will require trachestomy",
+  "scenario": "Neonate intubated in OR due to Respiratory distress After intubation has a wheeze CXR cT angio showed vascular ring Options Most likely will require Tracheostomy",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Will most likely require tracheostomy.",
@@ -27483,7 +27484,7 @@
   "correctAnswerText": "Amoxicillin",
   "explanation": "Exam answer: Amoxicillin",
   "references": [
-   "Canadian Paediatric Society asplenia guidance; Fuhrman & Zimmerman, 6e, ch. 103"
+   "Canadian Pediatric Society asplenia guidance; Fuhrman & Zimmerman, 6e, ch. 103"
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -29111,7 +29112,7 @@
   "correctAnswerText": "Ability to seal the mask",
   "explanation": "Exam answer: B. Ability to seal the mask\n\nIn a predicted difficult airway, the priority is the ability to oxygenate — effective mask ventilation — with rescue supraglottic devices (LMA sizes) ready",
   "references": [
-   "DAS/APA paediatric difficult airway guidelines 2015"
+   "DAS/APA pediatric difficult airway guidelines 2015"
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -31136,7 +31137,7 @@
  {
   "id": 1210,
   "title": "PICU Final 2022 Q43",
-  "scenario": "digoxin toxicity K 5.8 ECG picture which of the following is indication of digoxin antidot?",
+  "scenario": "digoxin toxicity K 5.8 ECG picture which of the following is indication of digoxin antidote?",
   "choices": {
    "A": "Potassium level",
    "B": "Digoxin level more than 5",
@@ -32352,7 +32353,7 @@
  {
   "id": 1269,
   "title": "PICU Final 2020 Q6",
-  "scenario": "Gastroenteritis in shock; for CVC insertion, ultrasound pictures of the internal jugular before and after a manoeuvre that increased its size:",
+  "scenario": "Gastroenteritis in shock; for CVC insertion, ultrasound pictures of the internal jugular before and after a maneuver that increased its size:",
   "choices": {
    "A": "Cough (↑ size of the IJ)",
    "B": "Probe movement",
@@ -34525,7 +34526,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall only. Key point: Respond promptly, address behaviour privately, protect staff and patient safety, follow the institutional code of conduct",
+  "explanation": "Recall only. Key point: Respond promptly, address behavior privately, protect staff and patient safety, follow the institutional code of conduct",
   "references": [
    "Joint Commission sentinel event alert 40"
   ],
@@ -35241,7 +35242,7 @@
   "correctAnswerText": "Local sedation chest tube insertion.",
   "explanation": "Exam answer: A. Local sedation chest tube insertion.\n\nLarge or complicated effusion → chest drain",
   "references": [
-   "Balfour-Lynn IM et al. BTS paediatric pleural infection guideline 2005"
+   "Balfour-Lynn IM et al. BTS pediatric pleural infection guideline 2005"
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -36285,7 +36286,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Calcium chloride.",
-  "explanation": "Exam answer: A. Calcium chloride.\n\nCalcium is given for hyperkalaemic arrhythmia or symptomatic hypocalcaemia",
+  "explanation": "Exam answer: A. Calcium chloride.\n\nCalcium is given for hyperkalaemic arrhythmia or symptomatic hypocalcemia",
   "references": [
    "Cairo MS et al. TLS consensus, Br J Haematol 2010"
   ],
@@ -36911,7 +36912,7 @@
  {
   "id": 1444,
   "title": "PICU Promotion 2021 Q88",
-  "scenario": "A 2-year-old with 2 days of fever, diarrhoea and vomiting: HR 172, BP 90/55. A 20 mL/kg fluid bolus drops the HR by 30 beats — through what means?",
+  "scenario": "A 2-year-old with 2 days of fever, diarrhea and vomiting: HR 172, BP 90/55. A 20 mL/kg fluid bolus drops the HR by 30 beats — through what means?",
   "choices": {
    "A": "The plasma volume expands, resulting in more oxygen delivery, so less output is needed",
    "B": "Volume restores cardiomyocyte hydration",
@@ -37450,7 +37451,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall only. Key point: Stable: vagal manoeuvres → adenosine\n\nKey point: Adenosine is given rapidly with a flush.\n\nCalculation:\nAdenosine 0.1 mg/kg (max 6) → 0.2 mg/kg (max 12)",
+  "explanation": "Recall only. Key point: Stable: vagal maneuvers → adenosine\n\nKey point: Adenosine is given rapidly with a flush.\n\nCalculation:\nAdenosine 0.1 mg/kg (max 6) → 0.2 mg/kg (max 12)",
   "references": [
    "Rogers 5e, PDF p. 2330  ·  PALS 2025\n“Acute therapy for SVT includes conversion with adenosine and/or synchronized cardioversion if clinically unstable.”"
   ],
@@ -37692,7 +37693,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Referral for emergent esophagoscopy",
-  "explanation": "Exam answer: A. Referral for emergent esophagoscopy\n\nKey point: Absence of oral lesions does not exclude oesophageal injury.",
+  "explanation": "Exam answer: A. Referral for emergent esophagoscopy\n\nKey point: Absence of oral lesions does not exclude esophageal injury.",
   "references": [
    "Rogers 5e, PDF p. 1014  ·  Book question (2021 file); ESPGHAN position paper on caustic ingestion 2017\n“Endoscopy is recommended within the first 24 hours following ingestion to quantify actual tissue damage.”"
   ],
@@ -39128,7 +39129,7 @@
  {
   "id": 1511,
   "title": "Master 2017–2026 Q57",
-  "scenario": "Tumour lysis syndrome — rasburicase mechanism of action.",
+  "scenario": "Tumor lysis syndrome — rasburicase mechanism of action.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
@@ -39247,7 +39248,7 @@
  {
   "id": 1515,
   "title": "Master 2017–2026 Q61",
-  "scenario": "Brain tumour scenario — prognostication and risks.",
+  "scenario": "Brain tumor scenario — prognostication and risks.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
@@ -39275,11 +39276,11 @@
  {
   "id": 1516,
   "title": "Master 2017–2026 Q62",
-  "scenario": "Posterior fossa tumour — most common.",
+  "scenario": "Posterior fossa tumor — most common.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall only. Key point: Most childhood brain tumours are infratentorial\n\nKey point: They present with hydrocephalus and ataxia.",
+  "explanation": "Recall only. Key point: Most childhood brain tumors are infratentorial\n\nKey point: They present with hydrocephalus and ataxia.",
   "references": [
    "Rogers 5e, PDF p. 1842  ·  CBTRUS statistical report\n“The majority of brain tumors in children are infratentorial, in the posterior fossa; thus, obstruction of CSF flow occurs frequently with increased ICP occurring early.”"
   ],
@@ -40631,7 +40632,7 @@
  {
   "id": 1550,
   "title": "Master 2017–2026 Q96",
-  "scenario": "Ethical principle behind DNR\n\nChild with a recurrent brain tumour; decision for DNR. What is the concept of DNR in this patient?",
+  "scenario": "Ethical principle behind DNR\n\nChild with a recurrent brain tumor; decision for DNR. What is the concept of DNR in this patient?",
   "choices": {
    "A": "Beneficence",
    "B": "Non-maleficence",
@@ -41376,7 +41377,7 @@
   "correctAnswerText": "Most common seizure within first 24 hours",
   "explanation": "Exam answer: A. Most common seizure within first 24 hours\n\nKey point: BTF 2019: prophylaxis is a level III recommendation to reduce early seizures.",
   "references": [
-   "Rogers’ Textbook of Pediatric Intensive Care, 5e, Post-traumatic seizures, PDF p. 497; Canadian Paediatric Society — acute head trauma, post-traumatic seizures"
+   "Rogers’ Textbook of Pediatric Intensive Care, 5e, Post-traumatic seizures, PDF p. 497; Canadian Pediatric Society — acute head trauma, post-traumatic seizures"
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -43634,9 +43635,9 @@
    "B": "Root cause analysis",
    "C": "Raise it for disciplinary action"
   },
-  "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": null,
+  "correctAnswer": "B",
+  "correctAnswerText": "Root cause analysis",
+  "explanation": "Exam answer: B. Root cause analysis",
   "references": [
    "IHI / Joint Commission RCA framework"
   ],
@@ -43802,7 +43803,7 @@
  {
   "id": 1625,
   "title": "Master 2017–2026 Q171",
-  "scenario": "Recurrent brain tumour, already DNR, deteriorated; family request intubation. Next step:",
+  "scenario": "Recurrent brain tumor, already DNR, deteriorated; family request intubation. Next step:",
   "choices": {
    "A": "Talk to the patient",
    "B": "Talk to the parents",
@@ -45207,7 +45208,7 @@
  {
   "id": 1662,
   "title": "Master 2017–2026 Q208",
-  "scenario": "Liver failure vs DIC\n\n4 years , with vomiting and diarrhoea , jaundice and ascites , coagulopathy , What different liver failure from DIC ?",
+  "scenario": "Liver failure vs DIC\n\n4 years , with vomiting and diarrhea , jaundice and ascites , coagulopathy , What different liver failure from DIC ?",
   "choices": {
    "A": "Thrombocytopenia predominant in AFLF",
    "B": "Factor VII,VIII,PT,PTT will affected in AFLF",
@@ -45563,7 +45564,7 @@
  {
   "id": 1673,
   "title": "Master 2017–2026 Q219",
-  "scenario": "Tumour lysis with arrhythmia\n\nTumor lysis syndrome with arrhythmia:",
+  "scenario": "Tumor lysis with arrhythmia\n\nTumor lysis syndrome with arrhythmia:",
   "choices": {
    "A": "Calcium chloride",
    "B": "Na",
@@ -45646,10 +45647,12 @@
   "title": "Master 2017–2026 Q221",
   "scenario": "Morphine given to a 3-month-old, grunting and tachypneic — compared with older children:",
   "choices": {
-   "A": "Less cartilaginous airway, perpendicular diaphragm"
+   "A": "Infant airway is less cartilaginous",
+   "B": "Higher resistance in older kids",
+   "C": "Diaphragm is more perpendicular in infants"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Less cartilaginous airway, perpendicular diaphragm",
+  "correctAnswerText": "Infant airway is less cartilaginous (more compliant)",
   "explanation": "Exam answer: A. Less cartilaginous airway, perpendicular diaphragm\n\nKey point: Inserted book question (Q68) on infant diaphragm differences.",
   "references": [
    "Fuhrman & Zimmerman, 6e\n“The chest wall is more compliant and is composed of more cartilaginous tissue.”"
@@ -45818,7 +45821,7 @@
   "correctAnswerText": "Start prostaglandin",
   "explanation": "Exam answer: Start prostaglandin\n\nKey point: Single-ventricle circulation depends on balancing pulmonary and systemic flow and minimizing impedance to passive pulmonary blood flow.\n\nCalculation:\nPGE1 0.01–0.1 µg/kg/min",
   "references": [
-   "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2396.; Paediatric Cardiac Handbook, PDF page 36."
+   "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2396.; Pediatric Cardiac Handbook, PDF page 36."
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -46437,7 +46440,7 @@
  {
   "id": 1697,
   "title": "Master 2017–2026 Q243",
-  "scenario": "Manoeuvre that enlarges the internal jugular vein\n\nGastroenteritis in shock; for CVC insertion, ultrasound pictures of the internal jugular before and after a manoeuvre that increased its size:",
+  "scenario": "Maneuver that enlarges the internal jugular vein\n\nGastroenteritis in shock; for CVC insertion, ultrasound pictures of the internal jugular before and after a maneuver that increased its size:",
   "choices": {
    "A": "Cough (↑ size of the IJ)",
    "B": "Probe movement",
@@ -46785,7 +46788,7 @@
   "correctAnswerText": "Phenylephrine",
   "explanation": "Exam answer: A. Phenylephrine\n\nKey point: Raising SVR reduces right-to-left shunt across the VSD and pushes blood into the pulmonary circulation.",
   "references": [
-   "Paediatric Cardiac Handbook, PDF page 48.; Harriet Lane Handbook, 2026, PDF page 241."
+   "Pediatric Cardiac Handbook, PDF page 48.; Harriet Lane Handbook, 2026, PDF page 241."
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -48629,7 +48632,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Address it promptly and privately, gather facts, and follow the institution's professionalism/incident process\n\nKey point: Disruptive behaviour undermines safety; a fair, private inquiry is the first step — not immediate dismissal.",
+  "explanation": "Address it promptly and privately, gather facts, and follow the institution's professionalism/incident process\n\nKey point: Disruptive behavior undermines safety; a fair, private inquiry is the first step — not immediate dismissal.",
   "references": [
    "Rogers 5e, PDF p. 185  ·  Joint Commission sentinel event alert 40 (behaviours that undermine a culture of safety)\n“LEADERSHIP Leadership is one aspect of professionalism that can be improved with coaching, guided reflection, and a simulationbased approach.”"
   ],
@@ -49222,7 +49225,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall only. Key point: Respond promptly, address behaviour privately, protect staff and patient safety, follow the institutional code of conduct\n\nKey point: Disruptive behaviour harms teamwork and safety.",
+  "explanation": "Recall only. Key point: Respond promptly, address behavior privately, protect staff and patient safety, follow the institutional code of conduct\n\nKey point: Disruptive behavior harms teamwork and safety.",
   "references": [
    "Joint Commission sentinel event alert 40"
   ],
@@ -49512,7 +49515,7 @@
  {
   "id": 1784,
   "title": "Master 2017–2026 Q330",
-  "scenario": "Bridge to transplantation in severe myocarditis\n\n10 yrs old female with sever myocarditis, deteriorating further and she booked for heart transplant the best bridging option is:",
+  "scenario": "Bridge to transplantation in severe myocarditis\n\n10 yrs old female with severe myocarditis, deteriorating further and she booked for heart transplant the best bridging option is:",
   "choices": {
    "A": "VA ECMO",
    "B": "LVAD",
@@ -50578,17 +50581,15 @@
   "id": 1812,
   "title": "Master 2017–2026 Q358",
   "scenario": "Abdominal compartment syndrome\n\npost abdominal surgery with abdominal distention , foley catheter inserted and abdominal pressure measurement set picture ,, shen to call the surgeon ?",
-  "choices": {
-   "A": "abdominal pressure > 20"
-  },
+  "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "IAP 20 + increase PIP",
-  "explanation": "Exam answer: D- IAP 20 + increase PIP\n\nKey point: Abdominal emergencies require early recognition of shock, ischemia, obstruction and compartment physiology.\n\nCalculation:\nAPP = MAP − IAP\nPediatric IAH: IAP > 10 · Adult ACS: IAP > 20 + organ failure",
+  "explanation": "Exam answer: IAP 20 + increase PIP\n\nKey point: Abdominal emergencies require early recognition of shock, ischemia, obstruction and compartment physiology.\n\nCalculation:\nAPP = MAP − IAP\nPediatric IAH: IAP > 10 · Adult ACS: IAP > 20 + organ failure",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 3056.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1382."
   ],
   "sourceNotes": [],
-  "answerOnly": false,
+  "answerOnly": true,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -50689,7 +50690,7 @@
   "correctAnswerText": "↓ FiO₂ to 0.21",
   "explanation": "Exam answer: A. ↓ FiO₂ to 0.21\n\nKey point: High SpO₂ after Norwood indicates pulmonary overcirculation; oxygen lowers PVR and steals systemic flow.\n\nCalculation:\nQp:Qs ≈ (SaO₂ − SvO₂) ÷ (SpvO₂ − SpaO₂)\nSaO₂ 95, SvO₂ 55 → (95−55)/(100−95) = 8 → overcirculation",
   "references": [
-   "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2389.; Paediatric Cardiac Handbook, PDF page 18."
+   "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2389.; Pediatric Cardiac Handbook, PDF page 18."
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -51412,7 +51413,7 @@
  {
   "id": 1835,
   "title": "Master 2017–2026 Q381",
-  "scenario": "Hyperkalaemia with ECG changes\n\nchild with HUS develops oliguria and serum potassium of 6.8 with peaked T waves on ECG. next step in management?",
+  "scenario": "Hyperkalemia with ECG changes\n\nchild with HUS develops oliguria and serum potassium of 6.8 with peaked T waves on ECG. next step in management?",
   "choices": {
    "A": "Lasix",
    "B": "Calcium gluconate",
@@ -52522,9 +52523,9 @@
    "D": "Atrial pacing at a rate of 140",
    "E": "Ventricular pacing at a rate of 140"
   },
-  "correctAnswer": "D",
-  "correctAnswerText": "Atrial pacing 140/min",
-  "explanation": "Exam answer: Atrial pacing 140/min\n\nKey point: Postoperative arrhythmias are often driven by temperature, catecholamines, electrolytes and conduction injury.",
+  "correctAnswer": "E",
+  "correctAnswerText": "Ventricular pacing at 140/min",
+  "explanation": "Exam answer: E. Ventricular pacing at 140/min\n\nKey point: Postoperative arrhythmias are often driven by temperature, catecholamines, electrolytes and conduction injury.",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2365.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 322."
   ],
@@ -53888,7 +53889,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Hydromorphone",
-  "explanation": "Exam answer: A. Hydromorphone\n\nKey point: Opioids treat dyspnoea and pain at withdrawal of ventilation; the book version (2021 file) answers hydromorphone.",
+  "explanation": "Exam answer: A. Hydromorphone\n\nKey point: Opioids treat dyspnea and pain at withdrawal of ventilation; the book version (2021 file) answers hydromorphone.",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Palliative care, PDF p. 258,265"
   ],
@@ -53924,7 +53925,7 @@
  {
   "id": 1898,
   "title": "Master 2017–2026 Q444",
-  "scenario": "Fluid bolus lowers heart rate\n\nA 2-year-old with 2 days of fever, diarrhoea and vomiting: HR 172, BP 90/55. A 20 mL/kg fluid bolus drops the HR by 30 beats — through what means?",
+  "scenario": "Fluid bolus lowers heart rate\n\nA 2-year-old with 2 days of fever, diarrhea and vomiting: HR 172, BP 90/55. A 20 mL/kg fluid bolus drops the HR by 30 beats — through what means?",
   "choices": {
    "A": "The plasma volume expands, resulting in more oxygen delivery, so less output is needed",
    "B": "Volume restores cardiomyocyte hydration",
@@ -54234,7 +54235,7 @@
  {
   "id": 1907,
   "title": "Master 2017–2026 Q453",
-  "scenario": "Fentanyl-induced chest-wall rigidity\n\nPatient post OR intubated had sever abdominal pain , given 1 mcg/kg fentanyl then another dose of 3mcg/kg for pain the developed high PIP 32, what next step",
+  "scenario": "Fentanyl-induced chest-wall rigidity\n\nPatient post OR intubated had severe abdominal pain , given 1 mcg/kg fentanyl then another dose of 3mcg/kg for pain the developed high PIP 32, what next step",
   "choices": {
    "A": "Muscle relaxant",
    "B": "Naloxone",
@@ -54831,7 +54832,7 @@
   "scenario": "Toxic shock syndrome and necrotizing infection\n\nCase of toxic shock syndrome, picuture , what most feared complication",
   "choices": {
    "A": "Necrotizing fasciitis",
-   "B": "Sever myalgia",
+   "B": "Severe myalgia",
    "C": "Skin blisters"
   },
   "correctAnswer": "A",
@@ -55898,7 +55899,7 @@
  {
   "id": 1958,
   "title": "Master 2017–2026 Q504",
-  "scenario": "Acute surgical abdomen with stress hyperglycemia and acidosis\n\nCase with acute abdomen sever lower abdominal pain with guarding, Lab RBS high, HCO3 10, PH 7.1, What to do next",
+  "scenario": "Acute surgical abdomen with stress hyperglycemia and acidosis\n\nCase with acute abdomen severe lower abdominal pain with guarding, Lab RBS high, HCO3 10, PH 7.1, What to do next",
   "choices": {
    "A": "Do US and consult pediatric surgeon",
    "B": "DKA protocol"
@@ -56900,7 +56901,7 @@
  {
   "id": 1992,
   "title": "Master 2017–2026 Q538",
-  "scenario": "Alkali ingestion with stridor\n\nAlkali ingestion with sever stridor , what best next management ?",
+  "scenario": "Alkali ingestion with stridor\n\nAlkali ingestion with severe stridor , what best next management ?",
   "choices": {
    "A": "Intubate with emergent tracheostomy",
    "B": "Observe",
@@ -57007,14 +57008,16 @@
  {
   "id": 1995,
   "title": "Master 2017–2026 Q541",
-  "scenario": "scenario ; Calculate the mean airway pressure fio2 , PIP: 25 , PEEP: 5, Ti :1 , Te: 3\nC-16",
+  "scenario": "scenario ; Calculate the mean airway pressure fio2 , PIP: 25 , PEEP: 5, Ti :1 , Te: 3",
   "choices": {
    "A": "12",
-   "B": "14"
+   "B": "14",
+   "C": "16",
+   "D": "10"
   },
-  "correctAnswer": null,
-  "correctAnswerText": "None of the printed options (D – 10 added by hand)",
-  "explanation": "Exam answer: None of the printed options\n\nKey point: The inspiratory fraction is 1/(1+3) = 0.25 and the pressure swing is 20. Mean Paw = PEEP + (PIP − PEEP) × Ti/(Ti+Te) = 5 + 5.\n\nCalculation:\nMean Paw ≈ (PIP × Ti + PEEP × Te) / (Ti + Te)\n= (25 × 1 + 5 × 3) / (1 + 3) = 40 / 4 = 10 cm H₂O",
+  "correctAnswer": "D",
+  "correctAnswerText": "10",
+  "explanation": "Exam answer: D. 10\n\nKey point: The inspiratory fraction is 1/(1+3) = 0.25 and the pressure swing is 20. Mean Paw = PEEP + (PIP − PEEP) × Ti/(Ti+Te) = 5 + 5.\n\nCalculation:\nMean Paw ≈ (PIP × Ti + PEEP × Te) / (Ti + Te)\n= (25 × 1 + 5 × 3) / (1 + 3) = 40 / 4 = 10 cm H₂O",
   "references": [
    "Mean airway pressure formulas by waveform, trial protocol appendix; Fuhrman & Zimmerman, 6e, ch. 54"
   ],
@@ -57259,7 +57262,7 @@
   "correctAnswerText": "Answer not recorded in the recall",
   "explanation": "Exam answer: Answer not recorded in the recall\n\nInvasive infection from encapsulated bacteria, especially pneumococcus, meningococcus and Hib\n\nKey point: Anatomic spleen count alone does not establish function. Assess splenic anatomy and function, confirm vaccination and prescribe prophylaxis when indicated.",
   "references": [
-   "Rogers 5e, PDF p. 2614  ·  Multidisciplinary management of children with heterotaxy; Canadian Paediatric Society asplenia guidance; Fuhrman & Zimmerman, 6e, ch. 103\n“The prevalence of septicemia due to H. influenzae type b (Hib), Streptococcus pneumoniae, and Neisseria meningitidis has significantly decreased over the past two decades in developed countries due to the advent of conjugated vaccines …”"
+   "Rogers 5e, PDF p. 2614  ·  Multidisciplinary management of children with heterotaxy; Canadian Pediatric Society asplenia guidance; Fuhrman & Zimmerman, 6e, ch. 103\n“The prevalence of septicemia due to H. influenzae type b (Hib), Streptococcus pneumoniae, and Neisseria meningitidis has significantly decreased over the past two decades in developed countries due to the advent of conjugated vaccines …”"
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -57957,7 +57960,7 @@
   "correctAnswerText": "Administer a 100-U/kg bolus of heparin",
   "explanation": "Exam answer: Administer a 100-U/kg bolus of heparin\n\nKey point: Single-ventricle circulation depends on balancing pulmonary and systemic flow and minimizing impedance to passive pulmonary blood flow.",
   "references": [
-   "Paediatric Cardiac Handbook, PDF page 18.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 600."
+   "Pediatric Cardiac Handbook, PDF page 18.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 600."
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -58121,7 +58124,7 @@
   "title": "Master 2017–2026 Q573",
   "scenario": "Patient with picture of irregular breathing ….etc “ herniation” , what type of herniation : 1- Tonsillar herniation",
   "choices": {},
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Tonsillar herniation",
   "explanation": "Exam answer: A – Tonsillar herniation\n\nKey point: Abnormal breathing alone does not localize herniation. Correlate level of consciousness, pupils, motor response and imaging.",
   "references": [
@@ -58322,15 +58325,19 @@
   "id": 2033,
   "title": "Master 2017–2026 Q579",
   "scenario": "HF: Non invasive ventilation",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Non-invasive ventilation",
+  "choices": {
+   "A": "Non-rebreathing mask ventilation",
+   "B": "CPAP — non-invasive ventilation trial",
+   "C": "Intubation"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "CPAP (non-invasive ventilation trial)",
   "explanation": "Exam answer: Non-invasive ventilation\n\nKey point: Positive pressure can reduce work of breathing and LV afterload but can also reduce preload. Reassess BP, mentation, oxygenation and work promptly.",
   "references": [
    "Rogers 5e, PDF p. 1139  ·  ISHLT pediatric heart failure guideline 2025; Fuhrman & Zimmerman, 6e, ch. 55\n“While NIV should not be considered in pending respiratory arrest or shock, other patients with acute or acute on chronic respiratory failure may benefit from a trial of NIV, especially those in whom intubation …”"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "appearedIn": [
@@ -59824,7 +59831,7 @@
   "correctAnswerText": "decreased oxygen delivery",
   "explanation": "Exam answer: decreased oxygen delivery\n\nKey point: In parallel circulation, oxygen, alkalosis and low PVR may increase Qp:Qs at the expense of Qs.",
   "references": [
-   "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 600.; Paediatric Cardiac Handbook, PDF page 26."
+   "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 600.; Pediatric Cardiac Handbook, PDF page 26."
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -59852,7 +59859,7 @@
   "correctAnswerText": "heparin bolus",
   "explanation": "Exam answer: heparin bolus\n\nGive IV unfractionated heparin if bleeding risk permits and urgently activate the shunt-obstruction pathway\n\nKey point: Acute shunt obstruction is a time-critical cause of hypoxemia and low pulmonary blood flow.",
   "references": [
-   "Paediatric Cardiac Handbook, PDF page 18.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2431."
+   "Pediatric Cardiac Handbook, PDF page 18.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2431."
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -60984,7 +60991,7 @@
  {
   "id": 2124,
   "title": "Master 2017–2026 Q670",
-  "scenario": "Pericardial effusion with tamponade physiology\n\n13 years came with vomitingg , abdominal pain Dyspnea , Echo shows anterior moderate to sever pericardial effusion , blood pressure 95/60 , HR 144 , what is next step of management ?",
+  "scenario": "Pericardial effusion with tamponade physiology\n\n13 years came with vomitingg , abdominal pain Dyspnea , Echo shows anterior moderate to severe pericardial effusion , blood pressure 95/60 , HR 144 , what is next step of management ?",
   "choices": {
    "A": "Colchicine",
    "B": "Lasix",
@@ -62007,7 +62014,7 @@
  {
   "id": 2153,
   "title": "Master 2017–2026 Q699",
-  "scenario": "sever ARDS on mechanical ventilation required FiO2 0.9, PEEP 10, PaO2 still 45. Most effective next intervention?",
+  "scenario": "severe ARDS on mechanical ventilation required FiO2 0.9, PEEP 10, PaO2 still 45. Most effective next intervention?",
   "choices": {
    "A": "Increase FiO2",
    "B": "Prone positioning",
@@ -62039,7 +62046,7 @@
  {
   "id": 2154,
   "title": "Master 2017–2026 Q700",
-  "scenario": "case of bronchiolitis admitted to general pediatric ward on HFNC with co2 retention 75 with sever distress and desaturation 88%, hypoactive immediate management ?",
+  "scenario": "case of bronchiolitis admitted to general pediatric ward on HFNC with co2 retention 75 with severe distress and desaturation 88%, hypoactive immediate management ?",
   "choices": {
    "A": "Increase FiO2",
    "B": "Intubate",
@@ -62397,7 +62404,7 @@
  {
   "id": 2164,
   "title": "Master 2017–2026 Q710",
-  "scenario": "Cerebral oedema in DKA\n\n10-year-old in DKA, drowsy after 1st hour: involuntary incontinence, GCS 9, no focal deficits, BP 99/64, HR 105. Most appropriate?",
+  "scenario": "Cerebral edema in DKA\n\n10-year-old in DKA, drowsy after 1st hour: involuntary incontinence, GCS 9, no focal deficits, BP 99/64, HR 105. Most appropriate?",
   "choices": {
    "A": "Intubation",
    "B": "IV mannitol",
@@ -62775,7 +62782,7 @@
   "title": "Master 2017–2026 Q723",
   "scenario": "over dumped Arterial line what the cause :",
   "choices": {},
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Air in the monitoring system",
   "explanation": "Exam answer: A. Air in the monitoring system\n\nKey point: Overdamping falsely lowers systolic pressure and narrows pulse pressure while mean pressure may remain relatively preserved.",
   "references": [
@@ -63430,7 +63437,7 @@
   "title": "Master 2017–2026 Q750",
   "scenario": "Question text missing in the recall (Final 2026 · Q51).",
   "choices": {},
-  "correctAnswer": null,
+  "correctAnswer": "B",
   "correctAnswerText": "Mediastinitis",
   "explanation": "Exam answer: B. Mediastinitis\n\nKey point: Fever, shock, respiratory distress, and pneumomediastinum after dilation strongly suggest perforation with mediastinal contamination.",
   "references": [
@@ -63458,7 +63465,7 @@
   "title": "Master 2017–2026 Q751",
   "scenario": "Question text missing in the recall (Final 2026 · Q52).",
   "choices": {},
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Isotonic saline hydration with diuresis",
   "explanation": "Exam answer: A. Isotonic saline hydration with diuresis\n\nKey point: Restore intravascular volume with isotonic saline first; loop diuretics are not routine unless needed for fluid overload.",
   "references": [
@@ -64282,7 +64289,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Salicylates ingestion",
-  "explanation": "Exam answer: A. Salicylates ingestion\n\nKey point: Uncoupling of oxidative phosphorylation causes hyperthermia and tachycardia, and direct respiratory-centre stimulation causes tachypnoea. Tachycardia with hyperthermia alone also fits anticholinergic, sympathomimetic and serotonin toxidromes, so look for the mixed acid–base picture.",
+  "explanation": "Exam answer: A. Salicylates ingestion\n\nKey point: Uncoupling of oxidative phosphorylation causes hyperthermia and tachycardia, and direct respiratory-centre stimulation causes tachypnea. Tachycardia with hyperthermia alone also fits anticholinergic, sympathomimetic and serotonin toxidromes, so look for the mixed acid–base picture.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2510  ·  Juurlink DN, et al. EXTRIP recommendations for salicylate poisoning (Ann Emerg Med 2015); Fuhrman & Zimmerman, toxicology.\n“Salicylate ingestion Preferred answer: D Rationale The clinical picture in this question stem and laboratory findings are most consistent with salicylate ingestion.”"
   ],
@@ -64614,7 +64621,7 @@
    "A": "↑ RR",
    "B": "↑ IT",
    "C": "↓ DP",
-   "D": "Recruitment manoeuvres"
+   "D": "Recruitment maneuvers"
   },
   "correctAnswer": "C",
   "correctAnswerText": "↓ DP",
@@ -64703,11 +64710,11 @@
  {
   "id": 2254,
   "title": "Master 2017–2026 Q800",
-  "scenario": "9-year-old in PICU post posterior fossa tumour resection: overnight ↑BP, ↓HR, vomiting + seizure, ALOC.",
+  "scenario": "9-year-old in PICU post posterior fossa tumor resection: overnight ↑BP, ↓HR, vomiting + seizure, ALOC.",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Seizure / HTN / ↓HR should be treated as possible acute ↑ICP or haemorrhage until proven",
-  "explanation": "Exam answer: Seizure / HTN / ↓HR should be treated as possible acute ↑ICP or haemorrhage until proven\n\nKey point: Hypertension with bradycardia and falling consciousness after posterior fossa surgery raises concern for intracranial hypertension from edema, hemorrhage or hydrocephalus.",
+  "correctAnswerText": "Seizure / HTN / ↓HR should be treated as possible acute ↑ICP or hemorrhage until proven",
+  "explanation": "Exam answer: Seizure / HTN / ↓HR should be treated as possible acute ↑ICP or hemorrhage until proven\n\nKey point: Hypertension with bradycardia and falling consciousness after posterior fossa surgery raises concern for intracranial hypertension from edema, hemorrhage or hydrocephalus.",
   "references": [
    "SCCM Comprehensive Critical Care: Pediatric, 3e (2025), PDF pp. 852; Wheeler et al., Pediatric Critical Care Medicine, Vol. 4, 2e, PDF pp. 173"
   ],
@@ -64732,15 +64739,20 @@
   "id": 2255,
   "title": "Master 2017–2026 Q801",
   "scenario": "5-year-old with severe TBI → intubated → HTN. CT: shift + fracture.",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Urgent neurosurgical intervention",
+   "B": "Urgent MRI brain",
+   "C": "Repeat CT after 3 days",
+   "D": "Discuss DNR with parents"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Urgent neurosurgical intervention",
   "explanation": "Exam answer: Urgent neurosurgical intervention\n\nKey point: Midline shift with severe TBI suggests mass effect. A surgically treatable lesion should be evacuated urgently when indicated.",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Traumatic brain injury, PDF p. 2077-2079,2087"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -64760,7 +64772,7 @@
  {
   "id": 2256,
   "title": "Master 2017–2026 Q802",
-  "scenario": "10-year-old hit by car, LOC at site, GCS 7 (ER). CT: punctate haemorrhage + frontal haemorrhage. 2019 guidelines for management of paediatric severe TBI:",
+  "scenario": "10-year-old hit by car, LOC at site, GCS 7 (ER). CT: punctate hemorrhage + frontal hemorrhage. 2019 guidelines for management of pediatric severe TBI:",
   "choices": {
    "A": "Maintain CPP minimum 20",
    "B": "ICP target < 10",
@@ -64796,8 +64808,8 @@
   "scenario": "6-year-old hit by car → intubated → GCS 6, cough + gag present. Next?",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "CT: diffuse oedema",
-  "explanation": "Exam answer: CT: diffuse oedema\n\nThe recalled image report cannot be confirmed because CT is not supplied\n\nKey point: Severe TBI (GCS 6) warrants urgent imaging after stabilization. Preserved gag/cough does not identify the lesion or exclude dangerous intracranial pathology.",
+  "correctAnswerText": "CT: diffuse edema",
+  "explanation": "Exam answer: CT: diffuse edema\n\nThe recalled image report cannot be confirmed because CT is not supplied\n\nKey point: Severe TBI (GCS 6) warrants urgent imaging after stabilization. Preserved gag/cough does not identify the lesion or exclude dangerous intracranial pathology.",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, TBI imaging, PDF p. 2078-2079"
   ],
@@ -64826,7 +64838,7 @@
  {
   "id": 2258,
   "title": "Master 2017–2026 Q804",
-  "scenario": "9-year-old with ICP 26–30 on HOB, sedation, analgesia, ↓CO2, MAP adequate. CT: no bleed, diffuse oedema. Next?",
+  "scenario": "9-year-old with ICP 26–30 on HOB, sedation, analgesia, ↓CO2, MAP adequate. CT: no bleed, diffuse edema. Next?",
   "choices": {
    "A": "Start 3% for acute ICP control",
    "B": "Immediate hypothermia 33 for 24 h only"
@@ -64885,7 +64897,7 @@
  {
   "id": 2260,
   "title": "Master 2017–2026 Q806",
-  "scenario": "4-year-old, 18 min cardiac arrest following near-drowning; 24 h later comatose, no movements, pupils 4 mm bilateral, GCS 3/15. CT brain: diffuse oedema.",
+  "scenario": "4-year-old, 18 min cardiac arrest following near-drowning; 24 h later comatose, no movements, pupils 4 mm bilateral, GCS 3/15. CT brain: diffuse edema.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Diffuse loss of grey–white matter → poor outcome",
@@ -65045,7 +65057,7 @@
  {
   "id": 2265,
   "title": "Master 2017–2026 Q811",
-  "scenario": "7-year-old on CRRT (AKI → MOF from septicaemia) developed significant ↓ platelets (30), Hb 7.8, PTT 32. Most appropriate?",
+  "scenario": "7-year-old on CRRT (AKI → MOF from septicemia) developed significant ↓ platelets (30), Hb 7.8, PTT 32. Most appropriate?",
   "choices": {
    "A": "Use half dose of unfractionated heparin",
    "B": "Discontinue heparin + use citrate dialysate",
@@ -65200,7 +65212,7 @@
  {
   "id": 2270,
   "title": "Master 2017–2026 Q816",
-  "scenario": "12-year-old girl: headache, dyspnoea, cyanosis after topical anaesthetic (dental pain). Cyanosis doesn’t improve with O2; blood chocolate brown, MetHb 31%.",
+  "scenario": "12-year-old girl: headache, dyspnea, cyanosis after topical anaesthetic (dental pain). Cyanosis doesn’t improve with O2; blood chocolate brown, MetHb 31%.",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Methylene blue",
@@ -66639,9 +66651,9 @@
    "C": "Absent peripheral reflexes",
    "D": "Axonal type has earlier recovery"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "Absent peripheral reflexes",
-  "explanation": "Exam answer: Absent peripheral reflexes\n\nAreflexia/hyporeflexia with ascending symmetric weakness defines GBS. IVIG is first-line in children (plasma exchange is an alternative); axonal variants recover more slowly, and weakness typically nadirs by 2–4 weeks.",
+  "correctAnswer": "A",
+  "correctAnswerText": "Weakness starts improving in 3–5 weeks",
+  "explanation": "Exam answer: Weakness starts improving in 3–5 weeks\n\nWeakness typically reaches its nadir by 2–4 weeks and then starts improving over the following weeks; full recovery takes weeks to months. Areflexia/hyporeflexia with ascending symmetric weakness is also characteristic. IVIG is first-line in children (plasma exchange is an alternative); axonal variants recover more slowly.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — Guillain–Barré syndrome (chapter-level)."
   ],
@@ -66688,7 +66700,7 @@
  {
   "id": 2339,
   "title": "PICU Promotion 2024 Q63",
-  "scenario": "Neonate post oesophageal fistula repair, on TPN via central line, on ampicillin and gentamicin; Gram-negative rod bacteraemia with empyema. Intervention?",
+  "scenario": "Neonate post esophageal fistula repair, on TPN via central line, on ampicillin and gentamicin; Gram-negative rod bacteremia with empyema. Intervention?",
   "choices": {
    "A": "Convert to cefepime + vancomycin",
    "B": "Convert to ceftazidime + vancomycin + metronidazole",
@@ -68251,7 +68263,7 @@
  {
   "id": 2413,
   "title": "PICU Promotion 2023 Q27",
-  "scenario": "A 10-year-old male with known β-thalassemia on frequent transfusion and chelation therapy. He presents with a 2-day history of flu symptoms. Patient was admitted to Pediatric intensive care. He was ill looking with respiratory distress and hepatomegaly.\nHeart rate 140 beat/min\nTempreture 38.5°C\nRespiratory rate 60 breath/min\nBlood pressure 85/50 mmHg\nWhat is the most likely diagnosis?",
+  "scenario": "A 10-year-old male with known β-thalassemia on frequent transfusion and chelation therapy. He presents with a 2-day history of flu symptoms. Patient was admitted to Pediatric intensive care. He was ill looking with respiratory distress and hepatomegaly.\nHeart rate 140 beat/min\nTemperature 38.5°C\nRespiratory rate 60 breath/min\nBlood pressure 85/50 mmHg\nWhat is the most likely diagnosis?",
   "choices": {
    "A": "Anemia",
    "B": "Pneumonia",

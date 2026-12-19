@@ -24,6 +24,7 @@ function apply(prefix: string, mode: ThemeMode, step: number) {
   document.documentElement.dataset.theme = dark ? "dark" : "light";
   document.documentElement.dataset.themeMode = mode;
   document.documentElement.style.setProperty("--q-font-scale", String(TEXT_STEPS[step] / 100));
+  document.documentElement.style.setProperty("--app-font-scale", String(TEXT_STEPS[step] / 100));
   localStorage.setItem(modeKey(prefix), mode);
   localStorage.setItem(textKey(prefix), String(step));
   localStorage.setItem(`${prefix}_theme`, dark ? "dark" : "light");

@@ -21,7 +21,7 @@ interface Session {
   id: string; examId: string; examLabel: string; subCat: string; mode: Mode;
   random: boolean; questionIds: number[]; currentIndex: number;
   progress: Record<number, { selected: string; state: AnswerState }>;
-  marked: number[]; status: "active" | "completed"; updatedAt: string;
+  marked: number[]; status: "active" | "completed"; updatedAt: string; fromSearch?: boolean;
 }
 const KEY = "picu_exams_sessions_v1";
 const byId = new Map(allQuestions.map((q) => [q.id, q]));
@@ -140,14 +140,19 @@ export default function App() {
     setSessions((prev) => [s, ...prev]); setActiveId(s.id); setSetup(null);
   };
   const patch = (id: string, p: Partial<Session>) =>
-    setSessions((prev) => prev.map((s) => (s.id === id ? { ...s, ...p, updatedAt: new Date().toISOString() } : s)));
+    setSessions((prev) => prev.map((s) => {
+      if (s.id !== id) return s;
+      const next: Session = { ...s, ...p, updatedAt: new Date().toISOString() };
+      if (p.progress && Object.keys(p.progress).length) delete next.fromSearch;
+      return next;
+    }));
   const openSearchResult = (group: ExamGroup, questionId: number) => {
     const qs = allQuestions.filter(group.match);
     const idx = Math.max(qs.findIndex((q) => q.id === questionId), 0);
     const s: Session = {
       id: `s-${Date.now()}`, examId: group.id, examLabel: group.label, subCat: "all", mode: "study", random: false,
       questionIds: qs.map((q) => q.id), currentIndex: idx, progress: {}, marked: [],
-      status: "active", updatedAt: new Date().toISOString(),
+      status: "active", updatedAt: new Date().toISOString(), fromSearch: true,
     };
     setSessions((prev) => [s, ...prev]); setSearchOpen(false); setActiveId(s.id);
   };
@@ -163,7 +168,7 @@ export default function App() {
     .map((id) => examGroups.find((x) => x.id === id)!).filter(Boolean);
   const continueSessions = [...sessions].filter((s) => s.status === "active")
     .sort((a, b) => (b.updatedAt || "").localeCompare(a.updatedAt || ""));
-  const lastSession = continueSessions[0] || null;
+  const lastSession = continueSessions.find((s) => !s.fromSearch) || continueSessions[0] || null;
   const lastDone = lastSession ? Object.keys(lastSession.progress).length : 0;
   const lastTotal = lastSession ? lastSession.questionIds.length : 0;
   const lastPos = lastSession ? Math.min(lastSession.currentIndex + 1, Math.max(lastTotal, 1)) : 0;
@@ -435,16 +440,44 @@ function GlobalSearch({ close, open }: { close: () => void; open: (g: ExamGroup,
   const terms = term.split(/\s+/).filter((t) => t.length >= 2);
   const results = useMemo(() => {
     if (!terms.length) return [];
-    const out: typeof searchIndex = [];
+    const matched: typeof searchIndex = [];
     for (const e of searchIndex) {
       if (!e.home) continue;
       if (filter !== "all" && e.home.group.id !== filter) continue;
-      if (terms.every((t) => e.hay.includes(t))) out.push(e);
+      if (terms.every((t) => e.hay.includes(t))) matched.push(e);
     }
-    return out;
+    // Dedupe the same question appearing in several sources (Master first):
+    // same recorded answer + one scenario containing the other (Master stems
+    // carry an extra topic header line the source versions lack).
+    const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const ansKey = (q: (typeof searchIndex)[number]["q"]) =>
+      norm(q.correctAnswerText || Object.values(q.choices || {}).join(" "));
+    const rank = (e: (typeof searchIndex)[number]) => (e.home!.group.id === "master-2017-2026" ? 0 : 1);
+    const groups = new Map<string, typeof matched>();
+    for (const e of matched) {
+      const k = ansKey(e.q);
+      if (!groups.has(k)) groups.set(k, []);
+      groups.get(k)!.push(e);
+    }
+    const out: typeof matched = [];
+    for (const g of groups.values()) {
+      const kept: typeof matched = [];
+      for (const e of [...g].sort((a, b) => rank(a) - rank(b))) {
+        const sc = norm(e.q.displayScenario || e.q.scenario || e.q.title || "");
+        const dup = kept.findIndex((k) => {
+          const ks = norm(k.q.displayScenario || k.q.scenario || k.q.title || "");
+          return sc.length >= 25 && ks.length >= 25 && (ks.includes(sc) || sc.includes(ks));
+        });
+        if (dup < 0) kept.push(e);
+      }
+      out.push(...kept);
+    }
+    return out.sort((a, b) => rank(a) - rank(b));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [term, filter]);
-  const shown = results.slice(0, 100);
+  const [limit, setLimit] = useState(100);
+  useEffect(() => { setLimit(100); }, [term, filter]);
+  const shown = results.slice(0, limit);
 
   return (
     <div className="search-screen">
@@ -485,7 +518,7 @@ function GlobalSearch({ close, open }: { close: () => void; open: (g: ExamGroup,
         ) : (
           <>
             <p className="search-count">{results.length.toLocaleString()} result{results.length === 1 ? "" : "s"}
-              {results.length > shown.length ? ` · showing first ${shown.length}` : ""}</p>
+              {results.length > shown.length ? ` · showing ${shown.length}` : ""}</p>
             <div className="search-results">
               {shown.map(({ q, home }) => {
                 const m = sourceMeta(home!.group.id);
@@ -501,6 +534,11 @@ function GlobalSearch({ close, open }: { close: () => void; open: (g: ExamGroup,
                 );
               })}
             </div>
+            {results.length > shown.length && (
+              <button className="ghost search-more" onClick={() => setLimit((n) => n + 100)}>
+                Show more results ({(results.length - shown.length).toLocaleString()} more)
+              </button>
+            )}
           </>
         )}
       </div>
@@ -813,9 +851,9 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
               {(q.explanationData || []).map((b, i) => <DataTable key={i} block={b} />)}
               <Figures figures={explanationFigures} />
               {!!q.references?.length && <><h4>References</h4><ul>{q.references.map((r, i) => <li key={i}>{r}</li>)}</ul></>}
+              {!!q.appearedIn?.length && <p className="appeared-in">Appeared in: {q.appearedIn.join(" · ")}</p>}
             </section>
           )}
-          {!!q.appearedIn?.length && <p className="appeared-in">Appeared in: {q.appearedIn.join(" · ")}</p>}
         </div>
       </main>
 

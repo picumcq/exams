@@ -42,7 +42,7 @@ export function NotePanel({ qid, qLabel, initial, onSave, close }: {
 }) {
   const [mode, setMode] = useState<Mode>("draw");
   const [tool, setTool] = useState<Tool>("pen");
-  const [color, setColor] = useState(COLORS[0].value);
+  const [color, setColor] = useState(() => (document.documentElement.dataset.theme === "dark" ? COLORS[1].value : COLORS[0].value));
   const [strokes, setStrokes] = useState<NoteStroke[]>(initial?.strokes || []);
   const [text, setText] = useState(initial?.text || "");
   const [wide, setWide] = useState(() => matchMedia("(min-width: 768px)").matches);
