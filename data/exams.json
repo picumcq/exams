@@ -74058,7 +74058,7 @@
    "C": "Diameter of the mass as measured by MRI",
    "D": "Negative inspiratory force"
   },
-  "correctAnswer": null,
+  "correctAnswer": "B",
   "correctAnswerText": "Cross-sectional area of the airway by CT",
   "explanation": "Exam answer: Cross-sectional area of the airway by CT\n\nTracheal/bronchial compression quantified on CT (cross-sectional area, especially >50% narrowing) stratifies anaesthetic/airway risk in anterior mediastinal mass. Orthopnea is an important clinical warning sign, but CT airway calibre is the objective predictor; avoid supine sedation/GA until assessed.",
   "references": [
@@ -74198,7 +74198,7 @@
    "C": "Synchronized cardioversion 0.25 J/kg",
    "D": "Synchronized cardioversion 2 J/kg"
   },
-  "correctAnswer": "C",
+  "correctAnswer": "D",
   "correctAnswerText": "Synchronized cardioversion 2 J/kg",
   "explanation": "Exam answer: Synchronized cardioversion 2 J/kg\n\nUnstable VT with a pulse: synchronized cardioversion 0.5–1 J/kg, escalating to 2 J/kg if unsuccessful (AHA PALS). Defibrillation doses are for pulseless VT/VF. Sedate if feasible without delaying shock.",
   "references": [
@@ -74228,7 +74228,7 @@
    "C": "Ultrasound brain",
    "D": "Four-vessel angiography"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": "Four-vessel (catheter) angiography",
   "explanation": "Exam answer: Four-vessel (catheter) angiography\n\nCatheter digital subtraction angiography remains the gold standard for detecting and characterizing a cerebral aneurysm and planning treatment, although CTA/MRA are the usual first-line non-invasive tests.",
   "references": [
@@ -74293,7 +74293,7 @@
    "B": "Works on alpha-1 receptors",
    "C": "Works on alpha-2 receptors"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Increases MAP, supporting cerebral perfusion pressure within autoregulation",
   "explanation": "Exam answer: Increases MAP, supporting cerebral perfusion pressure within autoregulation\n\nNorepinephrine raises MAP via α1 vasoconstriction; with intact autoregulation CBF is maintained and CPP (= MAP − ICP) improves. It has little direct cerebral vasoconstrictor effect at clinical doses.",
   "references": [
@@ -74332,7 +74332,7 @@
    "C": "Norepinephrine 0.05 mcg/kg/min",
    "D": "Ventricular pacing 140/min"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Atrial (AV-sequential/overdrive) pacing — best effort",
   "explanation": "Exam answer: Atrial (AV-sequential/overdrive) pacing — best effort\n\nPost-TOF-repair shock with tachyarrhythmia is most often junctional ectopic tachycardia with loss of AV synchrony; restoring AV synchrony with atrial/AV-sequential pacing improves cardiac output, alongside cooling, electrolytes and amiodarone. Inotropes alone do not fix the rhythm problem. ⚠ Bank disagreement: Bank match key is 'ventricular pacing 140/min' (suggesting complete heart block in the source stem); rhythm not recalled here, so this needs checking.",
   "references": [
@@ -74676,7 +74676,7 @@
    "B": "Intubation and insert in controlled settings",
    "C": "Call surgical resident"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Chest drain under local sedation with airway expert at bedside — best effort",
   "explanation": "Exam answer: Chest drain under local sedation with airway expert at bedside — best effort\n\nA large effusion with underlying opacity can be drained under local anaesthesia/sedation with an airway expert present, avoiding GA and positive-pressure ventilation risks. Intubation first is preferred if the child is hypoxemic, unstable or cannot cooperate.",
   "references": [
@@ -74697,7 +74697,7 @@
    "B": "PC 16, PEEP 0, rate 16, FiO2 100%",
    "C": "VC, tidal volume 200 mL, PEEP 2, rate 16, FiO2 100%"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "PC 18, PEEP 6, rate 16",
   "explanation": "Exam answer: PC 18, PEEP 6, rate 16\n\nLung-protective ventilation: PEEP is needed for oxygenation/recruitment in pneumonia (PEEP 0 is inappropriate), and 200 mL in a 14 kg child is ≈14 mL/kg — far above the 6–8 mL/kg target (≈84–112 mL). Pressure control 18 with PEEP 6 best fits.",
   "references": [
@@ -74774,7 +74774,7 @@
    "C": "Most common in traumatic brain injury",
    "D": "Strong recommendation to start phenytoin in all trauma patients"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Most (early post-traumatic) seizures occur within the first 24 hours / 7 days",
   "explanation": "Exam answer: Most (early post-traumatic) seizures occur within the first 24 hours / 7 days\n\nEarly post-traumatic seizures cluster in the first 24 h–7 days; phenytoin prophylaxis reduces early but not late seizures or mortality, and it can cause hypotension/arrhythmia with IV loading. It is not recommended for all trauma patients. ⚠ Bank disagreement: Bank match key is 'phenytoin does not affect hemodynamics', which is pharmacologically inaccurate for IV loading; flagged.",
   "references": [
@@ -75315,7 +75315,7 @@
    "B": "HbS less than 40%",
    "C": "HbS less than 70%"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Hb target >100 g/L (10 g/dL)",
   "explanation": "Exam answer: Hb target >100 g/L (10 g/dL)\n\nPreoperative simple transfusion to Hb ≈100 g/L reduces perioperative sickle complications for most surgery; aggressive exchange to HbS <30% is reserved for high-risk surgery/patients. Avoid raising Hb above ~110 g/L (hyperviscosity). ⚠ Bank disagreement: Bank match key is 'HbS less than 30%' (high-risk surgery target); simple transfusion to Hb 100 g/L suits most surgery.",
   "references": [
@@ -75418,7 +75418,7 @@
    "B": "Delay procedure for another 3 hours",
    "C": "Cancel procedure"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Proceed without delay",
   "explanation": "Exam answer: Proceed without delay\n\nClear fluids require a 2-hour fast before anaesthesia in children; water 3 hours ago satisfies fasting guidance, so proceed (assuming no other intake or risk factors).",
   "references": [
@@ -75440,7 +75440,7 @@
    "C": "Norepinephrine",
    "D": "Epinephrine"
   },
-  "correctAnswer": null,
+  "correctAnswer": "B",
   "correctAnswerText": "IV lipid emulsion (recalled as 'amino acid infusion')",
   "explanation": "Exam answer: IV lipid emulsion (recalled as 'amino acid infusion')\n\nLocal anaesthetic systemic toxicity (LAST) from bupivacaine is treated with 20% intravenous lipid emulsion alongside CPR, airway/oxygenation and benzodiazepine for seizures; avoid vasopressin/calcium-channel blockers and use reduced-dose epinephrine.",
   "references": [
@@ -75461,7 +75461,7 @@
    "B": "Incision and suck",
    "C": "Ice over bite area"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Splint/immobilize in a comfortable position and transfer",
   "explanation": "Exam answer: Splint/immobilize in a comfortable position and transfer\n\nImmobilize the limb at heart level, remove constricting items, keep the patient still and transfer urgently for antivenom assessment. Incision, suction, ice and tourniquets cause harm and are contraindicated.",
   "references": [
@@ -75482,7 +75482,7 @@
    "B": "Reassure and discharge",
    "C": "Check TCA level and discharge"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Admission for cardiac and ECG monitoring",
   "explanation": "Exam answer: Admission for cardiac and ECG monitoring\n\nTCA toxicity can deteriorate late with arrhythmia, seizures and coma; admission with continuous ECG monitoring (QRS/QTc), sodium bicarbonate for wide QRS and observation for at least 24 h is required. Serum levels do not guide discharge.",
   "references": [
@@ -75525,7 +75525,7 @@
    "B": "NAC IV more effective than oral",
    "C": "Hemodialysis should be considered as an alternative to NAC"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "NAC reduces acute liver failure and mortality",
   "explanation": "Exam answer: NAC reduces acute liver failure and mortality\n\nN-acetylcysteine replenishes glutathione and reduces hepatotoxicity, acute liver failure and death, even when given late. IV and oral routes are similarly effective when dosed correctly; dialysis is an adjunct in massive ingestion with acidosis/coma, not an alternative to NAC.",
   "references": [
@@ -75598,7 +75598,7 @@
    "C": "Grade III",
    "D": "Grade IV"
   },
-  "correctAnswer": "A",
+  "correctAnswer": "C",
   "correctAnswerText": "Grade III",
   "explanation": "Exam answer: Grade III\n\nGrade III hepatic encephalopathy: somnolent but arousable, marked confusion/lethargy, hyperreflexia/clonus. Grade IV is coma; grade II is lethargy/disorientation with asterixis but more responsive.",
   "references": [
@@ -75657,7 +75657,7 @@
    "B": "A-lines with sinusoidal wave",
    "C": "B-lines"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "A-lines with bat sign (normal aerated lung)",
   "explanation": "Exam answer: A-lines with bat sign (normal aerated lung)\n\nA-lines are horizontal reverberation artifacts of aerated lung, seen with the bat sign (ribs/pleural line) and lung sliding in normal lung. B-lines indicate interstitial syndrome; the sinusoid sign is pleural effusion on M-mode.",
   "references": [
@@ -75699,7 +75699,7 @@
    "B": "Wean midazolam by 1 mcg/kg/min every 1 hour",
    "C": "Stop all antiepileptics"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Wean thiopental by ~25% every 3 hours — best effort",
   "explanation": "Exam answer: Wean thiopental by ~25% every 3 hours — best effort\n\nAfter sustained burst suppression (typically 24–48 h seizure-free), taper the barbiturate gradually while maintaining other agents and continuous EEG, watching for withdrawal and seizure recurrence; never stop everything abruptly.",
   "references": [
