@@ -4,7 +4,7 @@ export interface ExamGroup {
   match: (q: Question) => boolean; subCategoryPrefix?: string;
 }
 const finals = [2026,2025,2024,2023,2022,2021,2020,2018,2017];
-const promos = [2026,2025,2022,2021,2019,2018];
+const promos = [2026,2025,2024,2022,2021,2019,2018];
 export const examGroups: ExamGroup[] = [
   { id: "master-2017-2026", label: "Master 2017–2026",
     description: "All old MCQs in one file — every repeat merged, asked once",
