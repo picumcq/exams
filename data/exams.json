@@ -3625,7 +3625,7 @@
    "B": "Biliary anastomosis leak",
    "C": "Hepatic artery thrombosis"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: With normal Doppler (hepatic artery patent) and rising transaminases/bilirubin at 5–10 days, acute cellular rejection is the usual diagnosis — confirm by biopsy",
   "references": [
@@ -9622,7 +9622,7 @@
    "C": "Call neurosurgery to open it.",
    "D": "Observe only."
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "a. Do calibration",
   "explanation": "Better answer: Because ICP 28 mm Hg exceeds the prescribed EVD opening height of 25 cm H2O, CSF drainage is expected",
   "references": [
@@ -9770,7 +9770,7 @@
    "B": "Benzodiazepines",
    "C": "Add propofol."
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Haloperidol (recorded key (review)).",
   "explanation": "Better answer: Screen for delirium and iatrogenic withdrawal, correct precipitants and use nonpharmacologic measures first",
   "references": [
@@ -10195,7 +10195,7 @@
    "B": "Hold insulin",
    "C": "Continue insulin and give bonus potassium."
   },
-  "correctAnswer": null,
+  "correctAnswer": "C",
   "correctAnswerText": "Continue insulin and give a potassium bolus (recorded key (review)).",
   "explanation": "Better answer: Hold insulin temporarily and urgently replace potassium with continuous ECG and frequent electrolyte monitoring",
   "references": [
@@ -10332,7 +10332,7 @@
    "B": "Systemic anti-coagulate with streptokinase",
    "C": "Systemic anti-coagulate with TPA."
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Systemic anticoagulation with enoxaparin",
   "explanation": null,
   "references": [
@@ -10763,7 +10763,7 @@
    "C": "Change circuit",
    "D": "Increase flow"
   },
-  "correctAnswer": null,
+  "correctAnswer": "C",
   "correctAnswerText": "Change the circuit (recorded key (review)).",
   "explanation": null,
   "references": [
@@ -10941,7 +10941,7 @@
    "D": "Atrial pacing at a rate of 40",
    "E": "Ventricular pacing at a rate of 140"
   },
-  "correctAnswer": null,
+  "correctAnswer": "E",
   "correctAnswerText": "Ventricular pacing at 140/min",
   "explanation": null,
   "references": [
@@ -11225,7 +11225,7 @@
    "C": "RT femoral",
    "D": "LT femoral"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": "Right radial",
   "explanation": null,
   "references": [
@@ -12257,7 +12257,7 @@
    "D": "giving sodium nitrate at 0.2ml/kg",
    "E": "changing fluid to 2ml/kg + maintenance for the 1 st 8hr"
   },
-  "correctAnswer": null,
+  "correctAnswer": "B",
   "correctAnswerText": "Begin 100% oxygen via nonrebreather mask",
   "explanation": null,
   "references": [
@@ -13803,7 +13803,7 @@
    "B": "mydriasis c.",
    "D": "no change"
   },
-  "correctAnswer": null,
+  "correctAnswer": "B",
   "correctAnswerText": "b. mydriasis",
   "explanation": null,
   "references": [
@@ -14738,7 +14738,7 @@
    "C": "↑ Hb 10",
    "D": "↑ CI 2.7"
   },
-  "correctAnswer": null,
+  "correctAnswer": "C",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: C. Increase Hb to 10 g/dL (largest independent calculated rise)",
   "references": [
@@ -14832,7 +14832,7 @@
    "C": "Child should receive fluid boluses till UOP ↑",
    "D": "This is consistent with LCOS physiology despite preserved BP"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: D. LCOS physiology despite preserved BP",
   "references": [
@@ -15156,7 +15156,7 @@
    "C": "Accelerating",
    "D": "Decelerating"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: D. Decelerating flow",
   "references": [
@@ -15189,7 +15189,7 @@
    "C": "↓ DP",
    "D": "Recruitment manoeuvres"
   },
-  "correctAnswer": null,
+  "correctAnswer": "C",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: C. Decrease driving pressure",
   "references": [
@@ -15985,7 +15985,7 @@
    "C": "Cr > 3 absolute indication",
    "D": "No fixed Cr or BUN threshold; clinical context determines RRT initiation"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: D. No fixed creatinine or BUN threshold; clinical context determines RRT initiation",
   "references": [
@@ -16163,7 +16163,7 @@
    "C": "Change unfractionated to LMWH",
    "D": "Give bolus heparin at start but no infusion"
   },
-  "correctAnswer": null,
+  "correctAnswer": "B",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: B. Stop systemic heparin and use regional citrate anticoagulation, if appropriate",
   "references": [
@@ -16453,7 +16453,7 @@
    "C": "Tacrolimus level",
    "D": "MAG3"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: A. Renal allograft biopsy (definitive diagnosis of rejection)",
   "references": [
@@ -16486,7 +16486,7 @@
    "C": "Hepatic artery thrombosis",
    "D": "CMV"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: A. Acute rejection is the most likely listed choice",
   "references": [
@@ -16519,7 +16519,7 @@
    "C": "Mild ↑ post intra-op is normal",
    "D": "Persistent lactic acidosis needs urgent evaluation for vascular cause of graft dysfunction"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: D. Persistent lactic acidosis warrants urgent assessment for vascular or graft dysfunction",
   "references": [
@@ -16636,7 +16636,7 @@
    "C": "Limb fasciculations disappear",
    "D": "Lungs free / dry"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: D. Lungs free of bronchorrhea / improved air entry",
   "references": [
@@ -16882,7 +16882,7 @@
    "B": "20 ml/kg then insulin",
    "C": "Correct K+, 10 ml/kg NS, start insulin if K+ > 3.3"
   },
-  "correctAnswer": null,
+  "correctAnswer": "C",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: C. Potassium replacement and initial isotonic fluid; delay insulin",
   "references": [
@@ -16975,7 +16975,7 @@
    "B": "Nebulised epinephrine",
    "C": "IV steroids"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: A. Endotracheal intubation",
   "references": [
@@ -28566,9 +28566,10 @@
   "choices": {
    "A": "12",
    "B": "14",
-   "C": "16"
+   "C": "16",
+   "D": "10"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": "None of the printed options (D – 10 added by hand in V07) (recorded key (no highlight)).",
   "explanation": "Better answer: 10 cm H₂O",
   "references": [
@@ -29413,7 +29414,6 @@
   "title": "PICU Final 2023 Q28",
   "scenario": "Patient will go for inguinal hernia repair and anesthesia will be General anesthesia , What is theeffect on FRC, lung compliance:",
   "choices": {
-   "A": "Decrease FRC and lung compliance",
    "B": "Decrease FRC, increase lung compliance",
    "C": "Increase FRC, decrease lung compliance",
    "D": "Decrease FRC and lung compliance"
@@ -30621,7 +30621,7 @@
    "B": "Connect to CVVH",
    "C": "check for ischemic GIT"
   },
-  "correctAnswer": "D",
+  "correctAnswer": "C",
   "correctAnswerText": "Check for GI ischemia (recorded key (no highlight)).",
   "explanation": "Keep the exam answer, with this condition: Systemic hypoperfusion, including possible bowel ischemia",
   "references": [
@@ -43907,7 +43907,7 @@
    "D": "Increased preload increases cardiomyocyte stretch, troponin affinity for calcium and contractility",
    "E": "Sodium loading in the cardiomyocyte increases calcium co-transport, hence contractility"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: Increased preload stretches myocytes, increasing troponin calcium sensitivity and contractility (Frank–Starling) — the V03 book answer",
   "references": [
@@ -53207,7 +53207,7 @@
    "C": "↑ Hb 10",
    "D": "↑ CI 2.7"
   },
-  "correctAnswer": null,
+  "correctAnswer": "C",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: C. Increase Hb to 10 g/dL (largest independent calculated rise)\n\nKey point: DO₂ = CO × (1.34 × Hb × SaO₂ + 0.003 × PaO₂); Hb is the largest content term.\n\nCalculation:\nHb 7 → 10 raises CaO₂ by ≈ 40%",
   "references": [
@@ -57670,9 +57670,13 @@
  {
   "id": 1799,
   "title": "Master 2017–2026 Q345",
-  "scenario": "ADEM\n\nPatient presented with lower leg weakness, reflexes loss , Sensation impaired , with encephalopathy ( decreased LOC) , EEG slowing background , MRI multifocal demyelination, LP high protein , Ab negative what to do:\nA. Pulse steroid\nB.plasmaphresis\nC. IVIG",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "ADEM\n\nPatient presented with lower leg weakness, reflexes loss , Sensation impaired , with encephalopathy ( decreased LOC) , EEG slowing background , MRI multifocal demyelination, LP high protein , Ab negative what to do:",
+  "choices": {
+   "A": "Pulse steroid",
+   "B": "plasmaphresis",
+   "C": "IVIG"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Pulse steroid",
   "explanation": "Exam answer: A. Pulse steroid\n\nKey point: Encephalopathy plus polyfocal neurologic deficits and multifocal demyelinating lesions favors ADEM.",
   "references": [
@@ -57684,7 +57688,7 @@
    "Final 2026 Q50 (shown above · yellow highlight in V01): A. Pulse steroid",
    "Answer recorded: Final 2026 · Q50 — yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -58474,9 +58478,14 @@
  {
   "id": 1820,
   "title": "Master 2017–2026 Q366",
-  "scenario": "Critical pertussis\n\nCase of 2 month with pneumonia , pulmonary HTN , wbc 75 on erythromycin , cefriaoxne & vancomycin What to do :\nA.upgrade Abx\nB.exchange transfusion\nC.continue same Abx\nD. Add antifungal",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Critical pertussis\n\nCase of 2 month with pneumonia , pulmonary HTN , wbc 75 on erythromycin , cefriaoxne & vancomycin What to do :",
+  "choices": {
+   "A": "upgrade Abx",
+   "B": "exchange transfusion",
+   "C": "continue same Abx",
+   "D": "Add antifungal"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "exchange transfusion",
   "explanation": "Exam answer: B.exchange transfusion\n\nKeep the exam answer, with this condition: Urgent leukoreduction/exchange transfusion may be considered in critical pertussis with extreme leukocytosis and pulmonary hypertension\n\nKey point: Extreme leukocytosis increases pulmonary vascular resistance and is associated with refractory pulmonary hypertension and shock.\n\nCalculation:\nLeukoreduction trigger often WBC > 30–50 × 10⁹/L with PH or cardiogenic shock",
   "references": [
@@ -58489,7 +58498,7 @@
    "Final 2026 Q94 (shown above · yellow highlight in V01): B.exchange transfusion",
    "Answer recorded: Final 2026 · Q94 — yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -61311,7 +61320,7 @@
    "B": "Nebulised epinephrine",
    "C": "IV steroids"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: A. Endotracheal intubation\n\nKey point: Facial/neck burns with stridor and respiratory distress suggest threatened airway from edema. Early controlled intubation before progression may be lifesaving.",
   "references": [
@@ -61819,9 +61828,14 @@
  {
   "id": 1905,
   "title": "Master 2017–2026 Q451",
-  "scenario": "Neuromuscular blockade in multiorgan failure\n\nScenario of septic patient with Multiorgan system failure, which is the preferred muscle relaxant agent:\na. Rocuronium\nb. Pancuronium\nc. Succinylcholine\nd. Cisatracurium",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Neuromuscular blockade in multiorgan failure\n\nScenario of septic patient with Multiorgan system failure, which is the preferred muscle relaxant agent:",
+  "choices": {
+   "A": "Rocuronium",
+   "B": "Pancuronium",
+   "C": "Succinylcholine",
+   "D": "Cisatracurium"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "d. Cisatracurium",
   "explanation": "Exam answer: d. Cisatracurium\n\nKey point: Drug selection in critical illness depends on organ clearance, hemodynamic effects and the therapeutic goal.",
   "references": [
@@ -61834,7 +61848,7 @@
    "Promotion 2026 Q81 (“Answer:” typed in the recall PDF): Atracurium",
    "Answer recorded: Final 2024 · Q121 — “Correct answer” in V02"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -63010,9 +63024,13 @@
  {
   "id": 1942,
   "title": "Master 2017–2026 Q488",
-  "scenario": "Pacing strategy in postoperative JET\n\nPost cardiac with JET rate is 185 what to do next on:\na. Atrial pacing 190\nb. Epinephrine\nc. Dopamine",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Pacing strategy in postoperative JET\n\nPost cardiac with JET rate is 185 what to do next on:",
+  "choices": {
+   "A": "Atrial pacing 190",
+   "B": "Epinephrine",
+   "C": "Dopamine"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "a. Atrial pacing 190",
   "explanation": "Exam answer: a. Atrial pacing 190\n\nKeep the exam answer, with this condition: Pacing may restore AV synchrony but does not reliably terminate JET\n\nKey point: Postoperative arrhythmias are often driven by temperature, catecholamines, electrolytes and conduction injury.",
   "references": [
@@ -63026,7 +63044,7 @@
    "Final 2025 Q6 (written after “>>” in V01): atrial pacing 190, albumin bolus, synchronized CV",
    "Answer recorded: Final 2024 · Q123 — “Correct answer” in V02"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -63503,9 +63521,13 @@
  {
   "id": 1957,
   "title": "Master 2017–2026 Q503",
-  "scenario": "Severe neonatal hyperammonemia\n\nCase of metabolic disease in ammonia 980 what to do next\na. hemodialysis\nb. CVVHD\nc. treat as neonatal sepsis\nd.",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Severe neonatal hyperammonemia\n\nCase of metabolic disease in ammonia 980 what to do next",
+  "choices": {
+   "A": "hemodialysis",
+   "B": "CVVHD",
+   "C": "treat as neonatal sepsis"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "a. hemodialysis",
   "explanation": "Exam answer: a. hemodialysis\n\nKey point: Metabolic decompensation requires immediate catabolism reversal and toxin removal before the exact molecular diagnosis is complete.\n\nCalculation:\nDialysis thresholds (UCD guideline):\n> 250 µmol/L rising despite drugs\n> 500 µmol/L → dialyse without delay",
   "references": [
@@ -63517,7 +63539,7 @@
    "Final 2024 Q124 (shown above · “Correct answer” in V02): a. hemodialysis",
    "Answer recorded: Final 2024 · Q124 — “Correct answer” in V02"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -67175,9 +67197,13 @@
  {
   "id": 2069,
   "title": "Master 2017–2026 Q615",
-  "scenario": "Anticholinergic tricyclic antidepressant toxidrome\n\nChild with his grandmother found playing with tricyclic antidepressant presented with decrease of LOC and dry skin, expected eye finding ?\na. miosis\nb. mydriasis\nc.\nD. no change",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Anticholinergic tricyclic antidepressant toxidrome\n\nChild with his grandmother found playing with tricyclic antidepressant presented with decrease of LOC and dry skin, expected eye finding ?",
+  "choices": {
+   "A": "miosis",
+   "B": "mydriasis",
+   "D": "no change"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "b. mydriasis",
   "explanation": "Exam answer: b. mydriasis\n\nKey point: Toxidrome recognition guides immediate antidotal and supportive therapy while confirmatory tests are pending.",
   "references": [
@@ -67189,7 +67215,7 @@
    "Final 2026 Q38 (yellow highlight in V01): B. Mydriasis",
    "Answer recorded: Final 2024 · Q122 — “Correct answer” in V02"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -67444,7 +67470,7 @@
    "C": "increase LV preload",
    "D": "increase LV contractility"
   },
-  "correctAnswer": null,
+  "correctAnswer": "C",
   "correctAnswerText": "Increase LV preload (handwritten; no printed key)",
   "explanation": "Exam answer: Increase LV preload (handwritten; no printed key)\n\nKeep the exam answer, with this condition: Maintain or cautiously increase LV preload once echocardiography confirms dynamic LVOT obstruction, while avoiding tachycardia, afterload reduction and added inotropy\n\nKey point: Dynamic obstruction worsens when the ventricle is small, fast and hypercontractile; filling and slowing the heart widen the outflow tract.",
   "references": [
@@ -69402,7 +69428,7 @@
    "C": "Tacrolimus level",
    "D": "MAG3"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: A. Renal allograft biopsy (definitive diagnosis of rejection)\n\nKey point: Doppler excludes vascular causes first (V01 ink “2nd” on Doppler).",
   "references": [
@@ -69855,7 +69881,7 @@
    "C": "Hepatic artery thrombosis",
    "D": "CMV"
   },
-  "correctAnswer": null,
+  "correctAnswer": "A",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: A. Acute rejection is the most likely listed choice\n\nKey point: Hepatic artery thrombosis is excluded by normal Doppler.",
   "references": [
@@ -71606,9 +71632,13 @@
  {
   "id": 2198,
   "title": "Master 2017–2026 Q744",
-  "scenario": "Patient ingested alakli with droopling what to do:\nA. Esophagoscopy after 48hrs\nB. NGT and induced milk\nC.ipecac",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Patient ingested alakli with droopling what to do:",
+  "choices": {
+   "A": "Esophagoscopy after 48hrs",
+   "B": "NGT and induced milk",
+   "C": "ipecac"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Esophagoscopy after 48hrs",
   "explanation": "Exam answer: A. Esophagoscopy after 48hrs\n\nBetter answer: Urgent endoscopy within about 12-24 hours after stabilization\n\nKey point: Do not induce emesis, neutralize, or blindly place an NG tube.",
   "references": [
@@ -71623,7 +71653,7 @@
    "V05·V06 (Review decks (PPT)): Corrected — Urgent endoscopy within about 12-24 hours after stabilization",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
@@ -71658,9 +71688,13 @@
  {
   "id": 2200,
   "title": "Master 2017–2026 Q746",
-  "scenario": "Patient went to surgery then insert nasal packing after he develop hypotension, high fever, skin rash, leukocytosis what to do :\nA. IVIG , removal of packing & IV Abx\nB . Aggressive IV fluid , removal of packing , & IV abx\nC.IV fluid Mainatance , & Abx",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Patient went to surgery then insert nasal packing after he develop hypotension, high fever, skin rash, leukocytosis what to do :",
+  "choices": {
+   "A": "IVIG , removal of packing & IV Abx",
+   "B": "Aggressive IV fluid , removal of packing , & IV abx",
+   "C": "IV fluid Mainatance , & Abx"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "B . Aggressive IV fluid , removal of packing , & IV abx",
   "explanation": "Exam answer: B . Aggressive IV fluid , removal of packing , & IV abx\n\nKey point: Resuscitate shock, remove the source, obtain cultures, and give broad therapy including a protein-synthesis inhibitor for toxin suppression.",
   "references": [
@@ -71675,7 +71709,7 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
@@ -71834,9 +71868,13 @@
  {
   "id": 2206,
   "title": "Master 2017–2026 Q752",
-  "scenario": "Patient had flu 1 week ago then presented with sudden lower limb ascending paralysis , ataxia , reflexes loss , Sensation intact , MRI showed: affecting the horn cells what is dx:\nA. Acute flaccid myelitis\nB.Transverse myelitis\nC. Botulism",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Patient had flu 1 week ago then presented with sudden lower limb ascending paralysis , ataxia , reflexes loss , Sensation intact , MRI showed: affecting the horn cells what is dx:",
+  "choices": {
+   "A": "Acute flaccid myelitis",
+   "B": "Transverse myelitis",
+   "C": "Botulism"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Acute flaccid myelitis",
   "explanation": "Exam answer: A. Acute flaccid myelitis\n\nKey point: Acute flaccid weakness with spinal gray-matter/anterior-horn lesions is characteristic.",
   "references": [
@@ -71851,7 +71889,7 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
@@ -72001,9 +72039,13 @@
  {
   "id": 2212,
   "title": "Master 2017–2026 Q758",
-  "scenario": "Patient came with status epilepticus aborted after benzo not regain conscious level what to do :\nA.Bed side EEG\nB . MRI Brain\nC. CT barin",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Patient came with status epilepticus aborted after benzo not regain conscious level what to do :",
+  "choices": {
+   "A": "Bed side EEG",
+   "B": "MRI Brain",
+   "C": "CT barin"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Bed side EEG",
   "explanation": "Exam answer: A.Bed side EEG\n\nKey point: After two adequate benzodiazepine doses, give a second-line agent without delay.",
   "references": [
@@ -72018,16 +72060,21 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
  {
   "id": 2213,
   "title": "Master 2017–2026 Q759",
-  "scenario": "Patient with prosthetic valve on warfarin, had TB started on Rifampin came with PE what the cause:\nA.Rifampin associated warfarin interaction\nB.Warfarin Associated rifampin metabolism\nC.Miliary TB\nD. Rifampin toxicity",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Patient with prosthetic valve on warfarin, had TB started on Rifampin came with PE what the cause:",
+  "choices": {
+   "A": "Rifampin associated warfarin interaction",
+   "B": "Warfarin Associated rifampin metabolism",
+   "C": "Miliary TB",
+   "D": "Rifampin toxicity"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Rifampin associated warfarin interaction",
   "explanation": "Exam answer: A.Rifampin associated warfarin interaction\n\nKey point: Rifampin is a strong enzyme inducer that accelerates warfarin clearance.",
   "references": [
@@ -72042,7 +72089,7 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
@@ -72078,9 +72125,14 @@
  {
   "id": 2215,
   "title": "Master 2017–2026 Q761",
-  "scenario": "case of pneumonia admitted to PICU started on HFNC 2L/kg , with co2 retention 60 with respiratory distress ,drowsy and desaturation 88%, BP nomal what next management ?\nA.Increase FiO2\nB. Intubate\nC.Continue HFNC\nD.trial of NIMV",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "case of pneumonia admitted to PICU started on HFNC 2L/kg , with co2 retention 60 with respiratory distress ,drowsy and desaturation 88%, BP nomal what next management ?",
+  "choices": {
+   "A": "Increase FiO2",
+   "B": "Intubate",
+   "C": "Continue HFNC",
+   "D": "trial of NIMV"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "Intubate",
   "explanation": "Exam answer: B. Intubate\n\nKey point: Drowsiness, worsening hypercapnia, recurrent apnea, or persistent hypoxemia despite noninvasive support are indications to intubate.",
   "references": [
@@ -72095,16 +72147,21 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
  {
   "id": 2216,
   "title": "Master 2017–2026 Q762",
-  "scenario": "post MVA , with seatbelt sign , develop abdominal distension , tenderness , fresh blood from rectum, what is the diagnosis?\nA.liver hematoma\nB.bowel injury\nC.spleen injury\nD.Pancreatic injury",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "post MVA , with seatbelt sign , develop abdominal distension , tenderness , fresh blood from rectum, what is the diagnosis?",
+  "choices": {
+   "A": "liver hematoma",
+   "B": "bowel injury",
+   "C": "spleen injury",
+   "D": "Pancreatic injury"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "bowel injury",
   "explanation": "Exam answer: B.bowel injury\n\nKey point: Seatbelt sign plus pain, distension, peritonism, or rectal blood strongly suggests hollow-viscus or mesenteric injury.",
   "references": [
@@ -72119,16 +72176,20 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
  {
   "id": 2217,
   "title": "Master 2017–2026 Q763",
-  "scenario": "Patient went for Arterial switch operation ,preop echo good EF with moderate Pulmonary HTN, after anesthesia induction, patient suddenly became hypoxic desating & hypotensio, Intra operative ECHO:  Dilated RV , CXR cardiomegaly what is Dx?\nA. Pulmonary HTN crisis\nB. temponade\nC.Myocardial ischemia",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Patient went for Arterial switch operation ,preop echo good EF with moderate Pulmonary HTN, after anesthesia induction, patient suddenly became hypoxic desating & hypotensio, Intra operative ECHO:  Dilated RV , CXR cardiomegaly what is Dx?",
+  "choices": {
+   "A": "Pulmonary HTN crisis",
+   "B": "temponade",
+   "C": "Myocardial ischemia"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Pulmonary HTN crisis",
   "explanation": "Exam answer: A. Pulmonary HTN crisis\n\nKey point: Acute hypoxemia, hypotension, and a dilated failing RV are typical.",
   "references": [
@@ -72143,16 +72204,21 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
  {
   "id": 2218,
   "title": "Master 2017–2026 Q764",
-  "scenario": "Post cardiac surgery narwood ,after 2 days , he develop high lactate , with poor perfusion & metabolic acidosis what to do next:\nA. sedation & increased Fio2\nB.give blood\nC. Decreased Fio\nD.increased peep",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Post cardiac surgery narwood ,after 2 days , he develop high lactate , with poor perfusion & metabolic acidosis what to do next:",
+  "choices": {
+   "A": "sedation & increased Fio2",
+   "B": "give blood",
+   "C": "Decreased Fio",
+   "D": "increased peep"
+  },
+  "correctAnswer": "C",
   "correctAnswerText": "Decreased Fio",
   "explanation": "Exam answer: C. Decreased Fio\n\nKey point: A high saturation can coexist with systemic hypoperfusion when pulmonary flow is excessive.",
   "references": [
@@ -72167,16 +72233,21 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
  {
   "id": 2219,
   "title": "Master 2017–2026 Q765",
-  "scenario": "case of post stem cell transplant after 2 weeks came with diarrhea , Abdominal pain , skin rash what lab expected:\nA. bil & ALP\nb. Kidney injury\nC. albumin\nD. Prolonged coagulation profile",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "case of post stem cell transplant after 2 weeks came with diarrhea , Abdominal pain , skin rash what lab expected:",
+  "choices": {
+   "A": "bil & ALP",
+   "B": "Kidney injury",
+   "C": "albumin",
+   "D": "Prolonged coagulation profile"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "bil & ALP",
   "explanation": "Exam answer: A. bil & ALP\n\nKey point: After allogeneic HSCT, the classic organs are skin, gastrointestinal tract, and liver.",
   "references": [
@@ -72191,16 +72262,21 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
  {
   "id": 2220,
   "title": "Master 2017–2026 Q766",
-  "scenario": "Patient leukemia, on induction chemotherapy, came with abdominal pain, vomiting & no blood in stool , WBC 2   HGB 7.      PLT 90 ANC low , CT showed Full thickness involving distal colon what to do:\nA. C diff assay\nB.stool culture\nC. Abdominal US\nD. Granulocyte infusion",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Patient leukemia, on induction chemotherapy, came with abdominal pain, vomiting & no blood in stool , WBC 2   HGB 7.      PLT 90 ANC low , CT showed Full thickness involving distal colon what to do:",
+  "choices": {
+   "A": "C diff assay",
+   "B": "stool culture",
+   "C": "Abdominal US",
+   "D": "Granulocyte infusion"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "Granulocyte infusion",
   "explanation": "Exam answer: D. Granulocyte infusion\n\nBetter answer: C. Abdominal ultrasound\n\nKey point: Neutropenia, fever, abdominal pain, and bowel-wall thickening suggest neutropenic enterocolitis.",
   "references": [
@@ -72215,16 +72291,21 @@
    "V05·V06 (Review decks (PPT)): Corrected — Neutropenic enterocolitis requires bowel rest and broad-spectrum antibiotics",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
  {
   "id": 2221,
   "title": "Master 2017–2026 Q767",
-  "scenario": "Case of septic shock (fever ,diarrhea , hypotensive ) labs leukopenia, thrombocytopenia, high D-dimer and ferritin, COIVD negative , AKI , received fluid , intropes ,ABx what to do next:\nA.Re-send Culture\nB.Re-send PCR results\nC. Upgrade antibiotics\nD. IVIG",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Case of septic shock (fever ,diarrhea , hypotensive ) labs leukopenia, thrombocytopenia, high D-dimer and ferritin, COIVD negative , AKI , received fluid , intropes ,ABx what to do next:",
+  "choices": {
+   "A": "Re-send Culture",
+   "B": "Re-send PCR results",
+   "C": "Upgrade antibiotics",
+   "D": "IVIG"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "IVIG",
   "explanation": "Exam answer: D. IVIG\n\nKey point: MIS-C can present with fever, shock, gastrointestinal symptoms, cytopenias, coagulopathy, and hyperinflammation even when PCR is negative.",
   "references": [
@@ -72239,7 +72320,7 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
@@ -72275,9 +72356,13 @@
  {
   "id": 2223,
   "title": "Master 2017–2026 Q769",
-  "scenario": "Case of cardiac surgery with diaphramic paralysis how to Diagnose it :\nA. flourscopy while do mannual bagging\nB . US m mode while off PPV\nC.CT chest",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Case of cardiac surgery with diaphramic paralysis how to Diagnose it :",
+  "choices": {
+   "A": "flourscopy while do mannual bagging",
+   "B": "US m mode while off PPV",
+   "C": "CT chest"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "B . US m mode while off PPV",
   "explanation": "Exam answer: B . US m mode while off PPV\n\nKey point: Bedside ultrasound with M-mode during spontaneous breathing identifies reduced or paradoxical excursion.",
   "references": [
@@ -72292,7 +72377,7 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
@@ -72409,9 +72494,14 @@
  {
   "id": 2228,
   "title": "Master 2017–2026 Q774",
-  "scenario": "10 years old boy victim of fire house , he brought by ambulance , tachycardic , bp normal , soot on face on 15 L NBM Co-hb 6 , coughing without sputum spo2 97% , BSA 10% on extremities & trunk of 1st & 2nd degree burn patient started fluid according to parkland formula , ENT did Scope which showed edema on the airway which is most appropriate?\nA. prophylactic intubation\nB.hyperbaric O2\nC.Continue 100 Fio2 on NBM\nD. Cyndie Antidote",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "10 years old boy victim of fire house , he brought by ambulance , tachycardic , bp normal , soot on face on 15 L NBM Co-hb 6 , coughing without sputum spo2 97% , BSA 10% on extremities & trunk of 1st & 2nd degree burn patient started fluid according to parkland formula , ENT did Scope which showed edema on the airway which is most appropriate?",
+  "choices": {
+   "A": "prophylactic intubation",
+   "B": "hyperbaric O2",
+   "C": "Continue 100 Fio2 on NBM",
+   "D": "Cyndie Antidote"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "prophylactic intubation",
   "explanation": "Exam answer: A. prophylactic intubation\n\nKey point: Progressive supraglottic edema can make later intubation impossible; intubate early when endoscopy shows significant edema or clinical risk is high.",
   "references": [
@@ -72426,7 +72516,7 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
@@ -72457,9 +72547,14 @@
  {
   "id": 2230,
   "title": "Master 2017–2026 Q776",
-  "scenario": "Patient with ESRD intubated with propofal , started on midazolam after while patient not responding , midazolam off still not awake what the cause:\nA.Intra cranial hemorrhage\nB.decrease metabolism of midazolam\nC.Propofol metabolic acidosis\nD. Encephalopathy",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Patient with ESRD intubated with propofal , started on midazolam after while patient not responding , midazolam off still not awake what the cause:",
+  "choices": {
+   "A": "Intra cranial hemorrhage",
+   "B": "decrease metabolism of midazolam",
+   "C": "Propofol metabolic acidosis",
+   "D": "Encephalopathy"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "decrease metabolism of midazolam",
   "explanation": "Exam answer: B.decrease metabolism of midazolam\n\nBetter answer: Accumulation of active midazolam metabolites in renal failure\n\nKey point: Midazolam has active glucuronidated metabolites that accumulate in kidney failure and can prolong sedation.",
   "references": [
@@ -72474,16 +72569,21 @@
    "V05·V06 (Review decks (PPT)): Corrected — Accumulation of active midazolam metabolites in renal failure",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
  {
   "id": 2231,
   "title": "Master 2017–2026 Q777",
-  "scenario": "Patient low EF , BP low what do:\nA. milrinone\nB. Epi\nC.Norepi\nD. vasopressin",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Patient low EF , BP low what do:",
+  "choices": {
+   "A": "milrinone",
+   "B": "Epi",
+   "C": "Norepi",
+   "D": "vasopressin"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "Epi",
   "explanation": "Exam answer: B. Epi\n\nKey point: Choose therapy by blood pressure, perfusion, congestion, and ventricular function.",
   "references": [
@@ -72498,16 +72598,20 @@
    "V05·V06 (Review decks (PPT)): Confirmed — keeps the exam answer",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
  {
   "id": 2232,
   "title": "Master 2017–2026 Q778",
-  "scenario": "Neonate came with shock , high lactate , blood pressure low , Spo2 97 , started on Abx what to do :\nA. Epi\nB.PGE\nC.NS Bolus",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Neonate came with shock , high lactate , blood pressure low , Spo2 97 , started on Abx what to do :",
+  "choices": {
+   "A": "Epi",
+   "B": "PGE",
+   "C": "NS Bolus"
+  },
+  "correctAnswer": "C",
   "correctAnswerText": "NS Bolus",
   "explanation": "Exam answer: C.NS Bolus\n\nBetter answer: B. Prostaglandin E₁\n\nKey point: Treat infection while urgently evaluating duct-dependent congenital heart disease, metabolic disease, hemorrhage, and adrenal causes.",
   "references": [
@@ -72522,7 +72626,7 @@
    "V05·V06 (Review decks (PPT)): Qualified — The stem is insufficient",
    "Answer recorded: yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
@@ -72879,7 +72983,7 @@
    "C": "Child should receive fluid boluses till UOP ↑",
    "D": "This is consistent with LCOS physiology despite preserved BP"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: D. LCOS physiology despite preserved BP\n\nKey point: Normal blood pressure does not guarantee adequate cardiac output: increased SVR and vasoactive drugs may maintain MAP while systemic flow falls.",
   "references": [
@@ -73048,7 +73152,7 @@
    "C": "Accelerating",
    "D": "Decelerating"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: D. Decelerating flow\n\nKey point: Decelerating flow reaches target pressure early, then declines as alveolar pressure rises. This can give units with longer time constants more opportunity to fill.",
   "references": [
@@ -73083,7 +73187,7 @@
    "C": "↓ DP",
    "D": "Recruitment manoeuvres"
   },
-  "correctAnswer": null,
+  "correctAnswer": "C",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: C. Decrease driving pressure\n\nKey point: Persistent air leak despite lung re-expansion suggests a bronchopleural/alveolopleural fistula. Lower driving and peak inspiratory pressures to reduce flow through the defect.",
   "references": [
@@ -73454,7 +73558,7 @@
    "C": "Cr > 3 absolute indication",
    "D": "No fixed Cr or BUN threshold; clinical context determines RRT initiation"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: D. No fixed creatinine or BUN threshold; clinical context determines RRT initiation\n\nKey point: RRT timing is determined by the trajectory and clinical indications, not a single creatinine or BUN value.",
   "references": [
@@ -73556,7 +73660,7 @@
    "C": "Change unfractionated to LMWH",
    "D": "Give bolus heparin at start but no infusion"
   },
-  "correctAnswer": null,
+  "correctAnswer": "B",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: B. Stop systemic heparin and use regional citrate anticoagulation, if appropriate\n\nKey point: Severe thrombocytopenia increases bleeding risk; regional citrate can preserve circuit patency with less systemic anticoagulation.",
   "references": [
@@ -73658,7 +73762,7 @@
    "C": "Mild ↑ post intra-op is normal",
    "D": "Persistent lactic acidosis needs urgent evaluation for vascular cause of graft dysfunction"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: D. Persistent lactic acidosis warrants urgent assessment for vascular or graft dysfunction\n\nKey point: Persistent lactic acidosis, coagulopathy and vasoplegia suggest inadequate liver graft function or compromised inflow/outflow rather than uncomplicated reperfusion.",
   "references": [
@@ -73755,7 +73859,7 @@
    "C": "Limb fasciculations disappear",
    "D": "Lungs free / dry"
   },
-  "correctAnswer": null,
+  "correctAnswer": "D",
   "correctAnswerText": null,
   "explanation": "No answer was marked. Best answer: D. Lungs free of bronchorrhea / improved air entry\n\nKey point: Atropine is titrated to reversal of muscarinic pulmonary secretions and bronchospasm, with adequate perfusion.",
   "references": [
