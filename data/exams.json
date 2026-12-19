@@ -9696,7 +9696,7 @@
    "B": "Clotting factor study",
    "C": "Skeletal survey."
   },
-  "correctAnswer": "C",
+  "correctAnswer": "A",
   "correctAnswerText": "optha exam",
   "explanation": "Keep the exam answer, with this condition: Perform a complete safeguarding evaluation: urgent neuroimaging, dilated retinal examination by an experienced ophthalmologist, skeletal survey in the age-appropriate child, and coagulation studies when indicated",
   "references": [
@@ -28668,7 +28668,7 @@
    "B": "No intervention",
    "C": "Diuretics for effusion"
   },
-  "correctAnswer": "C",
+  "correctAnswer": "B",
   "correctAnswerText": "No intervention (recorded key (no highlight)).",
   "explanation": "Keep the exam answer, with this condition: The displayed pattern supports lung sliding at the sampled site",
   "references": [
@@ -30391,7 +30391,7 @@
    "B": "Call surgeon to assess and fluid EVD",
    "C": "Open drain and arrange for neuroimaging"
   },
-  "correctAnswer": "B",
+  "correctAnswer": "A",
   "correctAnswerText": "Recalibrate the system (recorded key (no highlight)).",
   "explanation": "Keep the exam answer, with this condition: Verify monitor zero, reference height, units, stopcock configuration, waveform and a valid ICP measurement",
   "references": [
@@ -31362,7 +31362,7 @@
    "B": "Restrictive lung disease",
    "C": "High TV for age"
   },
-  "correctAnswer": "B",
+  "correctAnswer": "A",
   "correctAnswerText": "Obstructive lung disease (recorded key (no highlight)).",
   "explanation": "Keep the exam answer, with this condition: 25 mL is 6.25 mL/kg and is not inherently large",
   "references": [
