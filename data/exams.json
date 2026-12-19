@@ -47136,7 +47136,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Exchange transfusion",
-  "explanation": "Exam answer: A. Exchange transfusion\n\nKeep the exam answer, with this condition: Simple transfusion is usually first when Hb is low (≈ 8)\n\nKey point: Exchange lowers HbS without hyperviscosity; with Hb 8 a simple top-up is reasonable unless severe.\n\nCalculation:\nTarget HbS < 30%, Hb ≈ 10 g/dL",
+  "explanation": "Exam answer: A. Exchange transfusion\n\nKey point: Exchange lowers HbS without hyperviscosity; with Hb 8 a simple top-up is reasonable unless severe.\n\nCalculation:\nTarget HbS < 30%, Hb ≈ 10 g/dL",
   "references": [
    "V03 typed note (Fuhrman & Zimmerman p. 1440); NHLBI expert panel 2014"
   ],
@@ -47752,7 +47752,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Amylase",
-  "explanation": "Exam answer: A. Amylase\n\nKeep the exam answer, with this condition: Serum lipase is preferred\n\nKey point: Diagnosis requires two of three: compatible pain, lipase/amylase at least three times upper limit, or characteristic imaging.\n\nCalculation:\nINSPPIRE: 2 of 3 — typical pain, amylase/lipase ≥ 3 × ULN, imaging",
+  "explanation": "Exam answer: A. Amylase\n\nKey point: Diagnosis requires two of three: compatible pain, lipase/amylase at least three times upper limit, or characteristic imaging.\n\nCalculation:\nINSPPIRE: 2 of 3 — typical pain, amylase/lipase ≥ 3 × ULN, imaging",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 3092.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 2546."
   ],
@@ -48276,7 +48276,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Thymectomy in early stage improves the outcome",
-  "explanation": "Exam answer: A. Thymectomy in early stage improves the outcome\n\nKeep the exam answer, with this condition: Thymectomy improves outcomes in AChR-antibody-positive generalized MG (MGTX trial, adults 18–65)\n\nKey point: IVIG or plasma exchange is used for crisis.",
+  "explanation": "Exam answer: A. Thymectomy in early stage improves the outcome\n\nKey point: IVIG or plasma exchange is used for crisis.",
   "references": [
    "Rogers 5e, PDF p. 1657  ·  Wolfe GI et al. MGTX, N Engl J Med 2016\n“Strong evidence suggests that the thymus gland plays a central pathophysiologic role as thymic hyperplasia is found in ˜70% of cases.”"
   ],
@@ -49307,7 +49307,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Weaning of thiopental by 25 % Q 3 hr",
-  "explanation": "Exam answer: A. Weaning of thiopental by 25 % Q 3 hr\n\nKeep the exam answer, with this condition: After 24–48 h of seizure control, wean anaesthetic infusions gradually (rates vary by protocol)\n\nKey point: No universal evidence-based schedule.",
+  "explanation": "Exam answer: A. Weaning of thiopental by 25 % Q 3 hr\n\nKey point: No universal evidence-based schedule.",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Refractory status epilepticus, PDF p. 1110-1111"
   ],
@@ -49552,7 +49552,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Cavernous sinus thrombosis",
-  "explanation": "Exam answer: A. Cavernous sinus thrombosis\n\nBetter answer: Orbital cellulitis from ethmoid sinusitis — the usual cause after a viral URI\n\nKey point: Ethmoid infection spreads through the lamina papyracea; cavernous sinus thrombosis is usually bilateral with cranial-nerve palsies.",
+  "explanation": "Exam answer: A. Cavernous sinus thrombosis\n\nKey point: Ethmoid infection spreads through the lamina papyracea; cavernous sinus thrombosis is usually bilateral with cranial-nerve palsies.",
   "references": [
    "Rogers 5e, PDF p. 2915  ·  AAP Red Book 2024–2027; Fuhrman & Zimmerman, 6e\n“Orbital cellulitis may occur even in immunocompetent patients secondary to invasive sinusitis.”"
   ],
@@ -50772,7 +50772,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "Keep the fluid rate the same",
-  "explanation": "Exam answer: B. Keep the fluid rate the same\n\nKeep the exam answer, with this condition: Continue supportive care: avoid hypotension, adjust (reduce) fluid rate as needed, head up, consider 3% saline or intubation\n\nKey point: Among the options, maintaining fluids is closest; ISPAD advises adjusting fluids to avoid both overload and hypotension.",
+  "explanation": "Exam answer: B. Keep the fluid rate the same\n\nKey point: Among the options, maintaining fluids is closest; ISPAD advises adjusting fluids to avoid both overload and hypotension.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2526  ·  ISPAD 2022 DKA guideline\n“Reduce the insulin infusion Preferred response: A Rationale First line of therapy for cerebral edema and potential herniation is use of hypertonic solutions such as mannitol. 3.”"
   ],
@@ -52113,7 +52113,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "BAL start anti-fungal",
-  "explanation": "Exam answer: A. BAL start anti-fungal\n\nConfirmed in 2026 promotion\n\nKey point: Steroids predispose to PJP.",
+  "explanation": "Exam answer: A. BAL start anti-fungal\n\nKey point: Steroids predispose to PJP.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5e, Pneumonia in immunocompromised patients, PDF p. 1499,2313"
   ],
@@ -52172,7 +52172,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "Mild hyperventilation",
-  "explanation": "Exam answer: B. Mild hyperventilation\n\nKeep the exam answer, with this condition: Avoid prophylactic hyperventilation\n\nKey point: BTF 2019: avoid PaCO₂ < 30 in the first 48 h.",
+  "explanation": "Exam answer: B. Mild hyperventilation\n\nKey point: BTF 2019: avoid PaCO₂ < 30 in the first 48 h.",
   "references": [
    "BTF pediatric TBI guidelines 2019"
   ],
@@ -52258,7 +52258,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "Remove line, amphotericin B",
-  "explanation": "Exam answer: B. Remove line, amphotericin B\n\nKeep the exam answer, with this condition: Remove the line and start an echinocandin (first line in neutropenia) or lipid amphotericin B\n\nKey point: IDSA 2016: early CVC removal; azoles for step-down or after susceptibility.",
+  "explanation": "Exam answer: B. Remove line, amphotericin B\n\nKey point: IDSA 2016: early CVC removal; azoles for step-down or after susceptibility.",
   "references": [
    "Rogers 5e, PDF p. 2778  ·  Pappas PG et al. IDSA candidiasis guideline 2016\n“In children, placing a new line may be difficult compared with adults, and some authors have reported successful treatment of central-line infections without removal of the device.”"
   ],
@@ -52363,7 +52363,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Hyperglycemia",
-  "explanation": "Exam answer: A. Hyperglycemia\n\nKeep the exam answer, with this condition: Risk factors: sepsis/multi-organ failure, steroids, neuromuscular blockers, hyperglycaemia, immobility\n\nKey point: Hyperglycaemia is a modifiable risk factor.",
+  "explanation": "Exam answer: A. Hyperglycemia\n\nKey point: Hyperglycaemia is a modifiable risk factor.",
   "references": [
    "PICU Handbook 2026, PDF p. 645; PREP ICU 2024, PDF p. 141."
   ],
@@ -53055,7 +53055,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Calcium chloride",
-  "explanation": "Exam answer: A. Calcium chloride\n\nKeep the exam answer, with this condition: Calcium is given for hyperkalaemic arrhythmia or symptomatic hypocalcaemia\n\nKey point: Calcium stabilizes the myocardium in hyperkalaemic arrhythmia; with high phosphate it risks Ca–phosphate precipitation.\n\nCalculation:\nCaCl₂ 10% 20 mg/kg (0.2 mL/kg) central",
+  "explanation": "Exam answer: A. Calcium chloride\n\nKey point: Calcium stabilizes the myocardium in hyperkalaemic arrhythmia; with high phosphate it risks Ca–phosphate precipitation.\n\nCalculation:\nCaCl₂ 10% 20 mg/kg (0.2 mL/kg) central",
   "references": [
    "Rogers 5e, PDF p. 3467  ·  Cairo MS et al. TLS consensus, Br J Haematol 2010\n“Replace calcium in symptomatic patients only Urate oxidase (rasburicase): 0.15 mg/kg/d once daily intravenously over 30 minutes.”"
   ],
@@ -55540,7 +55540,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "B – Surgical vegetectomy",
-  "explanation": "Exam answer: B – Surgical vegetectomy\n\nKeep the exam answer, with this condition: Endocarditis-team and cardiac surgical evaluation for source control, alongside appropriate antifungal therapy\n\nKey point: Repeat cultures and evaluate valves, prosthetic material, catheters and embolic complications.",
+  "explanation": "Exam answer: B – Surgical vegetectomy\n\nKey point: Repeat cultures and evaluate valves, prosthetic material, catheters and embolic complications.",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 1913.; Nelson Pediatric Antimicrobial Therapy, 2026, PDF page 68."
   ],
@@ -60381,7 +60381,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Coronary perfusion due to LV Out flow obstruction",
-  "explanation": "Exam answer: A. Coronary perfusion due to LV Out flow obstruction\n\nKeep the exam answer, with this condition: Exertional syncope is high risk: think LVOT obstruction (HCM, aortic stenosis) or a channelopathy (CPVT, LQTS) — the stem alone cannot separate them\n\nKey point: Syncope during exercise (not after) is the red flag; work-up needs ECG, echo and exercise testing.",
+  "explanation": "Exam answer: A. Coronary perfusion due to LV Out flow obstruction\n\nKey point: Syncope during exercise (not after) is the red flag; work-up needs ECG, echo and exercise testing.",
   "references": [
    "Rogers 5e, PDF p. 2348  ·  Ommen SR et al. AHA/ACC HCM guideline 2024; Fuhrman & Zimmerman, 6e\n“Known risk factors for sudden cardiac death (SCD) in adults with HCM include nonsustained VT, family history of sudden death, unexplained syncope, LV thickness >30 mm, and abnormal blood pressure response during exercise.”"
   ],
@@ -60417,7 +60417,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No options or answer in the recall. Key point: PAO₂ = FiO₂ × (Pb − 47) − PaCO₂/0.8; Room air, sea level: 0.21 × 713 − 40/0.8 = 150 − 50 = 100 mm Hg\n\nKey point: Gives the A–a gradient (PAO₂ − PaO₂) to separate hypoventilation from V/Q mismatch or shunt.\n\nCalculation:\nPAO₂ = FiO₂ × (Pb − 47) − PaCO₂/0.8\nRoom air, sea level: 0.21 × 713 − 40/0.8 = 150 − 50 = 100 mm Hg",
+  "explanation": "Key point: PAO₂ = FiO₂ × (Pb − 47) − PaCO₂/0.8; Room air, sea level: 0.21 × 713 − 40/0.8 = 150 − 50 = 100 mm Hg\n\nKey point: Gives the A–a gradient (PAO₂ − PaO₂) to separate hypoventilation from V/Q mismatch or shunt.\n\nCalculation:\nPAO₂ = FiO₂ × (Pb − 47) − PaCO₂/0.8\nRoom air, sea level: 0.21 × 713 − 40/0.8 = 150 − 50 = 100 mm Hg",
   "references": [
    "Rogers 5e, PDF p. 3672  ·  Fuhrman & Zimmerman, 6e, respiratory physiology"
   ],
@@ -60685,7 +60685,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Local sedation chest tube insertion",
-  "explanation": "Exam answer: A. Local sedation chest tube insertion\n\nKeep the exam answer, with this condition: With complete opacity and respiratory compromise, drain in a controlled setting with airway expertise\n\nKey point: Small stable effusions can be drained under sedation/local.",
+  "explanation": "Exam answer: A. Local sedation chest tube insertion\n\nKey point: Small stable effusions can be drained under sedation/local.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5e, Chest tube thoracostomy, PDF p. 802"
   ],
@@ -60892,7 +60892,7 @@
   },
   "correctAnswer": "D",
   "correctAnswerText": "Autonomic dysfunction due to sepsis",
-  "explanation": "Exam answer: D. Autonomic dysfunction due to sepsis\n\nCannot judge from the recall: D. Autonomic dysfunction due to sepsis (proposed exam key)\n\nKey point: Sympathetic and vasopressor-driven redistribution of flow away from the periphery.",
+  "explanation": "Exam answer: D. Autonomic dysfunction due to sepsis\n\nKey point: Sympathetic and vasopressor-driven redistribution of flow away from the periphery.",
   "references": [
    "Rogers 5e, PDF p. 2625  ·  V03 book question; Fuhrman & Zimmerman, 6e, septic shock\n“If the shock state is not reversed with a dopamine dose of 10 μg/kg/min, it is recommended to transition to an epinephrine infusion in the setting of vasoconstrictive (cold) shock or central norepinephrine for …”"
   ],
@@ -60934,7 +60934,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Family counseling and DNR",
-  "explanation": "Exam answer: A. Family counseling and DNR\n\nKeep the exam answer, with this condition: Absent right kidney + polycystic left kidney = renal failure from birth\n\nKey point: Pulmonary hypoplasia often decides prognosis.",
+  "explanation": "Exam answer: A. Family counseling and DNR\n\nKey point: Pulmonary hypoplasia often decides prognosis.",
   "references": [
    "Fuhrman & Zimmerman, 6e, ethics; Pediatric Nephrology 8e"
   ],
@@ -60975,7 +60975,7 @@
   },
   "correctAnswer": "C",
   "correctAnswerText": "Encephalopathy",
-  "explanation": "Exam answer: C. Encephalopathy\n\nKeep the exam answer, with this condition: Extreme leukocytosis (lymphocytosis) predicts pulmonary hypertension and death in young infants\n\nKey point: The Red Book names markedly elevated WBC as a poor prognostic sign; WBC 25 × 10⁹/L is below the usual > 30–50 threshold.",
+  "explanation": "Exam answer: C. Encephalopathy\n\nKey point: The Red Book names markedly elevated WBC as a poor prognostic sign; WBC 25 × 10⁹/L is below the usual > 30–50 threshold.",
   "references": [
    "Rogers 5e, PDF p. 1486  ·  AAP Red Book 2024–2027, pertussis\n“Infants with pertussis pneumonia are critically ill with extreme leukocytosis (WBC > 50,000-60,000 cells/ μL), pulmonary hypertension, hypoxia, apnea (15%-30% incidence), and seizures (1% incidence).”"
   ],
@@ -61017,7 +61017,7 @@
   },
   "correctAnswer": "C",
   "correctAnswerText": "Deep",
-  "explanation": "Exam answer: C. Deep\n\nKeep the exam answer, with this condition: Deep sedation if the child makes a purposeful response to repeated or painful stimulation\n\nKey point: ASA continuum: deep = not easily roused, purposeful response to pain; GA = not rousable even by pain.",
+  "explanation": "Exam answer: C. Deep\n\nKey point: ASA continuum: deep = not easily roused, purposeful response to pain; GA = not rousable even by pain.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2607  ·  ASA continuum of depth of sedation 2019\n“In the case of a renal biopsy, which is invasive, painful, and requires patient immobility, the sedation specialist must administer agents that provide deep sedation and subsequent analgesia.”"
   ],
@@ -61485,7 +61485,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "To give un-crossmatched O negative blood",
-  "explanation": "Exam answer: A. To give un-crossmatched O negative blood\n\nKeep the exam answer, with this condition: Transient/non-responder after crystalloid → blood (O-negative uncrossmatched, massive transfusion protocol) and emergency laparotomy for hemorrhage control\n\nKey point: Both red options (O-negative blood and laparotomy, each “not sure”) are part of the answer; the drain in the stem is not.",
+  "explanation": "Exam answer: A. To give un-crossmatched O negative blood\n\nKey point: Both red options (O-negative blood and laparotomy, each “not sure”) are part of the answer; the drain in the stem is not.",
   "references": [
    "Rogers 5e, PDF p. 877  ·  Fuhrman & Zimmerman, 6e, pediatric trauma; ATLS 10e\n“When hemorrhage is ongoing, the transfusion of blood products requires careful attention; rapid transfusions may be best accomplished using specific devices and catheters, warming of blood products is essential, and close monitoring of blood …”"
   ],
@@ -61686,7 +61686,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No options or answer in the recall. Key point: A QI project needs an executive sponsor, a clinical leader/champion, a multidisciplinary team, measures and PDSA cycles\n\nKey point: A QI team needs a leader, sponsor and front-line members.",
+  "explanation": "Key point: A QI project needs an executive sponsor, a clinical leader/champion, a multidisciplinary team, measures and PDSA cycles\n\nKey point: A QI team needs a leader, sponsor and front-line members.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2400  ·  IHI Model for Improvement\n“PDSA cycles evaluate predetermined outcomes and promote transparency about the effort for all involved PICU team members.”"
   ],
@@ -61721,7 +61721,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Reassure, let the mother wear gloves and gown, hand washing, and proceed with the procedure",
-  "explanation": "Exam answer: A. Reassure, let the mother wear gloves and gown, hand washing, and proceed with the procedure\n\nKeep the exam answer, with this condition: An exposed asymptomatic child may proceed if the procedure is urgent\n\nKey point: V02 Arabic ink: “as long as the mother has no symptoms”.",
+  "explanation": "Exam answer: A. Reassure, let the mother wear gloves and gown, hand washing, and proceed with the procedure\n\nKey point: V02 Arabic ink: “as long as the mother has no symptoms”.",
   "references": [
    "AAP Red Book 2024–2027, RSV"
   ],
@@ -64506,7 +64506,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "ARDS",
-  "explanation": "Exam answer: B. ARDS\n\nKeep the exam answer, with this condition: ARDS needs bilateral opacities and impaired oxygenation on PEEP\n\nKey point: V03 ink: “OI, OSI — in exam P/F was 100” (P/F 100 = severe).\n\nCalculation:\nP/F = PaO₂ / FiO₂ → 80/0.4 = 200\nOI = FiO₂ × MAP × 100 / PaO₂\nOSI = FiO₂ × MAP × 100 / SpO₂",
+  "explanation": "Exam answer: B. ARDS\n\nKey point: V03 ink: “OI, OSI — in exam P/F was 100” (P/F 100 = severe).\n\nCalculation:\nP/F = PaO₂ / FiO₂ → 80/0.4 = 200\nOI = FiO₂ × MAP × 100 / PaO₂\nOSI = FiO₂ × MAP × 100 / SpO₂",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 772  ·  PALICC-2, Pediatr Crit Care Med 2023\n“Acute respiratory distress syndrome severity groups stratified by oxygenation index (OI; [Fio2 3 mean airway pressure 3 100]/Pao2) or OSI should not be applied to children with chronic lung disease who normally receive invasive …”"
   ],
@@ -66056,7 +66056,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Non-invasive ventilation (V03)",
-  "explanation": "Exam answer: Non-invasive ventilation (V03)\n\nKeep the exam answer, with this condition: A carefully monitored NIV trial may be appropriate in a cooperative patient with a protected airway and sufficient perfusion\n\nKey point: Positive pressure can reduce work of breathing and LV afterload but can also reduce preload. Reassess BP, mentation, oxygenation and work promptly.",
+  "explanation": "Exam answer: Non-invasive ventilation (V03)\n\nKey point: Positive pressure can reduce work of breathing and LV afterload but can also reduce preload. Reassess BP, mentation, oxygenation and work promptly.",
   "references": [
    "Rogers 5e, PDF p. 1139  ·  ISHLT pediatric heart failure guideline 2025; Fuhrman & Zimmerman, 6e, ch. 55\n“While NIV should not be considered in pending respiratory arrest or shock, other patients with acute or acute on chronic respiratory failure may benefit from a trial of NIV, especially those in whom intubation …”"
   ],
@@ -70386,7 +70386,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "Continue Fentanyl",
-  "explanation": "Exam answer: B. Continue Fentanyl\n\nBetter answer: Book answer: hydromorphone (opioid bolus/infusion titrated to comfort)\n\nKey point: The same book question (2021 file) shows CORRECT: A hydromorphone.",
+  "explanation": "Exam answer: B. Continue Fentanyl\n\nKey point: The same book question (2021 file) shows CORRECT: A hydromorphone.",
   "references": [
    "Rogers 5e, PDF p. 390  ·  Book question (2021 file); Fuhrman & Zimmerman, 6e"
   ],
@@ -70502,7 +70502,7 @@
   },
   "correctAnswer": "D",
   "correctAnswerText": "Amino acid infusion",
-  "explanation": "Exam answer: D. Amino acid infusion\n\nKeep the exam answer, with this condition: Local anaesthetic systemic toxicity → 20% lipid emulsion (1.5 mL/kg then 0.25 mL/kg/min) with reduced epinephrine doses (≤ 1 mcg/kg)\n\nKey point: “Amino acid infusion” is probably a mis-recall of lipid emulsion.\n\nCalculation:\nLipid 20%: 1.5 mL/kg bolus\nthen 0.25 mL/kg/min; max ≈ 12 mL/kg",
+  "explanation": "Exam answer: D. Amino acid infusion\n\nKey point: “Amino acid infusion” is probably a mis-recall of lipid emulsion.\n\nCalculation:\nLipid 20%: 1.5 mL/kg bolus\nthen 0.25 mL/kg/min; max ≈ 12 mL/kg",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2290  ·  Neal JM et al. ASRA LAST advisory 2018\n“Local anesthetic-induced systemic toxicity affects the CNS and the CV system.”"
   ],
@@ -73991,7 +73991,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "≈2,554 mL in 24 h (Parkland + maintenance)",
-  "explanation": "Exam answer: ≈2,554 mL in 24 h (Parkland + maintenance)\n\nTBSA by rule of nines: anterior trunk 18% + one arm 9% = 27%. Parkland: 4 mL × 13 kg × 27% = 1,404 mL (half in first 8 h from time of burn). Maintenance (Holliday–Segar): 1,000 + 3×50 = 1,150 mL. Total ≈ 2,554 mL/24 h, titrated to urine output. With a 2 mL formula (modified Brooke) resuscitation would be 702 mL; the stem does not state the formula. ⚠ Bank disagreement: Bank match is a Parkland rate calculation (100 mL/h) with different values; method agrees, numbers differ.",
+  "explanation": "Exam answer: ≈2,554 mL in 24 h (Parkland + maintenance)\n\nTBSA by rule of nines: anterior trunk 18% + one arm 9% = 27%. Parkland: 4 mL × 13 kg × 27% = 1,404 mL (half in first 8 h from time of burn). Maintenance (Holliday–Segar): 1,000 + 3×50 = 1,150 mL. Total ≈ 2,554 mL/24 h, titrated to urine output. With a 2 mL formula (modified Brooke) resuscitation would be 702 mL; the stem does not state the formula.",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6th ed. — burns chapter (chapter-level; no page verified). ABA burn resuscitation guidance."
   ],
@@ -74232,7 +74232,7 @@
   "correctAnswerText": "Four-vessel (catheter) angiography",
   "explanation": "Exam answer: Four-vessel (catheter) angiography\n\nCatheter digital subtraction angiography remains the gold standard for detecting and characterizing a cerebral aneurysm and planning treatment, although CTA/MRA are the usual first-line non-invasive tests.",
   "references": [
-   "Fuhrman & Zimmerman, 6th ed. — neurovascular / intracranial hemorrhage (chapter-level)."
+   "Fuhrman & Zimmerman, 6th ed. — neurovascular / intracranial hemorrhage"
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -74254,7 +74254,7 @@
   "correctAnswerText": "70 mmHg",
   "explanation": "Exam answer: 70 mmHg\n\nMAP = diastolic + ⅓(pulse pressure) = 56 + ⅓(98−56) = 56 + 14 = 70 mmHg.",
   "references": [
-   "Standard physiology; Rogers, 5th ed. — cardiovascular monitoring (chapter-level)."
+   "Standard physiology; Rogers, 5th ed."
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -74315,7 +74315,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Normal saline bolus 20 mL/kg",
-  "explanation": "Exam answer: Normal saline bolus 20 mL/kg\n\nCardiac tamponade with high CVP, distended neck veins and hemodynamic instability: give a normal saline bolus 20 mL/kg to support preload and cardiac output while preparing for definitive drainage.",
+  "explanation": "Exam answer: Normal saline bolus 20 mL/kg",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — pericardial tamponade (chapter-level)."
   ],
@@ -74336,8 +74336,8 @@
    "D": "Ventricular pacing 140/min"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Atrial (AV-sequential/overdrive) pacing — best effort",
-  "explanation": "Exam answer: Atrial (AV-sequential/overdrive) pacing — best effort\n\nPost-TOF-repair shock with tachyarrhythmia is most often junctional ectopic tachycardia with loss of AV synchrony; restoring AV synchrony with atrial/AV-sequential pacing improves cardiac output, alongside cooling, electrolytes and amiodarone. Inotropes alone do not fix the rhythm problem. ⚠ Bank disagreement: Bank match key is 'ventricular pacing 140/min' (suggesting complete heart block in the source stem); rhythm not recalled here, so this needs checking.",
+  "correctAnswerText": "Atrial (AV-sequential/overdrive) pacing",
+  "explanation": "Exam answer: Atrial (AV-sequential/overdrive) pacing\n\nPost-TOF-repair shock with tachyarrhythmia is most often junctional ectopic tachycardia with loss of AV synchrony; restoring AV synchrony with atrial/AV-sequential pacing improves cardiac output, alongside cooling, electrolytes and amiodarone. Inotropes alone do not fix the rhythm problem.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — postoperative congenital heart disease / JET (chapter-level)."
   ],
@@ -74354,7 +74354,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Give PRBC (raise Hb / oxygen delivery)",
-  "explanation": "Exam answer: Give PRBC (raise Hb / oxygen delivery)\n\nIn Fontan physiology cardiac output is preload- and PVR-limited and cannot rise much with inotropes; anemia at Hb 8 g/dL critically limits oxygen delivery. Transfusion raises arterial oxygen content and effective systemic oxygen delivery. ⚠ Bank disagreement: Bank match key is 'normal saline bolus to increase cardiac index to 3'; transfusion vs volume depends on filling pressures not recalled.",
+  "explanation": "Exam answer: Give PRBC (raise Hb / oxygen delivery)\n\nIn Fontan physiology cardiac output is preload- and PVR-limited and cannot rise much with inotropes; anemia at Hb 8 g/dL critically limits oxygen delivery. Transfusion raises arterial oxygen content and effective systemic oxygen delivery.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — Fontan physiology (chapter-level)."
   ],
@@ -74432,7 +74432,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Esmolol to decrease rate and improve diastolic filling",
-  "explanation": "Exam answer: Esmolol to decrease rate and improve diastolic filling\n\nHypertensive emergency with tachycardia, AKI and encephalopathy features (headache, sleepiness). Esmolol is a short-acting, titratable beta-blocker: it reduces heart rate, improves diastolic filling and coronary perfusion, and allows controlled blood-pressure reduction. Avoid sodium nitroprusside with renal failure (cyanide toxicity risk) and raised intracranial pressure concern; hydrochlorothiazide is ineffective in AKI, and furosemide is not the primary intervention.",
+  "explanation": "Exam answer: Esmolol to decrease rate and improve diastolic filling",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — hypertensive emergency (chapter-level)."
   ],
@@ -74454,10 +74454,8 @@
   },
   "correctAnswer": "C",
   "correctAnswerText": "Reperfusion injury",
-  "explanation": "Exam answer: Reperfusion injury\n\nHeart failure immediately after cadaveric heart transplantation is most likely primary graft dysfunction from ischemia–reperfusion injury: myocardial stunning after prolonged ischemic time and reperfusion of the donor heart. Acute rejection occurs days to weeks later.",
-  "references": [
-   "Fuhrman & Zimmerman, 6th ed. — heart transplantation (chapter-level)."
-  ],
+  "explanation": "Exam answer: Reperfusion injury",
+  "references": [],
   "sourceNotes": [],
   "answerOnly": false,
   "source": "PICU Promotion 2024",
@@ -74517,8 +74515,8 @@
    "D": "0.67"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "≈0.52 by calculation; closest recalled option 0.57",
-  "explanation": "Exam answer: ≈0.52 by calculation; closest recalled option 0.57\n\nAlveolar gas equation: PAO2 in Abha = 0.80×(500−47) − 40/0.8 = 362 − 50 = 312 mmHg. In Jeddah: FiO2 = (312 + 50)/(747−47) = 362/700 ≈ 0.52. None of the recalled options matches exactly; 0.57 is closest. ⚠ Bank disagreement: Bank match answer is 0.52, confirming the calculation and that the recalled options are wrong/incomplete.",
+  "correctAnswerText": "≈0.52 (closest option 0.57)",
+  "explanation": "Exam answer: ≈0.52 (closest option 0.57)\n\nAlveolar gas equation: PAO2 in Abha = 0.80×(500−47) − 40/0.8 = 362 − 50 = 312 mmHg. In Jeddah: FiO2 = (312 + 50)/(747−47) = 362/700 ≈ 0.52.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — altitude / alveolar gas equation (chapter-level)."
   ],
@@ -74534,8 +74532,8 @@
   "scenario": "Alveolar partial pressure of oxygen (PAO2) calculation.",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "477 mmHg (as recalled) — cannot verify",
-  "explanation": "Exam answer: 477 mmHg (as recalled) — cannot verify\n\nPAO2 = FiO2×(PB − 47) − PaCO2/R. The FiO2, barometric pressure and PaCO2 for this item were not recalled, so 477 mmHg cannot be reproduced or checked. For reference, at sea level on FiO2 0.70 with PaCO2 40: 0.70×713 − 50 ≈ 449 mmHg.",
+  "correctAnswerText": "477 mmHg",
+  "explanation": "Exam answer: 477 mmHg\n\nPAO2 = FiO2×(PB − 47) − PaCO2/R. The FiO2, barometric pressure and PaCO2 for this item were not recalled, so 477 mmHg cannot be reproduced or checked. For reference, at sea level on FiO2 0.70 with PaCO2 40: 0.70×713 − 50 ≈ 449 mmHg.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — alveolar gas equation (chapter-level)."
   ],
@@ -74622,7 +74620,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "50 mmHg",
-  "explanation": "Exam answer: 50 mmHg\n\nCPP = MAP − ICP. For a 4-year-old the target cerebral perfusion pressure is about 50 mmHg (age-based pediatric TBI targets rise from ~40 mmHg in infants toward 50–60 mmHg in older children).",
+  "explanation": "Exam answer: 50 mmHg",
   "references": [
    "Brain Trauma Foundation pediatric TBI guidelines (3rd ed.). Fuhrman & Zimmerman, 6th ed. — TBI (chapter-level)."
   ],
@@ -74680,8 +74678,8 @@
    "C": "Call surgical resident"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Chest drain under local sedation with airway expert at bedside — best effort",
-  "explanation": "Exam answer: Chest drain under local sedation with airway expert at bedside — best effort\n\nA large effusion with underlying opacity can be drained under local anaesthesia/sedation with an airway expert present, avoiding GA and positive-pressure ventilation risks. Intubation first is preferred if the child is hypoxemic, unstable or cannot cooperate.",
+  "correctAnswerText": "Chest drain under local sedation with airway expert at bedside",
+  "explanation": "Exam answer: Chest drain under local sedation with airway expert at bedside\n\nA large effusion with underlying opacity can be drained under local anaesthesia/sedation with an airway expert present, avoiding GA and positive-pressure ventilation risks. Intubation first is preferred if the child is hypoxemic, unstable or cannot cooperate.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — pleural effusion / empyema (chapter-level)."
   ],
@@ -74779,7 +74777,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Most (early post-traumatic) seizures occur within the first 24 hours / 7 days",
-  "explanation": "Exam answer: Most (early post-traumatic) seizures occur within the first 24 hours / 7 days\n\nEarly post-traumatic seizures cluster in the first 24 h–7 days; phenytoin prophylaxis reduces early but not late seizures or mortality, and it can cause hypotension/arrhythmia with IV loading. It is not recommended for all trauma patients. ⚠ Bank disagreement: Bank match key is 'phenytoin does not affect hemodynamics', which is pharmacologically inaccurate for IV loading; flagged.",
+  "explanation": "Exam answer: Most (early post-traumatic) seizures occur within the first 24 hours / 7 days\n\nEarly post-traumatic seizures cluster in the first 24 h–7 days; phenytoin prophylaxis reduces early but not late seizures or mortality, and it can cause hypotension/arrhythmia with IV loading. It is not recommended for all trauma patients.",
   "references": [
    "Brain Trauma Foundation pediatric TBI guidelines — seizure prophylaxis."
   ],
@@ -74923,10 +74921,8 @@
   },
   "correctAnswer": "C",
   "correctAnswerText": "Autonomic dysregulation due to sepsis",
-  "explanation": "Exam answer: Autonomic dysregulation due to sepsis\n\nDusky fingers in sepsis are attributed to autonomic dysregulation from sepsis, with abnormal peripheral vasomotor tone and microcirculatory dysfunction.",
-  "references": [
-   "Fuhrman & Zimmerman, 6th ed. — sepsis / purpura fulminans (chapter-level)."
-  ],
+  "explanation": "Exam answer: Autonomic dysregulation due to sepsis",
+  "references": [],
   "sourceNotes": [],
   "answerOnly": false,
   "source": "PICU Promotion 2024",
@@ -74939,8 +74935,8 @@
   "scenario": "Neonate (birth weight 2.1 kg, current 1.9 kg) with absent right kidney and left polycystic kidney disease. Plan of care?",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Family counselling (shared decision-making; DNR as recalled) — best effort",
-  "explanation": "Exam answer: Family counselling (shared decision-making; DNR as recalled) — best effort\n\nBilateral severe renal anomaly (solitary polycystic kidney) in a 1.9 kg neonate carries a very poor prognosis; CRRT at this weight with this anatomy is generally not a bridge to recovery. The exam answer is family counselling about prognosis and limits of intervention, with nephrology and ethics input.",
+  "correctAnswerText": "Family counselling (shared decision-making; DNR)",
+  "explanation": "Exam answer: Family counselling (shared decision-making; DNR)\n\nBilateral severe renal anomaly (solitary polycystic kidney) in a 1.9 kg neonate carries a very poor prognosis; CRRT at this weight with this anatomy is generally not a bridge to recovery. The exam answer is family counselling about prognosis and limits of intervention, with nephrology and ethics input.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — neonatal renal failure / ethics (chapter-level)."
   ],
@@ -74962,7 +74958,7 @@
   },
   "correctAnswer": "C",
   "correctAnswerText": "Encephalopathy",
-  "explanation": "Exam answer: Encephalopathy\n\nIn infant pertussis, encephalopathy is a marker of severe disease and increased mortality risk.",
+  "explanation": "Exam answer: Encephalopathy",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — pertussis (chapter-level)."
   ],
@@ -74996,9 +74992,9 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Keep insulin running with strict neuromonitoring (and reduce fluid rate)",
-  "explanation": "Exam answer: Keep insulin running with strict neuromonitoring (and reduce fluid rate)\n\nCerebral edema in DKA: hyperosmolar therapy, elevate head, reduce IV fluid rate, and continue insulin (stopping it worsens acidosis) with hourly neuro-observations and PICU care; intubate only if airway/GCS demands, avoiding hypocapnia swings. ⚠ Bank disagreement: Bank match key is 'keep the fluid rate the same'; current DKA cerebral-edema guidance supports reducing fluid rate — flagged.",
+  "explanation": "Exam answer: Keep insulin running with strict neuromonitoring (and reduce fluid rate)\n\nCerebral edema in DKA: hyperosmolar therapy, elevate head, reduce IV fluid rate, and continue insulin (stopping it worsens acidosis) with hourly neuro-observations and PICU care; intubate only if airway/GCS demands, avoiding hypocapnia swings.",
   "references": [
-   "ISPAD DKA guidelines. Fuhrman & Zimmerman, 6th ed. — DKA (chapter-level)."
+   "ISPAD DKA guidelines. Fuhrman & Zimmerman, 6th ed."
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -75050,10 +75046,10 @@
   "scenario": "Abdominal compartment syndrome; intra-abdominal pressure 15 mmHg. Intervention?",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Medical IAH management first; pigtail only if drainable fluid — recalled option not first-line",
-  "explanation": "Exam answer: Medical IAH management first; pigtail only if drainable fluid — recalled option not first-line\n\nIAP 15 mmHg is grade II intra-abdominal hypertension, not abdominal compartment syndrome (sustained IAP >20 mmHg with new organ dysfunction). First-line is medical: NG/rectal decompression, sedation/analgesia, avoid fluid overload, evacuate collections. A pigtail drain helps only if there is a drainable fluid collection. ⚠ Bank disagreement: Bank match key is pigtail drainage; at IAP 15 mmHg without a stated collection this is not first-line — flagged.",
+  "correctAnswerText": "Medical IAH management first; pigtail only if drainable fluid",
+  "explanation": "Exam answer: Medical IAH management first; pigtail only if drainable fluid\n\nIAP 15 mmHg is grade II intra-abdominal hypertension, not abdominal compartment syndrome (sustained IAP >20 mmHg with new organ dysfunction). First-line is medical: NG/rectal decompression, sedation/analgesia, avoid fluid overload, evacuate collections. A pigtail drain helps only if there is a drainable fluid collection.",
   "references": [
-   "WSACS guidelines on intra-abdominal hypertension. Fuhrman & Zimmerman, 6th ed. — abdominal compartment (chapter-level)."
+   "WSACS guidelines on intra-abdominal hypertension. Fuhrman & Zimmerman, 6th ed. — abdominal compartment."
   ],
   "sourceNotes": [],
   "answerOnly": true,
@@ -75071,10 +75067,8 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Manage ACS",
-  "explanation": "Exam answer: Manage ACS\n\nSeptic child with intra-abdominal pressure 12 mmHg and decreasing urine output: manage as abdominal compartment syndrome with IAH/ACS precautions — serial IAP monitoring, gastric/bowel decompression, careful fluids and perfusion support.",
-  "references": [
-   "WSACS guidelines. Fuhrman & Zimmerman, 6th ed. — AKI / IAH (chapter-level)."
-  ],
+  "explanation": "Exam answer: Manage ACS",
+  "references": [],
   "sourceNotes": [],
   "answerOnly": false,
   "source": "PICU Promotion 2024",
@@ -75087,8 +75081,8 @@
   "scenario": "Nephrotic syndrome on steroid weaning, fever not responding to antibiotics. Intervention?",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Bronchoalveolar lavage and start antifungal — best effort",
-  "explanation": "Exam answer: Bronchoalveolar lavage and start antifungal — best effort\n\nAn immunosuppressed (steroid-treated) nephrotic child with antibiotic-unresponsive fever is at risk of invasive fungal infection (e.g. Aspergillus); BAL for diagnosis plus empiric antifungal therapy is the recalled exam pathway, alongside imaging and cultures.",
+  "correctAnswerText": "Bronchoalveolar lavage and start antifungal",
+  "explanation": "Exam answer: Bronchoalveolar lavage and start antifungal\n\nAn immunosuppressed (steroid-treated) nephrotic child with antibiotic-unresponsive fever is at risk of invasive fungal infection (e.g. Aspergillus); BAL for diagnosis plus empiric antifungal therapy is the recalled exam pathway, alongside imaging and cultures.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — immunocompromised host / fungal infection (chapter-level)."
   ],
@@ -75147,8 +75141,8 @@
    "C": "Rewire and change the line"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Remove line and start amphotericin B (of the recalled options)",
-  "explanation": "Exam answer: Remove line and start amphotericin B (of the recalled options)\n\nCandida catheter-related bloodstream infection requires prompt line removal plus systemic antifungal therapy. Current guidance prefers an echinocandin initially in unstable/neutropenic patients; voriconazole is not first-line, and guidewire exchange is unacceptable.",
+  "correctAnswerText": "Remove line and start amphotericin B",
+  "explanation": "Exam answer: Remove line and start amphotericin B\n\nCandida catheter-related bloodstream infection requires prompt line removal plus systemic antifungal therapy. Current guidance prefers an echinocandin initially in unstable/neutropenic patients; voriconazole is not first-line, and guidewire exchange is unacceptable.",
   "references": [
    "IDSA candidiasis guidelines. Fuhrman & Zimmerman, 6th ed. — catheter-related infection (chapter-level)."
   ],
@@ -75191,7 +75185,7 @@
   },
   "correctAnswer": "C",
   "correctAnswerText": "Absent peripheral reflexes",
-  "explanation": "Exam answer: Absent peripheral reflexes\n\nAreflexia/hyporeflexia with ascending symmetric weakness defines GBS. IVIG is first-line in children (plasma exchange is an alternative); axonal variants recover more slowly, and weakness typically nadirs by 2–4 weeks. ⚠ Bank disagreement: Bank match key is 'improve in 2–4 weeks'; areflexia remains the defining sign — flagged.",
+  "explanation": "Exam answer: Absent peripheral reflexes\n\nAreflexia/hyporeflexia with ascending symmetric weakness defines GBS. IVIG is first-line in children (plasma exchange is an alternative); axonal variants recover more slowly, and weakness typically nadirs by 2–4 weeks.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — Guillain–Barré syndrome (chapter-level)."
   ],
@@ -75207,8 +75201,8 @@
   "scenario": "Myasthenia gravis-like scenario — correct statement?",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Thymectomy in early stage improves outcome — best effort",
-  "explanation": "Exam answer: Thymectomy in early stage improves outcome — best effort\n\nEarly thymectomy improves outcomes in acetylcholine-receptor-positive generalized myasthenia (strongest evidence in adults; pediatric decisions are individualized). IVIG/plasma exchange do have a role in crisis, and reflexes are typically preserved in MG.",
+  "correctAnswerText": "Thymectomy in early stage improves outcome",
+  "explanation": "Exam answer: Thymectomy in early stage improves outcome\n\nEarly thymectomy improves outcomes in acetylcholine-receptor-positive generalized myasthenia (strongest evidence in adults; pediatric decisions are individualized). IVIG/plasma exchange do have a role in crisis, and reflexes are typically preserved in MG.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — myasthenia gravis (chapter-level)."
   ],
@@ -75247,10 +75241,8 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "Convert to ceftazidime + vancomycin + metronidazole",
-  "explanation": "Exam answer: Convert to ceftazidime + vancomycin + metronidazole\n\nGram-negative bacteraemia breaking through current cover in a TPN-dependent neonate needs immediate broadening: ceftazidime for Gram-negatives including Pseudomonas, vancomycin for line-associated Gram-positives, and metronidazole for anaerobes, with source control and line review.",
-  "references": [
-   "Fuhrman & Zimmerman, 6th ed. — neonatal sepsis / line infection (chapter-level)."
-  ],
+  "explanation": "Exam answer: Convert to ceftazidime + vancomycin + metronidazole",
+  "references": [],
   "sourceNotes": [],
   "answerOnly": false,
   "source": "PICU Promotion 2024",
@@ -75323,7 +75315,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Hb target >100 g/L (10 g/dL)",
-  "explanation": "Exam answer: Hb target >100 g/L (10 g/dL)\n\nPreoperative simple transfusion to Hb ≈100 g/L reduces perioperative sickle complications for most surgery; aggressive exchange to HbS <30% is reserved for high-risk surgery/patients. Avoid raising Hb above ~110 g/L (hyperviscosity). ⚠ Bank disagreement: Bank match key is 'HbS less than 30%' (high-risk surgery target); simple transfusion to Hb 100 g/L suits most surgery.",
+  "explanation": "Exam answer: Hb target >100 g/L (10 g/dL)\n\nPreoperative simple transfusion to Hb ≈100 g/L reduces perioperative sickle complications for most surgery; aggressive exchange to HbS <30% is reserved for high-risk surgery/patients. Avoid raising Hb above ~110 g/L (hyperviscosity).",
   "references": [
    "ASH sickle cell guidelines — perioperative transfusion. Harriet Lane Handbook — hematology (chapter-level)."
   ],
@@ -75343,10 +75335,8 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Exchange transfusion",
-  "explanation": "Exam answer: Exchange transfusion\n\nAcute chest syndrome in sickle cell disease with hypoxemia: exchange transfusion lowers HbS percentage and improves oxygenation.",
-  "references": [
-   "ASH sickle cell guidelines — acute chest syndrome."
-  ],
+  "explanation": "Exam answer: Exchange transfusion",
+  "references": [],
   "sourceNotes": [],
   "answerOnly": false,
   "source": "PICU Promotion 2024",
@@ -75387,10 +75377,8 @@
   },
   "correctAnswer": "D",
   "correctAnswerText": "D5NS 20 mL/kg",
-  "explanation": "Exam answer: D5NS 20 mL/kg\n\nSalt-wasting CAH crisis with circulatory failure and hypoglycemia: give D5NS 20 mL/kg — isotonic volume expansion with dextrose to correct hypoglycemia — plus stress-dose hydrocortisone.",
-  "references": [
-   "Harriet Lane Handbook — endocrinology / CAH crisis (chapter-level). Fuhrman & Zimmerman, 6th ed. — adrenal crisis (chapter-level)."
-  ],
+  "explanation": "Exam answer: D5NS 20 mL/kg",
+  "references": [],
   "sourceNotes": [],
   "answerOnly": false,
   "source": "PICU Promotion 2024",
@@ -75515,8 +75503,8 @@
    "D": "Reassure and discharge home"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Referral for emergent esophagoscopy (endoscopy) — best effort",
-  "explanation": "Exam answer: Referral for emergent esophagoscopy (endoscopy) — best effort\n\nAbsence of oral lesions does not exclude significant caustic injury, especially with an unknown/concentrated acid; early upper endoscopy (within 12–24 h, sooner if symptomatic) grades injury and guides feeding/steroid decisions. Gastric lavage and blind NG placement are contraindicated.",
+  "correctAnswerText": "Referral for emergent esophagoscopy (endoscopy)",
+  "explanation": "Exam answer: Referral for emergent esophagoscopy (endoscopy)\n\nAbsence of oral lesions does not exclude significant caustic injury, especially with an unknown/concentrated acid; early upper endoscopy (within 12–24 h, sooner if symptomatic) grades injury and guides feeding/steroid decisions. Gastric lavage and blind NG placement are contraindicated.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — caustic ingestion (chapter-level)."
   ],
@@ -75648,7 +75636,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Give uncrossmatched O-negative blood",
-  "explanation": "Exam answer: Give uncrossmatched O-negative blood\n\nUnstable trauma patient not responding to fluids: give uncrossmatched O-negative blood immediately as part of damage-control resuscitation, without waiting for crossmatch.",
+  "explanation": "Exam answer: Give uncrossmatched O-negative blood\n\nAn unstable blunt-trauma patient who does not respond to fluids needs damage-control resuscitation (blood products, TXA) and immediate operative hemorrhage control not CT. Uncrossmatched O-negative blood is given en route/in theatre.",
   "references": [
    "ATLS / pediatric trauma guidance. Fuhrman & Zimmerman, 6th ed. — trauma (chapter-level)."
   ],
@@ -75710,8 +75698,8 @@
    "C": "Stop all antiepileptics"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Wean thiopental by ~25% every 3 hours — best effort",
-  "explanation": "Exam answer: Wean thiopental by ~25% every 3 hours — best effort\n\nAfter sustained burst suppression (typically 24–48 h seizure-free), taper the barbiturate gradually while maintaining other agents and continuous EEG, watching for withdrawal and seizure recurrence; never stop everything abruptly.",
+  "correctAnswerText": "Wean thiopental by ~25% every 3 hours",
+  "explanation": "Exam answer: Wean thiopental by ~25% every 3 hours\n\nAfter sustained burst suppression (typically 24–48 h seizure-free), taper the barbiturate gradually while maintaining other agents and continuous EEG, watching for withdrawal and seizure recurrence; never stop everything abruptly.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — refractory status epilepticus (chapter-level)."
   ],
@@ -75731,10 +75719,8 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Stretch of cardiomyocytes",
-  "explanation": "Exam answer: Stretch of cardiomyocytes\n\nVolume expansion stretches cardiomyocytes, increasing preload and stroke volume (Frank–Starling), which improves cardiac output and allows the compensatory tachycardia to settle.",
-  "references": [
-   "Rogers, 5th ed. — cardiovascular physiology / shock (chapter-level)."
-  ],
+  "explanation": "Exam answer: Stretch of cardiomyocytes",
+  "references": [],
   "sourceNotes": [],
   "answerOnly": false,
   "source": "PICU Promotion 2024",
@@ -75802,8 +75788,8 @@
   "scenario": "Leadership of a quality project — recalled fragments: 'cost prone; competence, complaint prone'.",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Cannot determine — best effort: competence",
-  "explanation": "Exam answer: Cannot determine — best effort: competence\n\nThe stem and options are too fragmentary to solve reliably. Quality-project leadership items usually test team competence, stakeholder engagement and cost/benefit awareness; 'competence' is the least implausible fragment.",
+  "correctAnswerText": "Cannot determine: competence",
+  "explanation": "Exam answer: Cannot determine: competence\n\nThe stem and options are too fragmentary to solve reliably. Quality-project leadership items usually test team competence, stakeholder engagement and cost/benefit awareness; 'competence' is the least implausible fragment.",
   "references": [
    "IHI quality-improvement / leadership material (topic-level)."
   ],
@@ -75836,8 +75822,8 @@
   "scenario": "Cardiac patient pre-procedure; mother visited the next room where a patient is RSV-positive. What next?",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Hand hygiene/PPE and proceed — best effort, with infection-control advice",
-  "explanation": "Exam answer: Hand hygiene/PPE and proceed — best effort, with infection-control advice\n\nRSV spreads by droplets/contact; meticulous hand hygiene, gown/gloves and respiratory precautions for the mother, screening for symptoms, and infection-control input allow most procedures to proceed, balancing cardiac urgency against nosocomial RSV risk to a vulnerable cardiac patient.",
+  "correctAnswerText": "Hand hygiene/PPE and proceed, with infection-control advice",
+  "explanation": "Exam answer: Hand hygiene/PPE and proceed, with infection-control advice\n\nRSV spreads by droplets/contact; meticulous hand hygiene, gown/gloves and respiratory precautions for the mother, screening for symptoms, and infection-control input allow most procedures to proceed, balancing cardiac urgency against nosocomial RSV risk to a vulnerable cardiac patient.",
   "references": [
    "Infection-prevention guidance (RSV precautions). Fuhrman & Zimmerman, 6th ed. — infection control (chapter-level)."
   ],
@@ -75859,9 +75845,9 @@
   },
   "correctAnswer": "D",
   "correctAnswerText": "Inotropes (ventricular dysfunction)",
-  "explanation": "Exam answer: Inotropes (ventricular dysfunction)\n\nNormal transpulmonary gradient excludes Fontan pathway obstruction/high PVR; high left atrial pressure points to systemic ventricular systolic/diastolic dysfunction — treat with inotropes (and afterload reduction), not volume loading, which would worsen congestion.",
+  "explanation": "Exam answer: Inotropes (ventricular dysfunction)\n\nNormal transpulmonary gradient excludes Fontan pathway obstruction/high PVR; high left atrial pressure points to systemic ventricular systolic/diastolic dysfunction  treat with inotropes (and afterload reduction), not volume loading, which would worsen congestion.",
   "references": [
-   "Fuhrman & Zimmerman, 6th ed. — Fontan failure (chapter-level)."
+   "Fuhrman & Zimmerman, 6th ed."
   ],
   "sourceNotes": [],
   "answerOnly": false,
@@ -75881,10 +75867,8 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "ARDS",
-  "explanation": "Exam answer: ARDS\n\nTrauma patient on FiO2 0.40 with impaired oxygenation: the diagnosis is ARDS (acute hypoxemic respiratory failure with bilateral infiltrates not explained by cardiac failure).",
-  "references": [
-   "PALICC-2 / Berlin ARDS definitions."
-  ],
+  "explanation": "Exam answer: ARDS",
+  "references": [],
   "sourceNotes": [],
   "answerOnly": false,
   "source": "PICU Promotion 2024",
@@ -75971,7 +75955,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "Cerebral salt wasting",
-  "explanation": "Exam answer: Cerebral salt wasting\n\nHypovolemia (weight loss, tachycardia, dry membranes, poor turgor), polyuria and renal sodium loss (high urine Na, FeNa 3.5%) after neurosurgery define cerebral salt wasting. SIADH is euvolemic with low urine output. Treat with volume and sodium replacement, not fluid restriction.",
+  "explanation": "Exam answer: B. Cerebral salt wasting\n\nHypovolemia (weight loss, tachycardia, dry membranes, poor turgor), polyuria and renal sodium loss (high urine Na, FeNa 3.5%) after neurosurgery define cerebral salt wasting. SIADH is euvolemic with low urine output. Treat with volume and sodium replacement, not fluid restriction.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — neuroendocrine / sodium disorders (chapter-level). Rogers, 5th ed. — fluid and electrolyte disorders (chapter-level)."
   ],
@@ -75995,7 +75979,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Intubate (early, controlled)",
-  "explanation": "Exam answer: Intubate (early, controlled)\n\nFacial burns with hoarseness imply inhalation/airway burn; edema progresses rapidly and can make later intubation impossible. Secure the airway early with the most experienced operator, before obstruction develops.",
+  "explanation": "Exam answer: A. Intubate (early, controlled)\n\nFacial burns with hoarseness imply inhalation/airway burn; edema progresses rapidly and can make later intubation impossible. Secure the airway early with the most experienced operator, before obstruction develops.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — burns / inhalation injury (chapter-level)."
   ],
@@ -76019,7 +76003,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Urea cycle disorder",
-  "explanation": "Exam answer: Urea cycle disorder\n\nNeonatal encephalopathy with hyperammonemia, respiratory alkalosis (ammonia-driven hyperventilation) and low urea is classic for a urea cycle defect. Stop protein, give IV dextrose, nitrogen scavengers and arrange urgent dialysis/hemofiltration per metabolic team.",
+  "explanation": "Exam answer: A. Urea cycle disorder\n\nNeonatal encephalopathy with hyperammonemia, respiratory alkalosis (ammonia-driven hyperventilation) and low urea is classic for a urea cycle defect. Stop protein, give IV dextrose, nitrogen scavengers and arrange urgent dialysis/hemofiltration per metabolic team.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — inborn errors of metabolism (chapter-level)."
   ],
@@ -76043,7 +76027,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "Retinal hemorrhage",
-  "explanation": "Exam answer: Retinal hemorrhage\n\nThe CT shows a large left-sided intracranial hemorrhage with mass effect, disproportionate to a fall from bed, with bruising and FTT — concerning for abusive head trauma. Retinal hemorrhages on dilated fundoscopy support the diagnosis; involve safeguarding, skeletal survey and ophthalmology.",
+  "explanation": "Exam answer: B. Retinal hemorrhage\n\nThe CT shows a large left-sided intracranial hemorrhage with mass effect, disproportionate to a fall from bed, with bruising and FTT — concerning for abusive head trauma. Retinal hemorrhages on dilated fundoscopy support the diagnosis; involve safeguarding, skeletal survey and ophthalmology.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — abusive head trauma (chapter-level). Image: axial head CT, large hyperdense left hemispheric hemorrhage."
   ],
@@ -76073,7 +76057,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Normal saline bolus 20 mL/kg",
-  "explanation": "Exam answer: Normal saline bolus 20 mL/kg\n\nCardiac tamponade with high CVP, distended neck veins and hemodynamic instability: give a normal saline bolus 20 mL/kg to support preload and cardiac output while preparing for definitive drainage.",
+  "explanation": "Exam answer: A. Normal saline bolus 20 mL/kg",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — pericardial tamponade (chapter-level)."
   ],
@@ -76097,7 +76081,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Esmolol to decrease rate and improve diastolic filling",
-  "explanation": "Exam answer: Esmolol to decrease rate and improve diastolic filling\n\nHypertensive emergency with tachycardia, AKI and encephalopathy features (headache, sleepiness). Esmolol is a short-acting, titratable beta-blocker: it reduces heart rate, improves diastolic filling and coronary perfusion, and allows controlled blood-pressure reduction. Avoid sodium nitroprusside with renal failure (cyanide toxicity risk) and raised intracranial pressure concern; hydrochlorothiazide is ineffective in AKI, and furosemide is not the primary intervention.",
+  "explanation": "Exam answer: A. Esmolol to decrease rate and improve diastolic filling",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — hypertensive emergency (chapter-level)."
   ],
@@ -76121,7 +76105,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "50 mmHg",
-  "explanation": "Exam answer: 50 mmHg\n\nCPP = MAP − ICP. For a 4-year-old the target cerebral perfusion pressure is about 50 mmHg (age-based pediatric TBI targets rise from ~40 mmHg in infants toward 50–60 mmHg in older children).",
+  "explanation": "Exam answer: B. 50 mmHg",
   "references": [
    "Brain Trauma Foundation pediatric TBI guidelines (3rd ed.). Fuhrman & Zimmerman, 6th ed. — TBI (chapter-level)."
   ],
@@ -76162,10 +76146,8 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Manage ACS",
-  "explanation": "Exam answer: Manage ACS\n\nSeptic child with intra-abdominal pressure 12 mmHg and decreasing urine output: manage as abdominal compartment syndrome with IAH/ACS precautions — serial IAP monitoring, gastric/bowel decompression, careful fluids and perfusion support.",
-  "references": [
-   "WSACS guidelines. Fuhrman & Zimmerman, 6th ed. — AKI / IAH (chapter-level)."
-  ],
+  "explanation": "Exam answer: A. Manage ACS",
+  "references": [],
   "sourceNotes": [
    "Asked once  ·  Promotion 2024"
   ],
@@ -76186,10 +76168,8 @@
   },
   "correctAnswer": "D",
   "correctAnswerText": "D5NS 20 mL/kg",
-  "explanation": "Exam answer: D5NS 20 mL/kg\n\nSalt-wasting CAH crisis with circulatory failure and hypoglycemia: give D5NS 20 mL/kg — isotonic volume expansion with dextrose to correct hypoglycemia — plus stress-dose hydrocortisone.",
-  "references": [
-   "Harriet Lane Handbook — endocrinology / CAH crisis (chapter-level). Fuhrman & Zimmerman, 6th ed. — adrenal crisis (chapter-level)."
-  ],
+  "explanation": "Exam answer: D. D5NS 20 mL/kg",
+  "references": [],
   "sourceNotes": [
    "Asked once  ·  Promotion 2024"
   ],
