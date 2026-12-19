@@ -28668,17 +28668,14 @@
    "B": "No intervention",
    "C": "Diuretics for effusion"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "No intervention (recorded key (no highlight)).",
-  "explanation": "Keep the exam answer, with this condition: The displayed pattern supports lung sliding at the sampled site",
+  "correctAnswer": "A",
+  "correctAnswerText": "Chest tube insertion.",
+  "explanation": "Sudden desaturation during IJ CVL insertion suggests pneumothorax. With no needle decompression option, chest tube insertion is the next step.",
   "references": [
    "AHA/AAP PALS guideline 2025; Fuhrman & Zimmerman, 6e, ch. 15"
   ],
   "sourceNotes": [
-   "V01–V10 (Highlights): no option highlighted",
-   "V03 (Short list (AY 2022)): IJ line: Chest tube",
-   "Review (Combined review (PDF)): The displayed pattern supports lung sliding at the sampled site",
-   "Deck v2 (Review deck (latest)): Qualified — The displayed pattern supports lung sliding at the sampled site"
+   "V03 (Short list (AY 2022)): IJ line: Chest tube"
   ],
   "answerOnly": false,
   "source": "PICU Final 2023",
@@ -64790,24 +64787,24 @@
  {
   "id": 1996,
   "title": "Master 2017–2026 Q542",
-  "scenario": "pt has sudden desaturation, during IJ CVL insertion , ultrasound showed : What is your Next step\nA- Chest tube insertion\nB- No intervention\nC- Diuretics for effusion",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "C – No intervention",
-  "explanation": "Exam answer: C – No intervention\n\nKeep the exam answer, with this condition: The displayed pattern supports lung sliding at the sampled site\n\nKey point: A seashore pattern at one point does not exclude pneumothorax elsewhere. Assess tube, equipment, and alternate causes while sampling both sides.",
+  "scenario": "pt has sudden desaturation, during IJ CVL insertion , ultrasound showed : What is your Next step",
+  "choices": {
+   "A": "Chest tube insertion",
+   "B": "No intervention",
+   "C": "Diuretics for effusion"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "A – Chest tube insertion",
+  "explanation": "Exam answer: A – Chest tube insertion\n\nSudden desaturation during IJ CVL insertion suggests pneumothorax. With no needle decompression option, chest tube insertion is the next step.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 215  ·  AHA/AAP PALS guideline 2025; Fuhrman & Zimmerman, 6e, ch. 15\n“When the M-mode cursor overlays pneumothorax, no lung parenchyma movement is seen, and the entire M-mode tracing over time appears to be a pattern of horizontal lines, otherwise described as a barcode or stratosphere …”"
   ],
   "sourceNotes": [
    "Asked once  ·  Final 2023",
    "Shown: Final 2023 · Q5 · V01 · MCQ PICU Final 2023, recall Q5",
-   "V01–V10 (Highlights): no option highlighted",
-   "V03 (Short list (AY 2022)): IJ line: Chest tube",
-   "Review (Combined review (PDF)): The displayed pattern supports lung sliding at the sampled site",
-   "Deck v2 (Review deck (latest)): Qualified — The displayed pattern supports lung sliding at the sampled site",
-   "Answer recorded: recorded key (no highlight)"
+   "V03 (Short list (AY 2022)): IJ line: Chest tube"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
