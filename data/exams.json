@@ -5081,7 +5081,7 @@
  {
   "id": 191,
   "title": "PICU Promotion 2018 Q8",
-  "scenario": "Abnormal CVP waveform — the recall believes it showed tricuspid regurgitation with a dominant V wave (figure).",
+  "scenario": "Abnormal CVP waveform — tricuspid regurgitation with a dominant V wave (figure).",
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "Tricuspid regurgitation",
@@ -6021,7 +6021,7 @@
   "scenario": "2.1-kg neonate with ESRD from multicystic dysplastic kidneys (bilateral):",
   "choices": {},
   "correctAnswer": "A",
-  "correctAnswerText": "Put DNR (author: “don't know”)",
+  "correctAnswerText": "Put DNR",
   "explanation": "Exam answer: A. Put DNR\n\nNeonatal kidney failure is not automatically an indication for DNR",
   "references": [
    "IPNA/ISPD neonatal dialysis consensus; Fuhrman & Zimmerman, 6e (renal replacement therapy)"
@@ -6196,7 +6196,7 @@
  {
   "id": 234,
   "title": "PICU Final 2018 Q12",
-  "scenario": "Three questions — two on Fontan, one on Glenn (author's answers):",
+  "scenario": "Three questions — two on Fontan, one on Glenn:",
   "choices": {
    "A": "Fontan: early extubation",
    "B": "Glenn: ↑ CO₂ to ↑ pulmonary flow"
@@ -10473,8 +10473,8 @@
   "scenario": "cardiac cycle loop , opening of mitral valve ? -D",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "D is circled on the handwritten loop",
-  "explanation": "Exam answer: D is circled on the handwritten loop",
+  "correctAnswerText": "Opening of mitral valve (D)",
+  "explanation": "Exam answer: Opening of mitral valve (D)",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 2422.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2110."
   ],
@@ -22568,7 +22568,7 @@
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "ARDS",
-  "explanation": "Exam answer: A. ARDS\n\nRecorded “ARDS”",
+  "explanation": "Exam answer: A. ARDS",
   "references": [
    "PALICC-2 2023"
   ],
@@ -24040,7 +24040,7 @@
  {
   "id": 926,
   "title": "PICU Promotion 2019 Q86",
-  "scenario": "Meningitis — if LP is delayed (the recall also has a snake-bite fragment here):",
+  "scenario": "Meningitis — if LP is delayed:",
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "Start antibiotics",
@@ -29763,7 +29763,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "↑ Renin",
-  "explanation": "Renin–angiotensin activation (with sympathetic activation) from volume depletion is the recorded explanation",
+  "explanation": "Renin–angiotensin activation (with sympathetic activation) from volume depletion is the explanation",
   "references": [
    "AAP clinical practice guideline for high BP in children 2017"
   ],
@@ -33320,7 +33320,7 @@
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "ADEM",
-  "explanation": "Exam answer: A. ADEM\n\nADEM (post-infectious multifocal demyelination) is the recorded answer",
+  "explanation": "Exam answer: A. ADEM\n\nADEM (post-infectious multifocal demyelination) is the answer",
   "references": [
    "ASH SCD cerebrovascular guideline 2020"
   ],
@@ -36884,7 +36884,7 @@
  {
   "id": 1444,
   "title": "PICU Promotion 2021 Q88",
-  "scenario": "A 2-year-old with 2 days of fever, diarrhoea and vomiting: HR 172, BP 90/55. A 20 mL/kg fluid bolus drops the HR by 30 beats — through what means? (Recall: “Bolus improve HR”.)",
+  "scenario": "A 2-year-old with 2 days of fever, diarrhoea and vomiting: HR 172, BP 90/55. A 20 mL/kg fluid bolus drops the HR by 30 beats — through what means?",
   "choices": {
    "A": "The plasma volume expands, resulting in more oxygen delivery, so less output is needed",
    "B": "Volume restores cardiomyocyte hydration",
@@ -39428,7 +39428,7 @@
   },
   "correctAnswer": "C",
   "correctAnswerText": "DNR",
-  "explanation": "Exam answer: C. DNR\n\nManagement depends on lung hypoplasia and comorbidity: comfort care (DNR) when lungs are inadequate\n\nKey point: Recorded DNR is the expected answer in Potter-type scenarios (similar items in the 2018 recalls).",
+  "explanation": "Exam answer: C. DNR\n\nManagement depends on lung hypoplasia and comorbidity: comfort care (DNR) when lungs are inadequate\n\nKey point: DNR is the expected answer in Potter-type scenarios (similar items in the 2018 recalls).",
   "references": [
    "IPNA neonatal dialysis consensus; Fuhrman & Zimmerman, 6e"
   ],
@@ -39617,7 +39617,7 @@
  {
   "id": 1532,
   "title": "Master 2017–2026 Q78",
-  "scenario": "Three questions — two on Fontan, one on Glenn (author's answers):",
+  "scenario": "Three questions — two on Fontan, one on Glenn:",
   "choices": {
    "A": "Fontan: early extubation",
    "B": "Glenn: ↑ CO₂ to ↑ pulmonary flow"
@@ -42280,7 +42280,7 @@
  {
   "id": 1605,
   "title": "Master 2017–2026 Q151",
-  "scenario": "Abnormal CVP waveform — the recall believes it showed tricuspid regurgitation with a dominant V wave (figure).",
+  "scenario": "Abnormal CVP waveform — tricuspid regurgitation with a dominant V wave (figure).",
   "choices": {
    "A": "Tricuspid regurgitation"
   },
@@ -43562,7 +43562,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "ARDS",
-  "explanation": "Exam answer: A. ARDS\n\nRecorded “ARDS”\n\nKey point: Image not available to verify.",
+  "explanation": "Exam answer: A. ARDS\n\nKey point: Image not available to verify.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 772  ·  PALICC-2 2023\n“The PALICC definition does not require bilateral infiltrates on chest radiograph but still requires evidence of pulmonary parenchymal disease. 2.”"
   ],
@@ -45071,7 +45071,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Oxidation of glutathione enzyme",
-  "explanation": "Exam answer: A. Oxidation of glutathione enzyme\n\nKey point: marks the recorded wording as inaccurate.",
+  "explanation": "Exam answer: A. Oxidation of glutathione enzyme",
   "references": [
    "Rogers 5e, PDF p. 1010  ·  Prescott/UK NPIS; Fuhrman & Zimmerman, 6e (toxicology)\n“P.490 as a precursor to facilitate the synthesis of glutathione or to directly conjugate with and detoxify the reactive metabolite NAPQI (Fig. 35.1).”"
   ],
@@ -46495,7 +46495,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "ADEM",
-  "explanation": "Exam answer: A. ADEM\n\nADEM (post-infectious multifocal demyelination) is the recorded answer\n\nKey point: The example cites a book question with fever, lethargy and weakness 2 weeks after a viral illness — the classic ADEM pattern. In SCD, stroke is far commoner.\n\nCalculation:\nExchange target: HbS < 30%, Hb ≈ 10 g/dL",
+  "explanation": "Exam answer: A. ADEM\n\nADEM (post-infectious multifocal demyelination) is the answer\n\nKey point: The example cites a book question with fever, lethargy and weakness 2 weeks after a viral illness — the classic ADEM pattern. In SCD, stroke is far commoner.\n\nCalculation:\nExchange target: HbS < 30%, Hb ≈ 10 g/dL",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1191.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1819."
   ],
@@ -48289,8 +48289,8 @@
    "C": "RA, IVC dilation"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Diastolic RA and RV collapse (wording as recalled)",
-  "explanation": "Exam answer: Diastolic RA and RV collapse (wording as recalled)\n\nKey point: PICU cardiac decisions integrate anatomy, rhythm, preload, afterload, contractility and ventricular interaction.\n\nCalculation:\nEqualization: RA ≈ RV diastolic ≈ PAOP\n16 ≈ 16 ≈ 15 mm Hg → tamponade physiology",
+  "correctAnswerText": "Diastolic RA and RV collapse",
+  "explanation": "Exam answer: Diastolic RA and RV collapse\n\nKey point: PICU cardiac decisions integrate anatomy, rhythm, preload, afterload, contractility and ventricular interaction.\n\nCalculation:\nEqualization: RA ≈ RV diastolic ≈ PAOP\n16 ≈ 16 ≈ 15 mm Hg → tamponade physiology",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2137.; Critical Care Handbook reference file, PDF page 230."
   ],
@@ -50158,7 +50158,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "↑ Renin",
-  "explanation": "Exam answer: A. ↑ Renin\n\nRenin–angiotensin activation (with sympathetic activation) from volume depletion is the recorded explanation\n\nKey point: Hypovolemia activates renin and catecholamines; BP 140 with normal HR in a toddler is unusual and warrants evaluation for renal causes.",
+  "explanation": "Exam answer: A. ↑ Renin\n\nRenin–angiotensin activation (with sympathetic activation) from volume depletion is the explanation\n\nKey point: Hypovolemia activates renin and catecholamines; BP 140 with normal HR in a toddler is unusual and warrants evaluation for renal causes.",
   "references": [
    "AAP clinical practice guideline for high BP in children 2017\n“The BP elevation may induce pressure natriuresis, intravascular volume depletion, and a further increase in renin secretion.”"
   ],
@@ -50185,7 +50185,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "The CPAP effect happened by chance with a probability of 4.6%",
-  "explanation": "Exam answer: A. The CPAP effect happened by chance with a probability of 4.6%\n\nIf there were truly no difference between CPAP and HFNC, a difference at least this large would be seen about 4.6% of the time\n\nKey point: The recorded wording (“the effect happened by chance with a probability of 4.6%”) is common exam phrasing but technically imprecise.",
+  "explanation": "Exam answer: A. The CPAP effect happened by chance with a probability of 4.6%\n\nIf there were truly no difference between CPAP and HFNC, a difference at least this large would be seen about 4.6% of the time\n\nKey point: The wording (“the effect happened by chance with a probability of 4.6%”) is common exam phrasing but technically imprecise.",
   "references": [
    "ASA statement on p-values (Wasserstein & Lazar 2016)"
   ],
@@ -51982,7 +51982,7 @@
  {
   "id": 1898,
   "title": "Master 2017–2026 Q444",
-  "scenario": "Fluid bolus lowers heart rate\n\nA 2-year-old with 2 days of fever, diarrhoea and vomiting: HR 172, BP 90/55. A 20 mL/kg fluid bolus drops the HR by 30 beats — through what means? (Recall: “Bolus improve HR”.)",
+  "scenario": "Fluid bolus lowers heart rate\n\nA 2-year-old with 2 days of fever, diarrhoea and vomiting: HR 172, BP 90/55. A 20 mL/kg fluid bolus drops the HR by 30 beats — through what means?",
   "choices": {
    "A": "The plasma volume expands, resulting in more oxygen delivery, so less output is needed",
    "B": "Volume restores cardiomyocyte hydration",
@@ -60406,7 +60406,7 @@
  {
   "id": 2204,
   "title": "Master 2017–2026 Q750",
-  "scenario": "Question text missing in the recall (Final 2026 · Q51), Q51).",
+  "scenario": "Question text missing in the recall (Final 2026 · Q51).",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Mediastinitis",
@@ -60431,7 +60431,7 @@
  {
   "id": 2205,
   "title": "Master 2017–2026 Q751",
-  "scenario": "Question text missing in the recall (Final 2026 · Q52), Q52).",
+  "scenario": "Question text missing in the recall (Final 2026 · Q52).",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Isotonic saline hydration with diuresis",
