@@ -9,6 +9,7 @@ import { inlineClinicalData } from "@/lib/inline-clinical-data";
 import type { ClinicalDataBlock, Question, QuestionFigure } from "@/types/question";
 import { examGroups, type ExamGroup } from "./groups";
 import StatsView from "./StatsView";
+import { AppearanceButton, useAppearance } from "./appearance";
 
 declare const __BUILD_DATE__: string;
 type Mode = "study" | "test";
@@ -102,13 +103,7 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [installOpen, setInstallOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const [dark, setDark] = useState(() => localStorage.getItem("picu_exams_theme") === "dark" ||
-    (!localStorage.getItem("picu_exams_theme") && matchMedia("(prefers-color-scheme: dark)").matches));
-
-  useEffect(() => {
-    document.documentElement.dataset.theme = dark ? "dark" : "light";
-    localStorage.setItem("picu_exams_theme", dark ? "dark" : "light");
-  }, [dark]);
+  const appearance = useAppearance("picu_exams");
   useEffect(() => { localStorage.setItem(KEY, JSON.stringify(sessions)); }, [sessions]);
   useEffect(() => {
     const standalone = matchMedia("(display-mode: standalone)").matches || (navigator as any).standalone === true;
@@ -175,7 +170,7 @@ export default function App() {
         {tab === "today" && (
           <>
             <header className="hero rise" style={stagger(0)}>
-              <div className="hero-top"><p className="eyebrow">{today}</p><button className="search-fab glass" onClick={() => setSearchOpen(true)} aria-label="Search all questions"><Search size={21} /></button></div>
+              <div className="hero-top"><p className="eyebrow">{today}</p><div className="header-actions"><AppearanceButton prefix="picu_exams" /><button className="search-fab glass" onClick={() => setSearchOpen(true)} aria-label="Search all questions"><Search size={21} /></button></div></div>
               <h1>Old exams.<br /><span className="grad-text">Real questions.</span></h1>
               <p className="subtitle">PICU Final & Promotion · Master 2017–2026 · offline</p>
               <p className="last-update"><span className="last-update-dot" aria-hidden />Last update: {__BUILD_DATE__}</p>
@@ -251,7 +246,7 @@ export default function App() {
 
         {tab === "library" && (
           <>
-            <header className="large-title rise" style={stagger(0)}>
+            <header className="large-title rise" style={stagger(0)}><AppearanceButton prefix="picu_exams" className="aa-in-header" />
               <p className="eyebrow">Final & Promotion</p><h1>Library</h1>
               <p className="subtitle">Start with the Master file, or choose an exam year.</p>
             </header>
@@ -281,7 +276,7 @@ export default function App() {
 
         {tab === "sessions" && (
           <>
-            <header className="large-title rise" style={stagger(0)}>
+            <header className="large-title rise" style={stagger(0)}><AppearanceButton prefix="picu_exams" className="aa-in-header" />
               <p className="eyebrow">Your progress</p><h1>Sessions</h1>
               <p className="subtitle">Saved on this device.</p>
             </header>
@@ -297,15 +292,15 @@ export default function App() {
 
         {tab === "more" && (
           <>
-            <header className="large-title rise" style={stagger(0)}>
+            <header className="large-title rise" style={stagger(0)}><AppearanceButton prefix="picu_exams" className="aa-in-header" />
               <p className="eyebrow">Settings</p><h1>More</h1>
             </header>
             <div className="grouped glass rise" style={stagger(1)}>
-              <button className="row" onClick={() => setDark(!dark)}>
-                <span className="row-icon" style={{ background: "linear-gradient(135deg,#071633,#0b3d91)" }}>{dark ? <Sun size={18} /> : <Moon size={18} />}</span>
-                <span className="row-main"><strong>Appearance</strong><small>{dark ? "Dark" : "Light"}</small></span>
-                <span className={`switch ${dark ? "on" : ""}`}><i /></span>
-              </button>
+              <div className="row static">
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#071633,#0b3d91)" }}><Moon size={18} /></span>
+                <span className="row-main"><strong>Appearance</strong><small>{appearance.mode === "system" ? "System" : appearance.mode === "dark" ? "Dark" : "Light"} · text {[85,92,100,110,120][appearance.step]}%</small></span>
+                <AppearanceButton prefix="picu_exams" />
+                </div>
               <div className="row static">
                 <span className="row-icon" style={{ background: "linear-gradient(135deg,#0b3d91,#2b7de0)" }}><GraduationCap size={18} /></span>
                 <span className="row-main"><strong>PICU Exams</strong><small>For education and exam preparation only — not medical advice.</small></span>
@@ -760,7 +755,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
 
       <main className="screen quiz-screen">
         <div key={q.id} className={dir >= 0 ? "q-enter" : "q-enter back"}>
-          <div className="q-head">
+          <div className="q-head"><AppearanceButton prefix="picu_exams" className="aa-in-qhead" />
             <span className="q-chip">Question {(q.title.match(/\bQ\s?(\d+)\b/i)?.[1]) || index + 1}</span>
           </div>
           <p className="scenario">{cleanScenario(q.displayScenario || q.scenario)}</p>
