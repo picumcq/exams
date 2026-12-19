@@ -906,7 +906,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "?TV rupture",
-  "explanation": "Exam answer: ?TV rupture\n\nToo little of the question was recalled to judge. Best answer: Neither diagnosis can be selected reliably from the surviving recall",
+  "explanation": "Exam answer: ?TV rupture\n\nToo little of the question was recalled to judge. Neither diagnosis can be selected reliably from the surviving recall",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1350.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3171."
   ],
@@ -1656,7 +1656,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "IL-6",
-  "explanation": "Exam answer: IL-6\n\nRecall incomplete (question reconstructed in the review). Best answer: IL-6",
+  "explanation": "Exam answer: IL-6\n\nRecall incomplete (question reconstructed in the review). IL-6",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1797.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2575."
   ],
@@ -1756,7 +1756,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Pulmonary edema",
-  "explanation": "Exam answer: Pulmonary edema\n\nRecall incomplete (question reconstructed in the review). Best answer: Pulmonary edema",
+  "explanation": "Exam answer: Pulmonary edema\n\nRecall incomplete (question reconstructed in the review). Pulmonary edema",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1631.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 833."
   ],
@@ -1806,7 +1806,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "10-13 MHz",
-  "explanation": "Exam answer: 10-13 MHz\n\nRecall incomplete (question reconstructed in the review). Best answer: A high-frequency linear transducer, commonly about 10-15 MHz depending on depth and child size",
+  "explanation": "Exam answer: 10-13 MHz\n\nRecall incomplete (question reconstructed in the review). A high-frequency linear transducer, commonly about 10-15 MHz depending on depth and child size",
   "references": [
    "The Harriet Lane Handbook, 2026, PDF page 119.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 209."
   ],
@@ -1881,7 +1881,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Cerebral hypoperfusion or CVT was considered",
-  "explanation": "Exam answer: Cerebral hypoperfusion or CVT was considered\n\nRecall incomplete (question reconstructed in the review). Best answer: Cerebral venous sinus thrombosis should be considered, while cerebral edema from overly rapid correction is another major concern",
+  "explanation": "Exam answer: Cerebral hypoperfusion or CVT was considered\n\nRecall incomplete (question reconstructed in the review). Cerebral venous sinus thrombosis should be considered, while cerebral edema from overly rapid correction is another major concern",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1249.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3273."
   ],
@@ -1906,7 +1906,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall incomplete (question reconstructed in the review). Best answer: The first pairing is correct",
+  "explanation": "Recall incomplete (question reconstructed in the review). The first pairing is correct",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2538.; Critical Care Handbook reference file, PDF page 68."
   ],
@@ -1931,7 +1931,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall incomplete (question reconstructed in the review). Best answer: Lung consolidation, especially when dynamic air bronchograms are present",
+  "explanation": "Recall incomplete (question reconstructed in the review). Lung consolidation, especially when dynamic air bronchograms are present",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 215.; The Harriet Lane Handbook, 2026, PDF page 954."
   ],
@@ -1956,7 +1956,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall incomplete (question reconstructed in the review). Best answer: Evaluate the access limb and patient for inflow obstruction, catheter malposition, kinking, suction against the vessel wall or inadequate circulating volume",
+  "explanation": "Recall incomplete (question reconstructed in the review). Evaluate the access limb and patient for inflow obstruction, catheter malposition, kinking, suction against the vessel wall or inadequate circulating volume",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1241.; ELSO Red Book, 6th ed., PDF page 582.; Independent current-guideline directory; These primary or society-endorsed sources were checked independently during the 2026 review. They complement—rather than replace—the page-specific library references listed under each question.; 2025 AHA/AAP Pediatric Advanced Life Support Circulation 2025; 152(suppl 2):S479–S537. DOI: 10.1161/CIR.0000000000001368 Open source; PALICC-2 executive summary Pediatric Critical Care Medicine 2023; 24:143–168. PMCID: PMC9848214 Open source; Pediatric and Adult BD/DNC Consensus Guideline Neurology 2023; 101. DOI: 10.1212/WNL.0000000000207740 Open source; Surviving Sepsis Campaign — Children Pediatric Critical Care Medicine 2020; 21:e52–e106. DOI: 10.1097/PCC.0000000000002198 Open source; Important source-specific clarifications; Saudi BD/DNC interval: the Saudi directory table specifies 12 hours between examinations for patients aged 31 days to 18 years; a 3-year-old therefore falls in the 12-hour row.; Drug confounding: a sedative or antiseizure concentration capable of suppressing examination findings must be excluded; a fixed waiting interval alone is not enough when clearance is uncertain.; Bank provenance: bank answers are reported as stored. When a bank answer conflicts with current evidence or needs context, the evidence review—not the bank answer—governs the adjudication."
   ],
@@ -3040,8 +3040,8 @@
    "C": "Hepatic artery thrombosis"
   },
   "correctAnswer": "A",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: With normal Doppler (hepatic artery patent) and rising transaminases/bilirubin at 5–10 days, acute cellular rejection is the usual diagnosis — confirm by biopsy",
+  "correctAnswerText": "Acute cellular rejection",
+  "explanation": "With normal Doppler (hepatic artery patent) and rising transaminases/bilirubin at 5–10 days, acute cellular rejection is the usual diagnosis — confirm by biopsy",
   "references": [
    "Fuhrman & Zimmerman, 6e, liver transplantation"
   ],
@@ -6203,7 +6203,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Fontan: extubate early (negative-pressure breathing improves passive pulmonary flow)",
+  "explanation": "Fontan: extubate early (negative-pressure breathing improves passive pulmonary flow)",
   "references": [
    "Fuhrman & Zimmerman, 6e (single ventricle)"
   ],
@@ -8643,7 +8643,8 @@
   "scenario": "Patient with CT head there is brain abscess and Echo cardiac vegetation :",
   "choices": {
    "A": "Remove multiple abscess",
-   "B": "Remove vegetation and start antibiotics."
+   "B": "Remove vegetation and start antibiotics.",
+   "C": "surgical drain of cerebral abscess"
   },
   "correctAnswer": "C",
   "correctAnswerText": "surgical drain of cerebral abscess",
@@ -8834,7 +8835,7 @@
    "C": "30 -40%",
    "D": "> 40%"
   },
-  "correctAnswer": "C",
+  "correctAnswer": "D",
   "correctAnswerText": ">40%",
   "explanation": null,
   "references": [
@@ -11341,7 +11342,7 @@
    "A": "Air in the system",
    "B": "Arrythmias",
    "C": "Artifacts from catheter tubing",
-   "D": "Arterial system is disconnected Answer: A."
+   "D": "Arterial system is disconnected"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Air in the system",
@@ -11387,7 +11388,7 @@
    "A": "Phenylketonuria",
    "B": "Nonketotic hyperglycinemia",
    "C": "Ornithine transcarbamylase deficiency",
-   "D": "Methylmalonic acidemia Answer: B."
+   "D": "Methylmalonic acidemia"
   },
   "correctAnswer": "B",
   "correctAnswerText": "Nonketotic hyperglycinemia",
@@ -11711,7 +11712,7 @@
   "scenario": "Child with his grandmother found playing with tricyclic antidepressant presented with decrease of LOC and dry skin, expected eye finding ?",
   "choices": {
    "A": "miosis",
-   "B": "mydriasis c.",
+   "B": "mydriasis",
    "C": "no change"
   },
   "correctAnswer": "B",
@@ -11770,7 +11771,7 @@
   "choices": {
    "A": "hemodialysis",
    "B": "CVVHD",
-   "C": "treat as neonatal sepsis d."
+   "C": "treat as neonatal sepsis"
   },
   "correctAnswer": "A",
   "correctAnswerText": "hemodialysis",
@@ -12020,16 +12021,20 @@
  {
   "id": 441,
   "title": "PICU Final 2024 Q133",
-  "scenario": "Single ventricle had poor perfusion and Spo2 of 90, on PEEP 4 and Fio2 70, what to do a. b. give NS bolus c. Start inotropic support d. Increase PEEP and decrease FiO2",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Single ventricle had poor perfusion and Spo2 of 90, on PEEP 4 and Fio2 70, what to do",
+  "choices": {
+   "B": "give NS bolus",
+   "C": "Start inotropic support",
+   "D": "Increase PEEP and decrease FiO2"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "Increase PEEP and decrease FiO2",
   "explanation": "Exam answer: d. Increase PEEP and decrease FiO2\n\nWean excess FiO₂ to raise pulmonary vascular resistance",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 573.; AHA/AAP PALS guideline, 2025."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -12538,8 +12543,8 @@
    "D": "↑ CI 2.7"
   },
   "correctAnswer": "C",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: C. Increase Hb to 10 g/dL (largest independent calculated rise)",
+  "correctAnswerText": "↑ Hb 10",
+  "explanation": "C. Increase Hb to 10 g/dL (largest independent calculated rise)",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Systemic oxygen delivery, PDF p. 397"
   ],
@@ -12623,8 +12628,8 @@
    "D": "This is consistent with LCOS physiology despite preserved BP"
   },
   "correctAnswer": "D",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: D. LCOS physiology despite preserved BP",
+  "correctAnswerText": "This is consistent with LCOS physiology despite preserved BP",
+  "explanation": "D. LCOS physiology despite preserved BP",
   "references": [
    "Fuhrman & Zimmerman, 6e, PDF pp. 577,540"
   ],
@@ -12915,8 +12920,8 @@
    "D": "Decelerating"
   },
   "correctAnswer": "D",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: D. Decelerating flow",
+  "correctAnswerText": "Decelerating",
+  "explanation": "D. Decelerating flow",
   "references": [
    "Fuhrman & Zimmerman, 6e, PDF p. 751 (printed p. 522); Rogers, 5e, Ch. 38, PDF p. 1117"
   ],
@@ -12945,8 +12950,8 @@
    "D": "Recruitment manoeuvres"
   },
   "correctAnswer": "C",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: C. Decrease driving pressure",
+  "correctAnswerText": "↓ DP",
+  "explanation": "C. Decrease driving pressure",
   "references": [
    "Fuhrman & Zimmerman, 6e, Ch. 14/54, PDF pp. 195, 913; Grotberg et al., Critical Care Medicine (2021), review abstract"
   ],
@@ -13236,7 +13241,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: B. IV D10% 2 mL/kg",
+  "explanation": "B. IV D10% 2 mL/kg",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Hypoglycemia treatment, PDF p. 1464"
   ],
@@ -13473,7 +13478,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A. Epidural hematoma is the more concerning intended choice, but not diagnostic",
+  "explanation": "A. Epidural hematoma is the more concerning intended choice, but not diagnostic",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, TBI and epidural hematoma, PDF p. 2077,1067"
   ],
@@ -13498,7 +13503,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: B. Stabilize airway, IV hyperosmolar therapy and urgent imaging; neurosurgery",
+  "explanation": "B. Stabilize airway, IV hyperosmolar therapy and urgent imaging; neurosurgery",
   "references": [
    "SCCM Comprehensive Critical Care: Pediatric, 3e (2025), VP shunt and intracranial hypertension, PDF p. 436,1068-1070"
   ],
@@ -13657,8 +13662,8 @@
    "D": "No fixed Cr or BUN threshold; clinical context determines RRT initiation"
   },
   "correctAnswer": "D",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: D. No fixed creatinine or BUN threshold; clinical context determines RRT initiation",
+  "correctAnswerText": "No fixed Cr or BUN threshold; clinical context determines RRT initiation",
+  "explanation": "D. No fixed creatinine or BUN threshold; clinical context determines RRT initiation",
   "references": [
    "Fuhrman & Zimmerman, 6e, PDF pp. 1344-1350"
   ],
@@ -13817,8 +13822,8 @@
    "D": "Give bolus heparin at start but no infusion"
   },
   "correctAnswer": "B",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: B. Stop systemic heparin and use regional citrate anticoagulation, if appropriate",
+  "correctAnswerText": "Discontinue heparin + use citrate dialysate",
+  "explanation": "B. Stop systemic heparin and use regional citrate anticoagulation, if appropriate",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, CRRT anticoagulation, PDF p. 1348-1349"
   ],
@@ -14077,8 +14082,8 @@
    "D": "MAG3"
   },
   "correctAnswer": "A",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A. Renal allograft biopsy (definitive diagnosis of rejection)",
+  "correctAnswerText": "Renal biopsy",
+  "explanation": "A. Renal allograft biopsy (definitive diagnosis of rejection)",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Renal transplantation, PDF p. 1359-1360"
   ],
@@ -14107,8 +14112,8 @@
    "D": "CMV"
   },
   "correctAnswer": "A",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A. Acute rejection is the most likely listed choice",
+  "correctAnswerText": "Acute rejection",
+  "explanation": "A. Acute rejection is the most likely listed choice",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Liver transplantation, PDF p. 1737"
   ],
@@ -14137,8 +14142,8 @@
    "D": "Persistent lactic acidosis needs urgent evaluation for vascular cause of graft dysfunction"
   },
   "correctAnswer": "D",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: D. Persistent lactic acidosis warrants urgent assessment for vascular or graft dysfunction",
+  "correctAnswerText": "Persistent lactic acidosis needs urgent evaluation for vascular cause of graft dysfunction",
+  "explanation": "D. Persistent lactic acidosis warrants urgent assessment for vascular or graft dysfunction",
   "references": [
    "Fuhrman & Zimmerman, 6e, PDF pp. 1736-1737"
   ],
@@ -14242,8 +14247,8 @@
    "D": "Lungs free / dry"
   },
   "correctAnswer": "D",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: D. Lungs free of bronchorrhea / improved air entry",
+  "correctAnswerText": "Lungs free / dry",
+  "explanation": "D. Lungs free of bronchorrhea / improved air entry",
   "references": [
    "SCCM Comprehensive Critical Care: Pediatric, 3e (2025), Cholinergic toxicity, PDF p. 1180"
   ],
@@ -14460,8 +14465,8 @@
    "C": "Correct K+, 10 ml/kg NS, start insulin if K+ > 3.3"
   },
   "correctAnswer": "C",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: C. Potassium replacement and initial isotonic fluid; delay insulin",
+  "correctAnswerText": "Correct K+, 10 ml/kg NS, start insulin if K+ > 3.3",
+  "explanation": "C. Potassium replacement and initial isotonic fluid; delay insulin",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, DKA, PDF p. 1478-1479; ISPAD DKA/HHS clinical practice guideline 2022"
   ],
@@ -14544,8 +14549,8 @@
    "C": "IV steroids"
   },
   "correctAnswer": "A",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A. Endotracheal intubation",
+  "correctAnswerText": "Endotracheal intubation",
+  "explanation": "A. Endotracheal intubation",
   "references": [
    "SCCM Comprehensive Critical Care: Pediatric, 3e (2025), Thermal airway injury, PDF p. 133"
   ],
@@ -15453,9 +15458,9 @@
    "A": "MARS",
    "B": "CRRT"
   },
-  "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A. MARS",
+  "correctAnswer": "A",
+  "correctAnswerText": "MARS",
+  "explanation": "A. MARS",
   "references": [
    "PICU Handbook 2026, PDF p. 575; PREP ICU 2024, PDF p. 78."
   ],
@@ -16686,7 +16691,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A. Surgical drainage and antibiotics",
+  "explanation": "A. Surgical drainage and antibiotics",
   "references": [
    "PICU Handbook 2026, PDF p. 638; PREP ICU 2024, PDF p. 97."
   ],
@@ -18856,7 +18861,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Unrecognized muscular dystrophy — hyperkalemic rhabdomyolysis and arrest after succinylcholine/volatile agents",
+  "explanation": "Unrecognized muscular dystrophy — hyperkalemic rhabdomyolysis and arrest after succinylcholine/volatile agents",
   "references": [
    "Fuhrman & Zimmerman, 6e, anesthesia complications"
   ],
@@ -19954,7 +19959,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Candida endocarditis: surgical valve/vegetation removal plus lipid amphotericin B or high-dose echinocandin",
+  "explanation": "Candida endocarditis: surgical valve/vegetation removal plus lipid amphotericin B or high-dose echinocandin",
   "references": [
    "Pappas PG et al. IDSA candidiasis guideline 2016"
   ],
@@ -19979,7 +19984,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Unilateral (usually right main-bronchus) intubation: pull the tube back ~1 cm, confirm bilateral air entry and CXR (tip at T2–T3)",
+  "explanation": "Unilateral (usually right main-bronchus) intubation: pull the tube back ~1 cm, confirm bilateral air entry and CXR (tip at T2–T3)",
   "references": [
    "Fuhrman & Zimmerman, 6e, airway management"
   ],
@@ -20009,7 +20014,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: High spinal/sympathectomy with unopposed vagal tone: give fluids and a vasopressor with chronotropic effect",
+  "explanation": "High spinal/sympathectomy with unopposed vagal tone: give fluids and a vasopressor with chronotropic effect",
   "references": [
    "Neal JM et al. ASRA LAST checklist 2020"
   ],
@@ -20084,7 +20089,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Phenytoin (IV, especially extravasation or small veins) — oedema, discoloration and pain distal to the site",
+  "explanation": "Phenytoin (IV, especially extravasation or small veins) — oedema, discoloration and pain distal to the site",
   "references": [
    "Fuhrman & Zimmerman, 6e, status epilepticus"
   ],
@@ -21870,7 +21875,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Necessary urgent treatment (analgesia, splinting, reduction if needed) proceeds under the emergency exception",
+  "explanation": "Necessary urgent treatment (analgesia, splinting, reduction if needed) proceeds under the emergency exception",
   "references": [
    "AAP informed consent in pediatric practice 2016"
   ],
@@ -21900,7 +21905,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Clarify the request and goals with the parents (and the patient if capable) — a DNR addresses CPR and may not exclude intubation",
+  "explanation": "Clarify the request and goals with the parents (and the patient if capable) — a DNR addresses CPR and may not exclude intubation",
   "references": [
    "AAP guidance on forgoing life-sustaining treatment 2017"
   ],
@@ -22012,7 +22017,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: no marked answer",
+  "explanation": null,
   "references": [
    "Beauchamp & Childress, Principles of Biomedical Ethics"
   ],
@@ -22261,7 +22266,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "Measles",
-  "explanation": "No answer was marked. Best answer: no marked answer",
+  "explanation": null,
   "references": [
    "CDC Pink Book (measles and varicella chapters)"
   ],
@@ -22414,7 +22419,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: no marked answer",
+  "explanation": null,
   "references": [
    "Lalgudi Ganesan et al., AJRCCM 2018 (APRV RCT)"
   ],
@@ -22623,7 +22628,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: no marked answer",
+  "explanation": null,
   "references": [
    "AAP informed consent 2016"
   ],
@@ -22732,7 +22737,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: no marked answer",
+  "explanation": null,
   "references": [
    "IHI / Joint Commission RCA framework"
   ],
@@ -23916,7 +23921,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: 20/30/40: VC < 20 · NIF > −30 · MEP < 40",
+  "explanation": "20/30/40: VC < 20 · NIF > −30 · MEP < 40",
   "references": [
    "Fuhrman & Zimmerman, 6e (neuromuscular)"
   ],
@@ -24019,7 +24024,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: no marked answer",
+  "explanation": null,
   "references": [
    "BTF pediatric TBI guidelines 2019"
   ],
@@ -24148,7 +24153,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: no marked answer",
+  "explanation": null,
   "references": [
    "AAP religious objections policy 2013"
   ],
@@ -30128,7 +30133,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: The graph separates obstruction (expiratory flow not returning to zero, scooped curve) from restriction (high peak pressure, small volumes)",
+  "explanation": "The graph separates obstruction (expiratory flow not returning to zero, scooped curve) from restriction (high peak pressure, small volumes)",
   "references": [
    "2023 deck Q88; Fuhrman & Zimmerman, 6e, ch. 41"
   ],
@@ -33946,7 +33951,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Address it promptly and privately, gather facts, and follow the institution's professionalism/incident process",
+  "explanation": "Address it promptly and privately, gather facts, and follow the institution's professionalism/incident process",
   "references": [
    "Joint Commission sentinel event alert 40 (behaviours that undermine a culture of safety)"
   ],
@@ -34376,7 +34381,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Discuss with the family in a shared decision, involve neurology and ethics",
+  "explanation": "Discuss with the family in a shared decision, involve neurology and ethics",
   "references": [
    "SMA standards of care 2018 (Finkel/Mercuri)"
   ],
@@ -34401,7 +34406,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Informed consent (or informed refusal) for dialysis",
+  "explanation": "Informed consent (or informed refusal) for dialysis",
   "references": [
    "AAP informed consent in pediatric practice 2016"
   ],
@@ -35589,7 +35594,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer (high-dose epinephrine, falling lactate): compensatory vasoconstriction of skin and muscle beds",
+  "explanation": "(high-dose epinephrine, falling lactate): compensatory vasoconstriction of skin and muscle beds",
   "references": [
    "Fuhrman & Zimmerman, 6e, septic shock"
   ],
@@ -35718,7 +35723,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Treat at once: mannitol 0.5–1 g/kg or 3% saline, reduce the fluid rate while keeping blood pressure normal, head up, and continue insulin (do not stop it)",
+  "explanation": "Treat at once: mannitol 0.5–1 g/kg or 3% saline, reduce the fluid rate while keeping blood pressure normal, head up, and continue insulin (do not stop it)",
   "references": [
    "Glaser N et al. ISPAD 2022 DKA guideline, Pediatr Diabetes 2022"
   ],
@@ -36128,7 +36133,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Unrecognized muscular dystrophy — hyperkalemic rhabdomyolysis and arrest after succinylcholine/volatile agents",
+  "explanation": "Unrecognized muscular dystrophy — hyperkalemic rhabdomyolysis and arrest after succinylcholine/volatile agents",
   "references": [
    "Fuhrman & Zimmerman, 6e, anesthesia complications"
   ],
@@ -36318,9 +36323,9 @@
    "B": "D10% 4 ml/kg bolus",
    "C": "D5NS 20 mL/kg bolus"
   },
-  "correctAnswer": null,
-  "correctAnswerText": "D5 NS 20 ml/kg",
-  "explanation": "No answer was marked.",
+  "correctAnswer": "C",
+  "correctAnswerText": "D5NS 20 mL/kg bolus",
+  "explanation": null,
   "references": [
    "Speiser PW et al. Endocrine Society CAH guideline 2018"
   ],
@@ -36809,7 +36814,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A-lines with lung sliding (bat sign) = normally aerated lung",
+  "explanation": "A-lines with lung sliding (bat sign) = normally aerated lung",
   "references": [
    "Fuhrman & Zimmerman, 6e, point-of-care ultrasound"
   ],
@@ -36893,8 +36898,8 @@
    "E": "Sodium loading in the cardiomyocyte increases calcium co-transport, hence contractility"
   },
   "correctAnswer": "D",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Increased preload stretches myocytes, increasing troponin calcium sensitivity and contractility (Frank–Starling).",
+  "correctAnswerText": "Increased preload increases cardiomyocyte stretch, troponin affinity for calcium and contractility",
+  "explanation": "Increased preload stretches myocytes, increasing troponin calcium sensitivity and contractility (Frank–Starling).",
   "references": [
    "Fuhrman & Zimmerman, 6e"
   ],
@@ -37250,7 +37255,7 @@
     {
      "src": "images/exams/master-2017-2026-q2-894e08eea8f0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37275,7 +37280,7 @@
     {
      "src": "images/exams/master-2017-2026-q3-951b0d70559c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37302,7 +37307,7 @@
     {
      "src": "images/exams/master-2017-2026-q4-ca98ee8b7104.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37330,7 +37335,7 @@
     {
      "src": "images/exams/master-2017-2026-q5-3d3261fb99c5.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37357,7 +37362,7 @@
     {
      "src": "images/exams/master-2017-2026-q6-c2fcb267edc5.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37382,7 +37387,7 @@
     {
      "src": "images/exams/master-2017-2026-q7-ce5e8dcdd3d9.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37407,7 +37412,7 @@
     {
      "src": "images/exams/master-2017-2026-q8-302d18f9b1a1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37432,7 +37437,7 @@
     {
      "src": "images/exams/master-2017-2026-q9-5c99ab76543e.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37457,7 +37462,7 @@
     {
      "src": "images/exams/master-2017-2026-q10-f93aafb0afa9.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37482,7 +37487,7 @@
     {
      "src": "images/exams/master-2017-2026-q11-7ee9ee5c8abe.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q11-e1ba186a7981.jpg",
@@ -37561,7 +37566,7 @@
     {
      "src": "images/exams/master-2017-2026-q13-d67cfe3595eb.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37666,7 +37671,7 @@
     {
      "src": "images/exams/master-2017-2026-q16-9a2498e2cd0e.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37691,7 +37696,7 @@
     {
      "src": "images/exams/master-2017-2026-q17-b6bbc0ac23f0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37718,7 +37723,7 @@
     {
      "src": "images/exams/master-2017-2026-q18-2f80c0045180.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37745,7 +37750,7 @@
     {
      "src": "images/exams/master-2017-2026-q19-67b072521122.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37772,7 +37777,7 @@
     {
      "src": "images/exams/master-2017-2026-q20-128615a22afc.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37799,7 +37804,7 @@
     {
      "src": "images/exams/master-2017-2026-q21-fef053482d3a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37826,7 +37831,7 @@
     {
      "src": "images/exams/master-2017-2026-q22-bc79bd3cbdad.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37853,7 +37858,7 @@
     {
      "src": "images/exams/master-2017-2026-q23-c8e896459cb8.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37880,7 +37885,7 @@
     {
      "src": "images/exams/master-2017-2026-q24-33a9b4716910.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q68  ·  V01 · Q68 (P. 16) (+1 More Version)"
+     "caption": "Final 2024 · Q68"
     },
     {
      "src": "images/exams/master-2017-2026-q24-29a1bb1fc324.jpg",
@@ -37927,7 +37932,7 @@
     {
      "src": "images/exams/master-2017-2026-q25-15f6dc5f76d1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37952,7 +37957,7 @@
     {
      "src": "images/exams/master-2017-2026-q26-4e542796fcc3.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -37979,7 +37984,7 @@
     {
      "src": "images/exams/master-2017-2026-q27-23ecc5d1ac74.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38006,7 +38011,7 @@
     {
      "src": "images/exams/master-2017-2026-q28-1e95e591a9af.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38070,7 +38075,7 @@
     {
      "src": "images/exams/master-2017-2026-q30-556034a54e60.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38095,7 +38100,7 @@
     {
      "src": "images/exams/master-2017-2026-q31-026256bf0f57.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38168,7 +38173,7 @@
     {
      "src": "images/exams/master-2017-2026-q33-981e5e80aacb.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38231,7 +38236,7 @@
     {
      "src": "images/exams/master-2017-2026-q35-3d0abcfca473.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38256,7 +38261,7 @@
     {
      "src": "images/exams/master-2017-2026-q36-8080495c8b7b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38281,7 +38286,7 @@
     {
      "src": "images/exams/master-2017-2026-q37-fea249458aca.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38306,7 +38311,7 @@
     {
      "src": "images/exams/master-2017-2026-q38-bc9c4ac62e4e.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q38-9a8b770131e0.jpg",
@@ -38388,7 +38393,7 @@
     {
      "src": "images/exams/master-2017-2026-q40-c682a2f5a26b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38413,7 +38418,7 @@
     {
      "src": "images/exams/master-2017-2026-q41-468863c61352.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38440,7 +38445,7 @@
     {
      "src": "images/exams/master-2017-2026-q42-bba7fc9c2087.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38498,7 +38503,7 @@
     {
      "src": "images/exams/master-2017-2026-q44-693abd9ef85d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38525,7 +38530,7 @@
     {
      "src": "images/exams/master-2017-2026-q45-45b2b318ed7f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38552,7 +38557,7 @@
     {
      "src": "images/exams/master-2017-2026-q46-6a6e864127a6.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38595,7 +38600,7 @@
     {
      "src": "images/exams/master-2017-2026-q47-fe3d60d52b43.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q8  ·  V01 · Q8 (P. 2) (+1 More Version)"
+     "caption": "Final 2024 · Q8"
     }
    ]
   }
@@ -38677,7 +38682,7 @@
     {
      "src": "images/exams/master-2017-2026-q49-79e7f290d15c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38704,7 +38709,7 @@
     {
      "src": "images/exams/master-2017-2026-q50-dd2b5fbd8f70.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q50-7d219d26e846.jpg",
@@ -38734,7 +38739,7 @@
     {
      "src": "images/exams/master-2017-2026-q51-f19012dca1a9.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q51-46648971e3f0.jpg",
@@ -38764,7 +38769,7 @@
     {
      "src": "images/exams/master-2017-2026-q52-a95def6f6961.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38791,7 +38796,7 @@
     {
      "src": "images/exams/master-2017-2026-q53-633cd78aa0b0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38818,7 +38823,7 @@
     {
      "src": "images/exams/master-2017-2026-q54-9bbcf83ee06b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q54-f93e7dea6f56.jpg",
@@ -38848,7 +38853,7 @@
     {
      "src": "images/exams/master-2017-2026-q55-42768a09ea21.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38875,7 +38880,7 @@
     {
      "src": "images/exams/master-2017-2026-q56-2c7c46c82e29.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38900,7 +38905,7 @@
     {
      "src": "images/exams/master-2017-2026-q57-a567fc512cf5.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38925,7 +38930,7 @@
     {
      "src": "images/exams/master-2017-2026-q58-5a21feb02927.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -38950,7 +38955,7 @@
     {
      "src": "images/exams/master-2017-2026-q59-36289cac6b94.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q59-e5de06c00307.jpg",
@@ -38982,7 +38987,7 @@
     {
      "src": "images/exams/master-2017-2026-q60-0a2b342739a1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39007,7 +39012,7 @@
     {
      "src": "images/exams/master-2017-2026-q61-64a739bf0603.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39032,7 +39037,7 @@
     {
      "src": "images/exams/master-2017-2026-q62-77fa0a1efa6b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39095,7 +39100,7 @@
     {
      "src": "images/exams/master-2017-2026-q64-2c175f83d0ec.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39120,7 +39125,7 @@
     {
      "src": "images/exams/master-2017-2026-q65-555687879048.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39147,7 +39152,7 @@
     {
      "src": "images/exams/master-2017-2026-q66-6e9159d6d299.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39219,7 +39224,7 @@
     {
      "src": "images/exams/master-2017-2026-q68-dff8d164c79a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39244,7 +39249,7 @@
     {
      "src": "images/exams/master-2017-2026-q69-126bae085327.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39479,7 +39484,7 @@
     {
      "src": "images/exams/master-2017-2026-q74-35bf82823fdf.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39506,7 +39511,7 @@
     {
      "src": "images/exams/master-2017-2026-q75-4141d4d16253.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39624,7 +39629,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Fontan: extubate early (negative-pressure breathing improves passive pulmonary flow)\n\nKey point: Both circulations depend on passive venous flow to the lungs; Glenn pulmonary flow comes from the SVC (example: through blood from the brain).",
+  "explanation": "Fontan: extubate early (negative-pressure breathing improves passive pulmonary flow)\n\nKey point: Both circulations depend on passive venous flow to the lungs; Glenn pulmonary flow comes from the SVC (example: through blood from the brain).",
   "references": [
    "Rogers 5e, PDF p. 2427  ·  Fuhrman & Zimmerman, 6e (single ventricle)"
   ],
@@ -39637,7 +39642,7 @@
     {
      "src": "images/exams/master-2017-2026-q78-d4c1f2ecfe0e.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39664,7 +39669,7 @@
     {
      "src": "images/exams/master-2017-2026-q79-2fa6ca276cda.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39775,7 +39780,7 @@
     {
      "src": "images/exams/master-2017-2026-q82-c92689cbfadc.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39803,7 +39808,7 @@
     {
      "src": "images/exams/master-2017-2026-q83-94c050ece077.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39828,7 +39833,7 @@
     {
      "src": "images/exams/master-2017-2026-q84-f784aba9b00f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39853,7 +39858,7 @@
     {
      "src": "images/exams/master-2017-2026-q85-a1bd7ce14480.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q85-13f4bbe67080.jpg",
@@ -39883,7 +39888,7 @@
     {
      "src": "images/exams/master-2017-2026-q86-c4139c196556.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q86-7d8a0d22276c.jpg",
@@ -39946,7 +39951,7 @@
     {
      "src": "images/exams/master-2017-2026-q88-ee7d62619ca1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -39973,7 +39978,7 @@
     {
      "src": "images/exams/master-2017-2026-q89-f186b9df01d9.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -40001,7 +40006,7 @@
     {
      "src": "images/exams/master-2017-2026-q90-b5e7c4daeba0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -40071,7 +40076,7 @@
     {
      "src": "images/exams/master-2017-2026-q92-45681a333659.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -40131,7 +40136,7 @@
     {
      "src": "images/exams/master-2017-2026-q93-a7f35a7f26ac.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q22  ·  V01 · Q22 (P. 5) (+1 More Version)"
+     "caption": "Final 2024 · Q22"
     },
     {
      "src": "images/exams/master-2017-2026-q93-bdec038e81ef.jpg",
@@ -40201,7 +40206,7 @@
     {
      "src": "images/exams/master-2017-2026-q95-d3e85ce93eb6.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -40343,7 +40348,7 @@
     {
      "src": "images/exams/master-2017-2026-q99-b81768c436e3.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -40401,7 +40406,7 @@
     {
      "src": "images/exams/master-2017-2026-q101-8f97567cfb5e.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -40493,7 +40498,7 @@
     {
      "src": "images/exams/master-2017-2026-q103-edc973130841.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q12  ·  V01 · Q12 (P. 2) (+1 More Version)"
+     "caption": "Final 2024 · Q12"
     },
     {
      "src": "images/exams/master-2017-2026-q103-e231bdf29d62.jpg",
@@ -40525,7 +40530,7 @@
     {
      "src": "images/exams/master-2017-2026-q104-14ebe895b413.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -40640,7 +40645,7 @@
     {
      "src": "images/exams/master-2017-2026-q107-825b7ab5b8b7.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -40738,7 +40743,7 @@
     {
      "src": "images/exams/master-2017-2026-q110-f0ea1dbf1f86.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -40765,7 +40770,7 @@
     {
      "src": "images/exams/master-2017-2026-q111-70bb2a0f164d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -40971,7 +40976,7 @@
     {
      "src": "images/exams/master-2017-2026-q116-3a547c96cc54.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -40998,7 +41003,7 @@
     {
      "src": "images/exams/master-2017-2026-q117-c36de8fe62e2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -41100,7 +41105,7 @@
     {
      "src": "images/exams/master-2017-2026-q120-74e34d0a9c78.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -41125,7 +41130,7 @@
     {
      "src": "images/exams/master-2017-2026-q121-0ea0e377113c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -41205,7 +41210,7 @@
     {
      "src": "images/exams/master-2017-2026-q123-d89861cb5ec1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -41230,7 +41235,7 @@
     {
      "src": "images/exams/master-2017-2026-q124-08e63bb5d750.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -41290,7 +41295,7 @@
     {
      "src": "images/exams/master-2017-2026-q126-59adef33d6de.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -41402,7 +41407,7 @@
     {
      "src": "images/exams/master-2017-2026-q129-b850966e31cf.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -41735,7 +41740,7 @@
     {
      "src": "images/exams/master-2017-2026-q136-d8735837d126.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -41763,7 +41768,7 @@
     {
      "src": "images/exams/master-2017-2026-q137-c7b880608525.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -41833,7 +41838,7 @@
     {
      "src": "images/exams/master-2017-2026-q139-f1864a2b213e.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q77  ·  V01 · Q77 (P. 17) (+1 More Version)"
+     "caption": "Final 2024 · Q77"
     },
     {
      "src": "images/exams/master-2017-2026-q139-6e757a0f1787.jpg",
@@ -42011,7 +42016,7 @@
     {
      "src": "images/exams/master-2017-2026-q142-9d26ce588ec6.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q62  ·  V01 · Q62 (P. 15) (+1 More Version)"
+     "caption": "Final 2024 · Q62"
     },
     {
      "src": "images/exams/master-2017-2026-q142-0d98f7d29d4f.jpg",
@@ -42056,7 +42061,7 @@
     {
      "src": "images/exams/master-2017-2026-q143-b2685795b275.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -42083,7 +42088,7 @@
     {
      "src": "images/exams/master-2017-2026-q144-b6d23d881681.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -42159,7 +42164,7 @@
     {
      "src": "images/exams/master-2017-2026-q146-5a5f15b074f3.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -42186,7 +42191,7 @@
     {
      "src": "images/exams/master-2017-2026-q147-2d2dee342e73.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -42211,7 +42216,7 @@
     {
      "src": "images/exams/master-2017-2026-q148-11ec7f5e2dee.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -42275,7 +42280,7 @@
     {
      "src": "images/exams/master-2017-2026-q150-aec193416d59.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -42302,7 +42307,7 @@
     {
      "src": "images/exams/master-2017-2026-q151-12d62931d3ae.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q70-70480973fd06.jpg",
@@ -42332,7 +42337,7 @@
     {
      "src": "images/exams/master-2017-2026-q152-78ef52a3bba7.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -42387,7 +42392,7 @@
     {
      "src": "images/exams/master-2017-2026-q154-4a55f22e6c14.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -42496,7 +42501,7 @@
     {
      "src": "images/exams/master-2017-2026-q157-95c5df742236.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q157-04b2a7a8ef7a.jpg",
@@ -42529,7 +42534,7 @@
     {
      "src": "images/exams/master-2017-2026-q158-4f1cc1a72c29.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q158-a5921f0e8f1c.jpg",
@@ -42561,7 +42566,7 @@
     {
      "src": "images/exams/master-2017-2026-q159-ca3e71ce051b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -42586,7 +42591,7 @@
     {
      "src": "images/exams/master-2017-2026-q160-e36b824603c4.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q72-15ac406debe9.jpg",
@@ -42636,7 +42641,7 @@
     {
      "src": "images/exams/master-2017-2026-q161-7cef53bc59b2.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q57  ·  V01 · Q57 (P. 14) (+1 More Version)"
+     "caption": "Final 2024 · Q57"
     }
    ]
   }
@@ -42751,7 +42756,7 @@
     {
      "src": "images/exams/master-2017-2026-q164-6f3cdeb0db4d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -42780,7 +42785,7 @@
     {
      "src": "images/exams/master-2017-2026-q165-aa4220f04b61.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q3  ·  V01 · Q3 (P. 1) (+1 More Version)"
+     "caption": "Final 2024 · Q3"
     },
     {
      "src": "images/exams/master-2017-2026-q165-f120fdf34251.jpg",
@@ -42815,7 +42820,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: no marked answer\n\nKey point: the real question had a TBI with contusion and fracture on phenytoin. does not reduce (late) seizures.",
+  "explanation": "Key point: the real question had a TBI with contusion and fracture on phenytoin. does not reduce (late) seizures.",
   "references": [
    "Rogers 5e, PDF p. 1897  ·  BTF pediatric TBI guidelines 2019"
   ],
@@ -42849,7 +42854,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: no marked answer",
+  "explanation": null,
   "references": [
    "IHI / Joint Commission RCA framework"
   ],
@@ -42957,7 +42962,7 @@
     {
      "src": "images/exams/master-2017-2026-q169-80d7d059df8d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -42974,7 +42979,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Necessary urgent treatment (analgesia, splinting, reduction if needed) proceeds under the emergency exception\n\nKey point: A babysitter cannot give legal consent; delay causing suffering is not acceptable.",
+  "explanation": "Necessary urgent treatment (analgesia, splinting, reduction if needed) proceeds under the emergency exception\n\nKey point: A babysitter cannot give legal consent; delay causing suffering is not acceptable.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2413  ·  AAP informed consent in pediatric practice 2016\n“Legally, children under the age of 18 are not considered competent for medical decision making with the exception of emancipated and mature minors.”"
   ],
@@ -42987,7 +42992,7 @@
     {
      "src": "images/exams/master-2017-2026-q170-420f7f087750.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43004,7 +43009,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Clarify the request and goals with the parents (and the patient if capable) — a DNR addresses CPR and may not exclude intubation\n\nKey point: “Talk to parents first; if failed, intubate” (Zimmerman p. 352).",
+  "explanation": "Clarify the request and goals with the parents (and the patient if capable) — a DNR addresses CPR and may not exclude intubation\n\nKey point: “Talk to parents first; if failed, intubate” (Zimmerman p. 352).",
   "references": [
    "AAP guidance on forgoing life-sustaining treatment 2017"
   ],
@@ -43017,7 +43022,7 @@
     {
      "src": "images/exams/master-2017-2026-q171-8d3bc32f1de6.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43044,7 +43049,7 @@
     {
      "src": "images/exams/master-2017-2026-q172-80c539164c6f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43072,7 +43077,7 @@
     {
      "src": "images/exams/master-2017-2026-q173-b9de89f1ea33.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43102,7 +43107,7 @@
     {
      "src": "images/exams/master-2017-2026-q174-65d5188584b2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43192,7 +43197,7 @@
     {
      "src": "images/exams/master-2017-2026-q177-7c93933f3a98.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43217,7 +43222,7 @@
     {
      "src": "images/exams/master-2017-2026-q178-d298bc20a5ef.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43232,7 +43237,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "Measles",
-  "explanation": "Exam answer: Measles\n\nNo answer was marked. Best answer: no marked answer",
+  "explanation": "Exam answer: Measles",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 853  ·  CDC Pink Book (measles and varicella chapters)\n“Measles Measles is a highly contagious disease that is preventable by vaccine; the incidence fell below the endemic threshold in the United States in 2000.120 Endemic outbreaks continue in developing countries and when international …”"
   ],
@@ -43245,7 +43250,7 @@
     {
      "src": "images/exams/master-2017-2026-q179-860edaf5a1bd.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q179-474d50f73344.jpg",
@@ -43275,7 +43280,7 @@
     {
      "src": "images/exams/master-2017-2026-q180-f46eff991aee.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43302,7 +43307,7 @@
     {
      "src": "images/exams/master-2017-2026-q181-89b2d0367bab.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43329,7 +43334,7 @@
     {
      "src": "images/exams/master-2017-2026-q182-bd04cc4f9fdf.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43378,7 +43383,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: no marked answer\n\nKey point: initial APRV settings (P-high at plateau, T-high 4–6 s, T-low set by flow).",
+  "explanation": "Key point: initial APRV settings (P-high at plateau, T-high 4–6 s, T-low set by flow).",
   "references": [
    "Lalgudi Ganesan et al., AJRCCM 2018 (APRV RCT)\n“Tlow should then be adjusted based on the expiratory gas flow waveform so that the expiratory flow falls to ˜25-75% of peak expiratory flow.”"
   ],
@@ -43391,7 +43396,7 @@
     {
      "src": "images/exams/master-2017-2026-q184-f4ba41c1d3d7.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43440,7 +43445,7 @@
     {
      "src": "images/exams/master-2017-2026-q185-f379ad4b4605.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q34  ·  V01 · Q34 (P. 8) (+1 More Version)"
+     "caption": "Final 2024 · Q34"
     },
     {
      "src": "images/exams/master-2017-2026-q185-44583453bce5.jpg",
@@ -43546,7 +43551,7 @@
     {
      "src": "images/exams/master-2017-2026-q188-38b1207ee410.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q188-ebe9ed19383b.jpg",
@@ -43578,7 +43583,7 @@
     {
      "src": "images/exams/master-2017-2026-q189-e58e683d9bca.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q189-041b818829a1.jpg",
@@ -43636,7 +43641,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: no marked answer",
+  "explanation": null,
   "references": [
    "AAP informed consent 2016"
   ],
@@ -43649,7 +43654,7 @@
     {
      "src": "images/exams/master-2017-2026-q191-8b571cea3d2f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43718,7 +43723,7 @@
     {
      "src": "images/exams/master-2017-2026-q193-8c80439ca5bb.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43743,7 +43748,7 @@
     {
      "src": "images/exams/master-2017-2026-q194-c7936bbd5d2b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -43770,7 +43775,7 @@
     {
      "src": "images/exams/master-2017-2026-q195-ef78676d3e63.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44063,7 +44068,7 @@
     {
      "src": "images/exams/master-2017-2026-q202-b726f57c4295.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44092,7 +44097,7 @@
     {
      "src": "images/exams/master-2017-2026-q203-51d87bc70342.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44156,7 +44161,7 @@
     {
      "src": "images/exams/master-2017-2026-q205-a5b1dcf0aab2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q205-fac24ede0a9a.jpg",
@@ -44188,7 +44193,7 @@
     {
      "src": "images/exams/master-2017-2026-q206-0fae3bac1ea2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44299,7 +44304,7 @@
     {
      "src": "images/exams/master-2017-2026-q209-24eb5784d927.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44326,7 +44331,7 @@
     {
      "src": "images/exams/master-2017-2026-q210-615368a60398.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44353,7 +44358,7 @@
     {
      "src": "images/exams/master-2017-2026-q211-80cd08e437b0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44378,7 +44383,7 @@
     {
      "src": "images/exams/master-2017-2026-q212-669b0fddba3f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44401,12 +44406,12 @@
     {
      "src": "images/exams/master-2017-2026-q213-9f7158ccb176.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q213-ecace7196faf.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44470,7 +44475,7 @@
     {
      "src": "images/exams/master-2017-2026-q215-a0ce1803b91b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44497,7 +44502,7 @@
     {
      "src": "images/exams/master-2017-2026-q216-64ad4b1c84a4.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q216-acb6eda25a9b.jpg",
@@ -44531,7 +44536,7 @@
     {
      "src": "images/exams/master-2017-2026-q217-28c162358065.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44558,7 +44563,7 @@
     {
      "src": "images/exams/master-2017-2026-q218-90e1eb92bab2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44625,7 +44630,7 @@
     {
      "src": "images/exams/master-2017-2026-q220-b5688a2e6196.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q220-f57c9567881a.jpg",
@@ -44657,7 +44662,7 @@
     {
      "src": "images/exams/master-2017-2026-q221-cb83f8569b8a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44705,8 +44710,8 @@
    "D": "↑ CI 2.7"
   },
   "correctAnswer": "C",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: C. Increase Hb to 10 g/dL (largest independent calculated rise)\n\nKey point: DO₂ = CO × (1.34 × Hb × SaO₂ + 0.003 × PaO₂); Hb is the largest content term.\n\nCalculation:\nHb 7 → 10 raises CaO₂ by ≈ 40%",
+  "correctAnswerText": "↑ Hb 10",
+  "explanation": "C. Increase Hb to 10 g/dL (largest independent calculated rise)\n\nKey point: DO₂ = CO × (1.34 × Hb × SaO₂ + 0.003 × PaO₂); Hb is the largest content term.\n\nCalculation:\nHb 7 → 10 raises CaO₂ by ≈ 40%",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2432  ·  TAXI/Valentine 2018 pediatric transfusion consensus\n“Transfuse with red blood cells to increase hemoglobin.”"
   ],
@@ -44752,7 +44757,7 @@
     {
      "src": "images/exams/master-2017-2026-q224-40bee0f467a0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44777,7 +44782,7 @@
     {
      "src": "images/exams/master-2017-2026-q225-8ee05554d46a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -44805,7 +44810,7 @@
     {
      "src": "images/exams/master-2017-2026-q226-8693252551f2.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q24  ·  V01 · Q24 (P. 5) (+1 More Version)"
+     "caption": "Final 2024 · Q24"
     },
     {
      "src": "images/exams/master-2017-2026-q226-12d4e3df3a16.jpg",
@@ -44840,7 +44845,7 @@
     {
      "src": "images/exams/master-2017-2026-q227-1a55858bef56.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45047,7 +45052,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: 20/30/40: VC < 20 · NIF > −30 · MEP < 40\n\nCalculation:\n20/30/40: VC < 20 · NIF > −30 · MEP < 40",
+  "explanation": "20/30/40: VC < 20 · NIF > −30 · MEP < 40\n\nCalculation:\n20/30/40: VC < 20 · NIF > −30 · MEP < 40",
   "references": [
    "Rogers 5e, PDF p. 1661  ·  Fuhrman & Zimmerman, 6e (neuromuscular)\n“Patients in myasthenic crisis have intact respiratory drive; hence, the reduction in tidal volume in evolving ventilatory failure is initially countered by increasing respiratory rate.”"
   ],
@@ -45060,7 +45065,7 @@
     {
      "src": "images/exams/master-2017-2026-q233-ab181d7bf220.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45087,7 +45092,7 @@
     {
      "src": "images/exams/master-2017-2026-q234-2514cad5fecc.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45147,7 +45152,7 @@
     {
      "src": "images/exams/master-2017-2026-q236-67296cbb0590.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45163,7 +45168,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: no marked answer",
+  "explanation": null,
   "references": [
    "Rogers 5e, PDF p. 434  ·  AAP religious objections policy 2013\n“SPECIAL TOPICS IN MEDICAL DECISION MAKING Religious Beliefs in the Decision-Making Process While the courts have acknowledged the virtually unlimited right of competent adults to refuse medical treatment, they have been much more protective …”"
   ],
@@ -45176,7 +45181,7 @@
     {
      "src": "images/exams/master-2017-2026-q237-34da37002231.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45269,7 +45274,7 @@
     {
      "src": "images/exams/master-2017-2026-q240-1a28c4031498.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45474,7 +45479,7 @@
     {
      "src": "images/exams/master-2017-2026-q246-7b075f3ae47d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45539,7 +45544,7 @@
     {
      "src": "images/exams/master-2017-2026-q248-c05557d9b7ec.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q15  ·  V01 · Q15 (P. 3) (+1 More Version)"
+     "caption": "Final 2024 · Q15"
     },
     {
      "src": "images/exams/master-2017-2026-q248-9d6808ed074b.jpg",
@@ -45603,7 +45608,7 @@
     {
      "src": "images/exams/master-2017-2026-q250-db9ba2c22fa0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45630,7 +45635,7 @@
     {
      "src": "images/exams/master-2017-2026-q251-f082ba56ecff.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q99  ·  V01 · Q99 (P. 20) (+1 More Version)"
+     "caption": "Final 2024 · Q99"
     },
     {
      "src": "images/exams/master-2017-2026-q251-fb07aaabdaef.jpg",
@@ -45667,7 +45672,7 @@
     {
      "src": "images/exams/master-2017-2026-q252-0be0354249db.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q98  ·  V01 · Q98 (P. 20) (+1 More Version)"
+     "caption": "Final 2024 · Q98"
     }
    ]
   }
@@ -45695,7 +45700,7 @@
     {
      "src": "images/exams/master-2017-2026-q253-a0205cdef0ee.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45756,7 +45761,7 @@
     {
      "src": "images/exams/master-2017-2026-q255-6ef99423b1db.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45850,7 +45855,7 @@
     {
      "src": "images/exams/master-2017-2026-q258-18e64f859d28.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45912,7 +45917,7 @@
     {
      "src": "images/exams/master-2017-2026-q260-cd8d64e1b9a9.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -45937,7 +45942,7 @@
     {
      "src": "images/exams/master-2017-2026-q261-9104c937e649.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q261-36b8c0e08b26.jpg",
@@ -45977,7 +45982,7 @@
     {
      "src": "images/exams/master-2017-2026-q262-4fbac622df01.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q94  ·  V01 · Q94 (P. 20) (+1 More Version)"
+     "caption": "Final 2024 · Q94"
     }
    ]
   }
@@ -46011,7 +46016,7 @@
     {
      "src": "images/exams/master-2017-2026-q263-4de91dc72f29.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q93  ·  V01 · Q93 (P. 20) (+1 More Version)"
+     "caption": "Final 2024 · Q93"
     },
     {
      "src": "images/exams/master-2017-2026-q263-2e4187a8549e.jpg",
@@ -46049,7 +46054,7 @@
     {
      "src": "images/exams/master-2017-2026-q264-2888b71f7c7b.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q92  ·  V01 · Q92 (P. 19) (+1 More Version)"
+     "caption": "Final 2024 · Q92"
     }
    ]
   }
@@ -46074,7 +46079,7 @@
     {
      "src": "images/exams/master-2017-2026-q265-21baac3bbd0b.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q13  ·  V01 · Q13 (P. 3) (+1 More Version)"
+     "caption": "Final 2024 · Q13"
     },
     {
      "src": "images/exams/master-2017-2026-q265-3ddbc213e126.jpg",
@@ -46178,7 +46183,7 @@
     {
      "src": "images/exams/master-2017-2026-q268-ac551ffc34a7.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q268-7e23adc4c1d3.jpg",
@@ -46277,7 +46282,7 @@
     {
      "src": "images/exams/master-2017-2026-q271-5b6df81479ea.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -46304,7 +46309,7 @@
     {
      "src": "images/exams/master-2017-2026-q272-87c896c93c2d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -46375,7 +46380,7 @@
     {
      "src": "images/exams/master-2017-2026-q274-8379c2cfa1bb.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q91  ·  V01 · Q91 (P. 19) (+1 More Version)"
+     "caption": "Final 2024 · Q91"
     }
    ]
   }
@@ -46402,7 +46407,7 @@
     {
      "src": "images/exams/master-2017-2026-q275-94aa2da3fe8b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -46429,7 +46434,7 @@
     {
      "src": "images/exams/master-2017-2026-q276-de1167bbba75.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q90  ·  V01 · Q90 (P. 19) (+1 More Version)"
+     "caption": "Final 2024 · Q90"
     },
     {
      "src": "images/exams/master-2017-2026-q276-bc06c6210a1d.jpg",
@@ -46459,7 +46464,7 @@
     {
      "src": "images/exams/master-2017-2026-q277-f5922d4bfe85.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q277-00617204dfa5.jpg",
@@ -46489,7 +46494,7 @@
     {
      "src": "images/exams/master-2017-2026-q278-175a61195c72.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -46553,7 +46558,7 @@
     {
      "src": "images/exams/master-2017-2026-q280-d12d6119450b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -46644,7 +46649,7 @@
     {
      "src": "images/exams/master-2017-2026-q283-ba9ed5d8437b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -46838,7 +46843,7 @@
     {
      "src": "images/exams/master-2017-2026-q289-45553f4ed5d9.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -46865,7 +46870,7 @@
     {
      "src": "images/exams/master-2017-2026-q290-45ac61523990.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -46892,7 +46897,7 @@
     {
      "src": "images/exams/master-2017-2026-q291-d41833b05007.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q9  ·  V01 · Q9 (P. 2) (+1 More Version)"
+     "caption": "Final 2024 · Q9"
     },
     {
      "src": "images/exams/master-2017-2026-q291-54bbb7a41865.jpg",
@@ -46968,7 +46973,7 @@
     {
      "src": "images/exams/master-2017-2026-q293-84fb5fc8d52b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -46995,7 +47000,7 @@
     {
      "src": "images/exams/master-2017-2026-q294-ff58813adee2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47034,7 +47039,7 @@
     {
      "src": "images/exams/master-2017-2026-q295-1e356a5701e9.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q88  ·  V01 · Q88 (P. 19) (+1 More Version)"
+     "caption": "Final 2024 · Q88"
     }
    ]
   }
@@ -47059,7 +47064,7 @@
     {
      "src": "images/exams/master-2017-2026-q296-31a9c63d17cf.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q296-c3b12d7e3faf.jpg",
@@ -47089,7 +47094,7 @@
     {
      "src": "images/exams/master-2017-2026-q297-9f3a800b3d1b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47116,7 +47121,7 @@
     {
      "src": "images/exams/master-2017-2026-q298-82db1727d2a1.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q87  ·  V01 · Q87 (P. 19) (+1 More Version)"
+     "caption": "Final 2024 · Q87"
     },
     {
      "src": "images/exams/master-2017-2026-q298-6411c033c89e.jpg",
@@ -47148,7 +47153,7 @@
     {
      "src": "images/exams/master-2017-2026-q299-17a09579f8fe.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47213,7 +47218,7 @@
     {
      "src": "images/exams/master-2017-2026-q301-bf1890f163d2.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q85  ·  V01 · Q85 (P. 19) (+1 More Version)"
+     "caption": "Final 2024 · Q85"
     },
     {
      "src": "images/exams/master-2017-2026-q301-8a8495568d8d.jpg",
@@ -47245,7 +47250,7 @@
     {
      "src": "images/exams/master-2017-2026-q302-7e2bf176bd3c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47270,7 +47275,7 @@
     {
      "src": "images/exams/master-2017-2026-q303-1b6c94d30f1d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47285,7 +47290,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Address it promptly and privately, gather facts, and follow the institution's professionalism/incident process\n\nKey point: Disruptive behaviour undermines safety; a fair, private inquiry is the first step — not immediate dismissal.",
+  "explanation": "Address it promptly and privately, gather facts, and follow the institution's professionalism/incident process\n\nKey point: Disruptive behaviour undermines safety; a fair, private inquiry is the first step — not immediate dismissal.",
   "references": [
    "Rogers 5e, PDF p. 185  ·  Joint Commission sentinel event alert 40 (behaviours that undermine a culture of safety)\n“LEADERSHIP Leadership is one aspect of professionalism that can be improved with coaching, guided reflection, and a simulationbased approach.”"
   ],
@@ -47298,7 +47303,7 @@
     {
      "src": "images/exams/master-2017-2026-q304-fb7bc8c49c8f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47325,7 +47330,7 @@
     {
      "src": "images/exams/master-2017-2026-q305-f3d388f3ae24.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47355,7 +47360,7 @@
     {
      "src": "images/exams/master-2017-2026-q306-528f85b10dff.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q306-eb1d209854f0.jpg",
@@ -47422,7 +47427,7 @@
     {
      "src": "images/exams/master-2017-2026-q308-73c37b2a007e.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47448,7 +47453,7 @@
     {
      "src": "images/exams/master-2017-2026-q309-81ee98b97618.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47475,7 +47480,7 @@
     {
      "src": "images/exams/master-2017-2026-q310-83dbefae5b6a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47504,7 +47509,7 @@
     {
      "src": "images/exams/master-2017-2026-q311-9f5f37f907d8.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q311-9c3bd50f066d.jpg",
@@ -47537,7 +47542,7 @@
     {
      "src": "images/exams/master-2017-2026-q312-6c9dee9edefd.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47572,7 +47577,7 @@
     {
      "src": "images/exams/master-2017-2026-q313-c03ec41c9243.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q84  ·  V01 · Q84 (P. 19) (+1 More Version)"
+     "caption": "Final 2024 · Q84"
     },
     {
      "src": "images/exams/master-2017-2026-q313-a51ee4258c1f.jpg",
@@ -47611,7 +47616,7 @@
     {
      "src": "images/exams/master-2017-2026-q314-6b740ca54e51.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47636,7 +47641,7 @@
     {
      "src": "images/exams/master-2017-2026-q315-de631fd9cfb5.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47679,7 +47684,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Discuss with the family in a shared decision, involve neurology and ethics\n\nKey point: Benefit is greatest when started early; goals of care should be discussed openly.",
+  "explanation": "Discuss with the family in a shared decision, involve neurology and ethics\n\nKey point: Benefit is greatest when started early; goals of care should be discussed openly.",
   "references": [
    "Rogers 5e, PDF p. 1682  ·  SMA standards of care 2018 (Finkel/Mercuri)\n“Nerve Disorders Spinal Muscular Atrophy Spinal muscular atrophy type 1 (SMA 1), the most common motor neuronopathy of childhood, is a devastating disease of childhood, with an incidence of 1 in 5000 live births.”"
   ],
@@ -47692,7 +47697,7 @@
     {
      "src": "images/exams/master-2017-2026-q317-fee845cfb50b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47706,7 +47711,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Informed consent (or informed refusal) for dialysis\n\nKey point: Parents may refuse only within limits that do not expose the child to significant harm.",
+  "explanation": "Informed consent (or informed refusal) for dialysis\n\nKey point: Parents may refuse only within limits that do not expose the child to significant harm.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2412  ·  AAP informed consent in pediatric practice 2016\n“Preferred response: A Rationale In pediatrics, parents or legal guardians must provide informed consent for non-adult children.”"
   ],
@@ -47719,7 +47724,7 @@
     {
      "src": "images/exams/master-2017-2026-q318-249de29c341e.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47746,7 +47751,7 @@
     {
      "src": "images/exams/master-2017-2026-q319-b46b310bc386.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q11-e1ba186a7981.jpg",
@@ -47781,7 +47786,7 @@
     {
      "src": "images/exams/master-2017-2026-q320-eed293c9c1fe.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47808,7 +47813,7 @@
     {
      "src": "images/exams/master-2017-2026-q321-9ba01e7506ee.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47833,7 +47838,7 @@
     {
      "src": "images/exams/master-2017-2026-q322-ceb4f0bd7d6f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47862,7 +47867,7 @@
     {
      "src": "images/exams/master-2017-2026-q323-b03ff2065764.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -47944,7 +47949,7 @@
  {
   "id": 1780,
   "title": "Master 2017–2026 Q326",
-  "scenario": "Ebstein anomaly and tachyarrhythmia\n\nECHO picture seems to be Ebstein anomaly, what is common?\nB.\nC.\nD.",
+  "scenario": "Ebstein anomaly and tachyarrhythmia\n\nECHO picture seems to be Ebstein anomaly, what is common?",
   "choices": {
    "A": "commonly present with tachyarrhythmia"
   },
@@ -48003,7 +48008,7 @@
     {
      "src": "images/exams/master-2017-2026-q327-8aa3ab82b31c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -48033,7 +48038,7 @@
     {
      "src": "images/exams/master-2017-2026-q328-42507b72f291.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -48103,7 +48108,7 @@
     {
      "src": "images/exams/master-2017-2026-q330-79d75e691e21.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q37  ·  V01 · Q37 (P. 9) (+1 More Version)"
+     "caption": "Final 2024 · Q37"
     },
     {
      "src": "images/exams/master-2017-2026-q330-35057a653d32.jpg",
@@ -48208,7 +48213,7 @@
     {
      "src": "images/exams/master-2017-2026-q333-3b02fbe09c72.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -48237,7 +48242,7 @@
     {
      "src": "images/exams/master-2017-2026-q334-6fb4cf212193.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q82  ·  V01 · Q82 (P. 18) (+1 More Version)"
+     "caption": "Final 2024 · Q82"
     },
     {
      "src": "images/exams/master-2017-2026-q334-0b8ac867b04c.jpg",
@@ -48311,7 +48316,7 @@
     {
      "src": "images/exams/master-2017-2026-q336-d774869aa09e.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q81  ·  V01 · Q81 (P. 18) (+1 More Version)"
+     "caption": "Final 2024 · Q81"
     },
     {
      "src": "images/exams/master-2017-2026-q336-640dab75adc6.jpg",
@@ -48344,7 +48349,7 @@
     {
      "src": "images/exams/master-2017-2026-q337-0c43ada08db8.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q334-8d9c41151532.jpg",
@@ -48452,7 +48457,7 @@
     {
      "src": "images/exams/master-2017-2026-q340-69c6a87de53f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -48479,7 +48484,7 @@
     {
      "src": "images/exams/master-2017-2026-q341-33c50da959f7.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q341-8a39eae8710d.jpg",
@@ -48511,7 +48516,7 @@
     {
      "src": "images/exams/master-2017-2026-q342-710fd7cdcd6a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -48613,7 +48618,7 @@
  {
   "id": 1800,
   "title": "Master 2017–2026 Q346",
-  "scenario": "PRES after stem cell transplant\n\ncase of post BMT on immunosuppressive presented with seizure MRI picture showed PRES: what is the diagnosis?\nb.\nc.\nd.",
+  "scenario": "PRES after stem cell transplant\n\ncase of post BMT on immunosuppressive presented with seizure MRI picture showed PRES: what is the diagnosis?",
   "choices": {
    "A": "PRES"
   },
@@ -48674,7 +48679,7 @@
     {
      "src": "images/exams/master-2017-2026-q347-26c1005f9295.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q2  ·  V01 · Q2 (P. 1) (+1 More Version)"
+     "caption": "Final 2024 · Q2"
     },
     {
      "src": "images/exams/master-2017-2026-q347-08605769a007.jpg",
@@ -48723,7 +48728,7 @@
     {
      "src": "images/exams/master-2017-2026-q348-280212761654.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q23  ·  V01 · Q23 (P. 5) (+1 More Version)"
+     "caption": "Final 2024 · Q23"
     }
    ]
   }
@@ -48750,7 +48755,7 @@
     {
      "src": "images/exams/master-2017-2026-q349-d7e77192a9ca.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q80  ·  V01 · Q80 (P. 18) (+1 More Version)"
+     "caption": "Final 2024 · Q80"
     },
     {
      "src": "images/exams/master-2017-2026-q349-26ea7fe76e42.jpg",
@@ -48867,7 +48872,7 @@
     {
      "src": "images/exams/master-2017-2026-q352-6f848c46e5bb.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q78  ·  V01 · Q78 (P. 17) (+1 More Version)"
+     "caption": "Final 2024 · Q78"
     },
     {
      "src": "images/exams/master-2017-2026-q352-3366be855778.jpg",
@@ -48901,7 +48906,7 @@
     {
      "src": "images/exams/master-2017-2026-q353-63f352133e91.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -48928,7 +48933,7 @@
     {
      "src": "images/exams/master-2017-2026-q354-df7bd59fdf1f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -48990,7 +48995,7 @@
     {
      "src": "images/exams/master-2017-2026-q356-6c58f76fd5ad.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49019,7 +49024,7 @@
     {
      "src": "images/exams/master-2017-2026-q357-463b7f172179.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q357-b7b6c7375762.jpg",
@@ -49051,7 +49056,7 @@
     {
      "src": "images/exams/master-2017-2026-q358-648f4dd63425.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q76  ·  V01 · Q76 (P. 17) (+1 More Version)"
+     "caption": "Final 2024 · Q76"
     },
     {
      "src": "images/exams/master-2017-2026-q358-de31cca8f56a.jpg",
@@ -49083,7 +49088,7 @@
     {
      "src": "images/exams/master-2017-2026-q359-11584c80d221.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49154,7 +49159,7 @@
     {
      "src": "images/exams/master-2017-2026-q361-d25c6faae474.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q74  ·  V01 · Q74 (P. 16) (+1 More Version)"
+     "caption": "Final 2024 · Q74"
     },
     {
      "src": "images/exams/master-2017-2026-q361-eb09f5d6d654.jpg",
@@ -49228,7 +49233,7 @@
     {
      "src": "images/exams/master-2017-2026-q363-307634f1b128.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49255,7 +49260,7 @@
     {
      "src": "images/exams/master-2017-2026-q364-cdb8491d1000.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49282,7 +49287,7 @@
     {
      "src": "images/exams/master-2017-2026-q365-cd35894f3db9.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49317,7 +49322,7 @@
     {
      "src": "images/exams/master-2017-2026-q366-806c5a40c644.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q73  ·  V01 · Q73 (P. 16) (+1 More Version)"
+     "caption": "Final 2024 · Q73"
     }
    ]
   }
@@ -49345,7 +49350,7 @@
     {
      "src": "images/exams/master-2017-2026-q367-3f7ca9c933da.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49375,7 +49380,7 @@
     {
      "src": "images/exams/master-2017-2026-q368-5440cefc1adc.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49513,7 +49518,7 @@
     {
      "src": "images/exams/master-2017-2026-q372-28b235d68254.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q72  ·  V01 · Q72 (P. 16) (+1 More Version)"
+     "caption": "Final 2024 · Q72"
     },
     {
      "src": "images/exams/master-2017-2026-q372-4c4814dabe3b.jpg",
@@ -49582,7 +49587,7 @@
     {
      "src": "images/exams/master-2017-2026-q374-0a34de8d798c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49612,7 +49617,7 @@
     {
      "src": "images/exams/master-2017-2026-q375-34f64f87d8f1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49640,7 +49645,7 @@
     {
      "src": "images/exams/master-2017-2026-q376-3c9cdede62cb.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49667,7 +49672,7 @@
     {
      "src": "images/exams/master-2017-2026-q377-e0a2f9a77c4f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49694,7 +49699,7 @@
     {
      "src": "images/exams/master-2017-2026-q378-9296241e1342.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q71  ·  V01 · Q71 (P. 16) (+1 More Version)"
+     "caption": "Final 2024 · Q71"
     },
     {
      "src": "images/exams/master-2017-2026-q378-d91dd8c71afd.jpg",
@@ -49766,7 +49771,7 @@
     {
      "src": "images/exams/master-2017-2026-q380-95db0f4eedb1.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q70  ·  V01 · Q70 (P. 16) (+1 More Version)"
+     "caption": "Final 2024 · Q70"
     },
     {
      "src": "images/exams/master-2017-2026-q380-dd94fab44c0e.jpg",
@@ -49820,7 +49825,7 @@
     {
      "src": "images/exams/master-2017-2026-q381-b52f5ec2b06f.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q69  ·  V01 · Q69 (P. 16) (+1 More Version)"
+     "caption": "Final 2024 · Q69"
     },
     {
      "src": "images/exams/master-2017-2026-q306-eb1d209854f0.jpg",
@@ -49852,7 +49857,7 @@
     {
      "src": "images/exams/master-2017-2026-q382-986cfc8d466a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -49887,7 +49892,7 @@
     {
      "src": "images/exams/master-2017-2026-q383-22640cf92b42.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q67  ·  V01 · Q67 (P. 15) (+1 More Version)"
+     "caption": "Final 2024 · Q67"
     }
    ]
   }
@@ -49949,7 +49954,7 @@
     {
      "src": "images/exams/master-2017-2026-q385-620824413af0.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q11  ·  V01 · Q11 (P. 2) (+1 More Version)"
+     "caption": "Final 2024 · Q11"
     },
     {
      "src": "images/exams/master-2017-2026-q385-54e10dc7cf8e.jpg",
@@ -49987,7 +49992,7 @@
     {
      "src": "images/exams/master-2017-2026-q386-778268776cd5.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -50116,7 +50121,7 @@
     {
      "src": "images/exams/master-2017-2026-q390-b291f1725ab1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -50145,7 +50150,7 @@
     {
      "src": "images/exams/master-2017-2026-q391-9125500bd2e2.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q61  ·  V01 · Q61 (P. 15) (+1 More Version)"
+     "caption": "Final 2024 · Q61"
     },
     {
      "src": "images/exams/master-2017-2026-q391-b9632e597929.jpg",
@@ -50179,7 +50184,7 @@
     {
      "src": "images/exams/master-2017-2026-q392-c19fff82adf1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -50206,7 +50211,7 @@
     {
      "src": "images/exams/master-2017-2026-q393-e11a0878e7e5.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -50264,7 +50269,7 @@
     {
      "src": "images/exams/master-2017-2026-q395-1c69966bafa1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -50293,7 +50298,7 @@
     {
      "src": "images/exams/master-2017-2026-q396-cb8c665164c2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -50322,7 +50327,7 @@
     {
      "src": "images/exams/master-2017-2026-q397-de4f2a13a668.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -50352,7 +50357,7 @@
     {
      "src": "images/exams/master-2017-2026-q398-2ca3be924e29.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -50380,7 +50385,7 @@
     {
      "src": "images/exams/master-2017-2026-q399-4fbcd9b2694a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -50414,7 +50419,7 @@
     {
      "src": "images/exams/master-2017-2026-q400-fc4965139170.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q7  ·  V01 · Q7 (P. 2) (+1 More Version)"
+     "caption": "Final 2024 · Q7"
     },
     {
      "src": "images/exams/master-2017-2026-q400-0bb8cdc20d4f.jpg",
@@ -50448,7 +50453,7 @@
     {
      "src": "images/exams/master-2017-2026-q401-2c67e834c5e2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q401-9b91ad828354.jpg",
@@ -50482,7 +50487,7 @@
     {
      "src": "images/exams/master-2017-2026-q402-47bea9f89809.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q402-1365575c0fe8.jpg",
@@ -50501,9 +50506,9 @@
    "B": "Restrictive lung disease",
    "C": "High TV for age"
   },
-  "correctAnswer": "B",
+  "correctAnswer": "A",
   "correctAnswerText": "Obstructive lung disease",
-  "explanation": "Exam answer: B – Obstructive lung disease\n\n25 mL is 6.25 mL/kg and is not inherently large\n\nKey point: Obstruction may produce a long expiratory tail and increased PIP–plateau gradient.\n\nCalculation:\nPeak − plateau ↑ → airway resistance (obstruction)\nPlateau ↑ → low compliance (restriction)",
+  "explanation": "Exam answer: A – Obstructive lung disease\n\n25 mL is 6.25 mL/kg and is not inherently large\n\nKey point: Obstruction may produce a long expiratory tail and increased PIP–plateau gradient.\n\nCalculation:\nPeak − plateau ↑ → airway resistance (obstruction)\nPlateau ↑ → low compliance (restriction)",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1430.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 694."
   ],
@@ -50589,7 +50594,7 @@
     {
      "src": "images/exams/master-2017-2026-q405-cc8a06f87e94.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -50726,7 +50731,7 @@
     {
      "src": "images/exams/master-2017-2026-q409-064576ad0e5a.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q6  ·  V01 · Q6 (P. 2) (+1 More Version)"
+     "caption": "Final 2024 · Q6"
     }
    ]
   }
@@ -50753,7 +50758,7 @@
     {
      "src": "images/exams/master-2017-2026-q410-b1874141bf4b.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q60  ·  V01 · Q60 (P. 14) (+1 More Version)"
+     "caption": "Final 2024 · Q60"
     },
     {
      "src": "images/exams/master-2017-2026-q410-0575d8d0ba0f.jpg",
@@ -51279,7 +51284,7 @@
     {
      "src": "images/exams/master-2017-2026-q424-722f03047748.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -51774,8 +51779,8 @@
    "C": "IV steroids"
   },
   "correctAnswer": "A",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A. Endotracheal intubation\n\nKey point: Facial/neck burns with stridor and respiratory distress suggest threatened airway from edema. Early controlled intubation before progression may be lifesaving.",
+  "correctAnswerText": "Endotracheal intubation",
+  "explanation": "A. Endotracheal intubation\n\nKey point: Facial/neck burns with stridor and respiratory distress suggest threatened airway from edema. Early controlled intubation before progression may be lifesaving.",
   "references": [
    "SCCM Comprehensive Critical Care: Pediatric, 3e (2025), Thermal airway injury, PDF p. 133"
   ],
@@ -52048,7 +52053,7 @@
     {
      "src": "images/exams/master-2017-2026-q445-43d65c2c256f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -52160,7 +52165,7 @@
    "A": "Phenylketonuria",
    "B": "Nonketotic hyperglycinemia",
    "C": "Ornithine transcarbamylase deficiency",
-   "D": "Methylmalonic acidemia Answer: B."
+   "D": "Methylmalonic acidemia"
   },
   "correctAnswer": "B",
   "correctAnswerText": "Nonketotic hyperglycinemia",
@@ -52281,7 +52286,7 @@
     {
      "src": "images/exams/master-2017-2026-q453-8e702df51a1b.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q58  ·  V01 · Q58 (P. 14) (+1 More Version)"
+     "caption": "Final 2024 · Q58"
     }
    ]
   }
@@ -52342,7 +52347,7 @@
     {
      "src": "images/exams/master-2017-2026-q455-942d089facb3.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q56  ·  V01 · Q56 (P. 14) (+1 More Version)"
+     "caption": "Final 2024 · Q56"
     }
    ]
   }
@@ -52468,7 +52473,7 @@
     {
      "src": "images/exams/master-2017-2026-q459-4fcd7061788e.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q54  ·  V01 · Q54 (P. 13) (+1 More Version)"
+     "caption": "Final 2024 · Q54"
     }
    ]
   }
@@ -52574,7 +52579,7 @@
     {
      "src": "images/exams/master-2017-2026-q463-8cfc5970a594.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q53  ·  V01 · Q53 (P. 13) (+1 More Version)"
+     "caption": "Final 2024 · Q53"
     }
    ]
   }
@@ -52801,7 +52806,7 @@
     {
      "src": "images/exams/master-2017-2026-q471-1930d7bf1db2.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q52  ·  V01 · Q52 (P. 13) (+1 More Version)"
+     "caption": "Final 2024 · Q52"
     }
    ]
   }
@@ -52880,7 +52885,7 @@
     {
      "src": "images/exams/master-2017-2026-q474-36a5777f5330.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q51  ·  V01 · Q51 (P. 13) (+1 More Version)"
+     "caption": "Final 2024 · Q51"
     }
    ]
   }
@@ -52937,7 +52942,7 @@
     {
      "src": "images/exams/master-2017-2026-q476-11775f47591a.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q50  ·  V01 · Q50 (P. 12) (+1 More Version)"
+     "caption": "Final 2024 · Q50"
     },
     {
      "src": "images/exams/master-2017-2026-q476-88b1536e556e.jpg",
@@ -52997,7 +53002,7 @@
     {
      "src": "images/exams/master-2017-2026-q478-4ab456e97b57.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q49  ·  V01 · Q49 (P. 12) (+1 More Version)"
+     "caption": "Final 2024 · Q49"
     }
    ]
   }
@@ -53075,7 +53080,7 @@
     {
      "src": "images/exams/master-2017-2026-q481-c41f62117b26.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q48  ·  V01 · Q48 (P. 12) (+1 More Version)"
+     "caption": "Final 2024 · Q48"
     }
    ]
   }
@@ -53184,7 +53189,7 @@
     {
      "src": "images/exams/master-2017-2026-q485-fad21fe63ddc.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q47  ·  V01 · Q47 (P. 12) (+1 More Version)"
+     "caption": "Final 2024 · Q47"
     },
     {
      "src": "images/exams/master-2017-2026-q485-67c651eda997.jpg",
@@ -53445,7 +53450,7 @@
     {
      "src": "images/exams/master-2017-2026-q494-ba60cbb6ee59.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q29  ·  V01 · Q29 (P. 7) (+1 More Version)"
+     "caption": "Final 2024 · Q29"
     }
    ]
   }
@@ -53495,7 +53500,7 @@
     {
      "src": "images/exams/master-2017-2026-q496-ca288a21957a.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q45  ·  V01 · Q45 (P. 11) (+1 More Version)"
+     "caption": "Final 2024 · Q45"
     }
    ]
   }
@@ -53523,7 +53528,7 @@
     {
      "src": "images/exams/master-2017-2026-q497-7280dead689e.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q44  ·  V01 · Q44 (P. 11) (+1 More Version)"
+     "caption": "Final 2024 · Q44"
     }
    ]
   }
@@ -53580,7 +53585,7 @@
     {
      "src": "images/exams/master-2017-2026-q499-1e3953edaefc.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q43  ·  V01 · Q43 (P. 10) (+1 More Version)"
+     "caption": "Final 2024 · Q43"
     }
    ]
   }
@@ -53640,7 +53645,7 @@
     {
      "src": "images/exams/master-2017-2026-q501-6fcaa00c8450.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q42  ·  V01 · Q42 (P. 10) (+1 More Version)"
+     "caption": "Final 2024 · Q42"
     }
    ]
   }
@@ -53670,7 +53675,7 @@
     {
      "src": "images/exams/master-2017-2026-q502-d291b8beb375.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q26  ·  V01 · Q26 (P. 6) (+1 More Version)"
+     "caption": "Final 2024 · Q26"
     },
     {
      "src": "images/exams/master-2017-2026-q502-c55fea478534.jpg",
@@ -53782,7 +53787,7 @@
     {
      "src": "images/exams/master-2017-2026-q506-5408ebd31444.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q25  ·  V01 · Q25 (P. 6) (+1 More Version)"
+     "caption": "Final 2024 · Q25"
     },
     {
      "src": "images/exams/master-2017-2026-q506-16f2251636d1.jpg",
@@ -54036,7 +54041,7 @@
     {
      "src": "images/exams/master-2017-2026-q516-6e8998773d16.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q40  ·  V01 · Q40 (P. 10) (+1 More Version)"
+     "caption": "Final 2024 · Q40"
     }
    ]
   }
@@ -54507,7 +54512,7 @@
     {
      "src": "images/exams/master-2017-2026-q535-5bb74de0d962.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q188-ebe9ed19383b.jpg",
@@ -54635,7 +54640,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: High spinal/sympathectomy with unopposed vagal tone: give fluids and a vasopressor with chronotropic effect",
+  "explanation": "High spinal/sympathectomy with unopposed vagal tone: give fluids and a vasopressor with chronotropic effect",
   "references": [
    "Rogers 5e, PDF p. 1019  ·  Neal JM et al. ASRA LAST checklist 2020\n“Atropine is often helpful to reverse bradycardia and hypotension.”"
   ],
@@ -54648,7 +54653,7 @@
     {
      "src": "images/exams/master-2017-2026-q247-e4bba0da15cb.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -54673,7 +54678,7 @@
     {
      "src": "images/exams/master-2017-2026-q247-e4bba0da15cb.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -54701,7 +54706,7 @@
     {
      "src": "images/exams/master-2017-2026-q541-00b73a035bbb.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -54730,7 +54735,7 @@
     {
      "src": "images/exams/master-2017-2026-q542-19774828b21f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q244-0f0d335a5965.jpg",
@@ -54763,7 +54768,7 @@
     {
      "src": "images/exams/master-2017-2026-q543-a00d31941c5f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -54823,7 +54828,7 @@
     {
      "src": "images/exams/master-2017-2026-q545-80ca0a3e22f6.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -54920,7 +54925,7 @@
     {
      "src": "images/exams/master-2017-2026-q548-bce7ae47a4cf.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -54979,7 +54984,7 @@
     {
      "src": "images/exams/master-2017-2026-q550-045b0e5f50a4.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55008,7 +55013,7 @@
     {
      "src": "images/exams/master-2017-2026-q551-af830f09a9b6.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q72-15ac406debe9.jpg",
@@ -55077,7 +55082,7 @@
     {
      "src": "images/exams/master-2017-2026-q553-b0b274da9719.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55106,7 +55111,7 @@
     {
      "src": "images/exams/master-2017-2026-q554-b5de8bc39f82.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55135,7 +55140,7 @@
     {
      "src": "images/exams/master-2017-2026-q555-ec2dcfa8bc99.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55191,7 +55196,7 @@
     {
      "src": "images/exams/master-2017-2026-q557-bc0462850b7a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55220,7 +55225,7 @@
     {
      "src": "images/exams/master-2017-2026-q558-94093925cdf8.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q31  ·  V01 · Q31 (P. 7) (+1 More Version)"
+     "caption": "Final 2024 · Q31"
     },
     {
      "src": "images/exams/master-2017-2026-q558-bd89002a129b.jpg",
@@ -55303,7 +55308,7 @@
     {
      "src": "images/exams/master-2017-2026-q560-e1efd1629ee6.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55370,7 +55375,7 @@
     {
      "src": "images/exams/master-2017-2026-q562-92d94dd4685c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55397,7 +55402,7 @@
     {
      "src": "images/exams/master-2017-2026-q563-75cb86e53f35.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55426,7 +55431,7 @@
     {
      "src": "images/exams/master-2017-2026-q564-cfcf4e07cea8.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55460,7 +55465,7 @@
     {
      "src": "images/exams/master-2017-2026-q565-06e62198d0fe.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q21  ·  V01 · Q21 (P. 5) (+1 More Version)"
+     "caption": "Final 2024 · Q21"
     }
    ]
   }
@@ -55488,7 +55493,7 @@
     {
      "src": "images/exams/master-2017-2026-q566-9d7154d908b1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55518,7 +55523,7 @@
     {
      "src": "images/exams/master-2017-2026-q567-1c7c5a673411.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55583,7 +55588,7 @@
     {
      "src": "images/exams/master-2017-2026-q569-33346a2fe02c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55617,7 +55622,7 @@
     {
      "src": "images/exams/master-2017-2026-q570-bd6e749715c9.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q16  ·  V01 · Q16 (P. 3) (+1 More Version)"
+     "caption": "Final 2024 · Q16"
     }
    ]
   }
@@ -55646,7 +55651,7 @@
     {
      "src": "images/exams/master-2017-2026-q571-e38bfb75c1ce.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55673,7 +55678,7 @@
     {
      "src": "images/exams/master-2017-2026-q572-808ed5ede76d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55769,7 +55774,7 @@
     {
      "src": "images/exams/master-2017-2026-q575-9eae820d86fd.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -55804,7 +55809,7 @@
     {
      "src": "images/exams/master-2017-2026-q576-3d63e2c5eb70.jpg",
      "label": "",
-     "caption": "Final 2024  ·  Q14  ·  V01 · Q14 (P. 3) (+1 More Version)"
+     "caption": "Final 2024 · Q14"
     }
    ]
   }
@@ -55833,7 +55838,7 @@
     {
      "src": "images/exams/master-2017-2026-q577-68eacd952c19.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q577-0e94eaaf33c9.jpg",
@@ -56085,12 +56090,12 @@
     {
      "src": "images/exams/master-2017-2026-q591-aef128f86b7e.jpg",
      "label": "",
-     "caption": "Original Page  ·  V01 · Q1 (P. 1)"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q591-e1dd832f5e2d.jpg",
      "label": "",
-     "caption": "Original Page  ·  V02 · Q35 (P. 8)"
+     "caption": ""
     }
    ]
   }
@@ -56117,12 +56122,12 @@
     {
      "src": "images/exams/master-2017-2026-q592-1550642db163.jpg",
      "label": "",
-     "caption": "Original Page  ·  V01 · Q4 (P. 1)"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q592-2c8b93bae564.jpg",
      "label": "",
-     "caption": "Original Page  ·  V02 · Q68 (P. 13)"
+     "caption": ""
     }
    ]
   }
@@ -56151,7 +56156,7 @@
     {
      "src": "images/exams/master-2017-2026-q593-bb1d35004bfb.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -56180,12 +56185,12 @@
     {
      "src": "images/exams/master-2017-2026-q594-60247d73ecf4.jpg",
      "label": "",
-     "caption": "Original Page  ·  V01 · Q17 (P. 4)"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q594-c27729fa8199.jpg",
      "label": "",
-     "caption": "Original Page  ·  V02 · Q11A (P. 3)"
+     "caption": ""
     }
    ]
   }
@@ -56196,9 +56201,10 @@
   "scenario": "Patient with CT head there is brain abscess and Echo cardiac vegetation :",
   "choices": {
    "A": "Remove multiple abscess",
-   "B": "Remove vegetation and start antibiotics."
+   "B": "Remove vegetation and start antibiotics.",
+   "C": "surgical drain of cerebral abscess"
   },
-  "correctAnswer": null,
+  "correctAnswer": "C",
   "correctAnswerText": "surgical drain of cerebral abscess",
   "explanation": "Exam answer: C- surgical drain of cerebral abscess\n\nGive prolonged pathogen-directed IV antibiotics and obtain neurosurgical drainage when the abscess is large, causes mass effect or fails medical therapy\n\nKey point: Severe infection management combines early antimicrobials, source control and organ support.",
   "references": [
@@ -56213,12 +56219,12 @@
     {
      "src": "images/exams/master-2017-2026-q595-d1550d82dee6.jpg",
      "label": "",
-     "caption": "Original Page  ·  V01 · Q19 (P. 4)"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q595-5e11d90cde83.jpg",
      "label": "",
-     "caption": "Original Page  ·  V02 · Q48 (P. 10)"
+     "caption": ""
     }
    ]
   }
@@ -56245,12 +56251,12 @@
     {
      "src": "images/exams/master-2017-2026-q596-568ffacef4fd.jpg",
      "label": "",
-     "caption": "Original Page  ·  V01 · Q27 (P. 6)"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q596-09efa5e0f185.jpg",
      "label": "",
-     "caption": "Original Page  ·  V02 · Q33 (P. 7)"
+     "caption": ""
     }
    ]
   }
@@ -56278,12 +56284,12 @@
     {
      "src": "images/exams/master-2017-2026-q597-1d19fa6bb270.jpg",
      "label": "",
-     "caption": "Original Page  ·  V01 · Q28 (P. 6)"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q597-269fa8153e39.jpg",
      "label": "",
-     "caption": "Original Page  ·  V02 · Q40 (P. 8)"
+     "caption": ""
     }
    ]
   }
@@ -56314,7 +56320,7 @@
     {
      "src": "images/exams/master-2017-2026-q598-16d83b7a466e.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q598-a4decaa5a8a2.jpg",
@@ -56346,7 +56352,7 @@
     {
      "src": "images/exams/master-2017-2026-q599-81db7815fdf1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -56377,12 +56383,12 @@
     {
      "src": "images/exams/master-2017-2026-q600-552eb6a29fdd.jpg",
      "label": "",
-     "caption": "Original Page  ·  V01 · Q75 (P. 16)"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q600-64e0e60a5e38.jpg",
      "label": "",
-     "caption": "Original Page  ·  V02 · Q8 (P. 2)"
+     "caption": ""
     }
    ]
   }
@@ -56409,7 +56415,7 @@
     {
      "src": "images/exams/master-2017-2026-q601-11dad30a975e.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -56436,12 +56442,12 @@
     {
      "src": "images/exams/master-2017-2026-q602-c255a88b6371.jpg",
      "label": "",
-     "caption": "Original Page  ·  V01 · Q104 (P. 21)"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q602-e540fd08eb25.jpg",
      "label": "",
-     "caption": "Original Page  ·  V02 · Q11B (P. 3)"
+     "caption": ""
     }
    ]
   }
@@ -56497,7 +56503,7 @@
     {
      "src": "images/exams/master-2017-2026-q604-01bd9a826a4f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -56510,7 +56516,7 @@
    "A": "Air in the system",
    "B": "Arrythmias",
    "C": "Artifacts from catheter tubing",
-   "D": "Arterial system is disconnected Answer: A."
+   "D": "Arterial system is disconnected"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Air in the system",
@@ -56557,7 +56563,7 @@
     {
      "src": "images/exams/master-2017-2026-q606-c7facc1eeb8f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -56584,12 +56590,12 @@
     {
      "src": "images/exams/master-2017-2026-q607-8b4e0e49880b.jpg",
      "label": "",
-     "caption": "Original Page  ·  V01 · Q111 (P. 22)"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q607-e36e3d197575.jpg",
      "label": "",
-     "caption": "Original Page  ·  V02 · Q83 (P. 16)"
+     "caption": ""
     }
    ]
   }
@@ -56616,7 +56622,7 @@
     {
      "src": "images/exams/master-2017-2026-q608-8d8ab2313d92.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -56665,12 +56671,12 @@
     {
      "src": "images/exams/master-2017-2026-q610-93409e11107e.jpg",
      "label": "",
-     "caption": "Original Page  ·  V01 · Q114 (P. 23)"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q610-b7fa7ba8b849.jpg",
      "label": "",
-     "caption": "Original Page  ·  V02 · Q51 (P. 11)"
+     "caption": ""
     }
    ]
   }
@@ -56697,7 +56703,7 @@
     {
      "src": "images/exams/master-2017-2026-q611-713545c78b94.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -56726,7 +56732,7 @@
     {
      "src": "images/exams/master-2017-2026-q612-69fbf809cafa.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -56753,7 +56759,7 @@
     {
      "src": "images/exams/master-2017-2026-q613-7c88889ce6da.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q613-11b63339964f.jpg",
@@ -56785,7 +56791,7 @@
     {
      "src": "images/exams/master-2017-2026-q614-14b3340539dc.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -56842,7 +56848,7 @@
     {
      "src": "images/exams/master-2017-2026-q616-7ddd73895ca0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q616-cf1e62aae04d.jpg",
@@ -56877,7 +56883,7 @@
     {
      "src": "images/exams/master-2017-2026-q617-a7dd19da95c0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q458-4a841517b5ee.jpg",
@@ -56911,7 +56917,7 @@
     {
      "src": "images/exams/master-2017-2026-q618-edd956aee027.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q296-c3b12d7e3faf.jpg",
@@ -57011,7 +57017,7 @@
     {
      "src": "images/exams/master-2017-2026-q621-badfe5c66ef0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57041,7 +57047,7 @@
     {
      "src": "images/exams/master-2017-2026-q622-5cfff5e6cb35.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57066,7 +57072,7 @@
     {
      "src": "images/exams/master-2017-2026-q623-5bcc0b22d0a2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57091,7 +57097,7 @@
     {
      "src": "images/exams/master-2017-2026-q624-70a0c2b7355a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57116,7 +57122,7 @@
     {
      "src": "images/exams/master-2017-2026-q625-81bbf1ebac96.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57141,7 +57147,7 @@
     {
      "src": "images/exams/master-2017-2026-q626-6ebcaa330c8d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57166,7 +57172,7 @@
     {
      "src": "images/exams/master-2017-2026-q627-2b1c19dc4e7a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57191,7 +57197,7 @@
     {
      "src": "images/exams/master-2017-2026-q628-3d4b73878999.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57216,7 +57222,7 @@
     {
      "src": "images/exams/master-2017-2026-q629-26cad7a1c849.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57241,7 +57247,7 @@
     {
      "src": "images/exams/master-2017-2026-q630-99bc1b7619b3.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57266,7 +57272,7 @@
     {
      "src": "images/exams/master-2017-2026-q631-7a336f88dd30.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57291,7 +57297,7 @@
     {
      "src": "images/exams/master-2017-2026-q632-d5dba22ab141.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57316,7 +57322,7 @@
     {
      "src": "images/exams/master-2017-2026-q633-015a53ec97c7.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q306-eb1d209854f0.jpg",
@@ -57346,7 +57352,7 @@
     {
      "src": "images/exams/master-2017-2026-q634-681f6b17b931.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57371,7 +57377,7 @@
     {
      "src": "images/exams/master-2017-2026-q635-19c47fb9fd61.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57396,7 +57402,7 @@
     {
      "src": "images/exams/master-2017-2026-q636-fddb81ec32f4.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57421,7 +57427,7 @@
     {
      "src": "images/exams/master-2017-2026-q637-e2c97aef9600.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57446,7 +57452,7 @@
     {
      "src": "images/exams/master-2017-2026-q638-fe7c65e177b1.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57471,7 +57477,7 @@
     {
      "src": "images/exams/master-2017-2026-q640-a63500b63bad.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57496,7 +57502,7 @@
     {
      "src": "images/exams/master-2017-2026-q641-33e1b1c8827a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57521,7 +57527,7 @@
     {
      "src": "images/exams/master-2017-2026-q642-8ffa484d9cec.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57546,7 +57552,7 @@
     {
      "src": "images/exams/master-2017-2026-q643-332aa76af208.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57571,7 +57577,7 @@
     {
      "src": "images/exams/master-2017-2026-q644-b99c4e060eb3.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57583,7 +57589,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "?TV rupture",
-  "explanation": "Exam answer: ?TV rupture\n\nToo little of the question was recalled to judge. Best answer: Neither diagnosis can be selected reliably from the surviving recall\n\nKey point: Traumatic valvular injury and pulmonary-artery thrombosis require different imaging and hemodynamic evidence.",
+  "explanation": "Exam answer: ?TV rupture\n\nToo little of the question was recalled to judge. Neither diagnosis can be selected reliably from the surviving recall\n\nKey point: Traumatic valvular injury and pulmonary-artery thrombosis require different imaging and hemodynamic evidence.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1350.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3171."
   ],
@@ -57596,7 +57602,7 @@
     {
      "src": "images/exams/master-2017-2026-q645-fe76c3234df8.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57621,7 +57627,7 @@
     {
      "src": "images/exams/master-2017-2026-q646-4223e09191ea.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57675,7 +57681,7 @@
     {
      "src": "images/exams/master-2017-2026-q648-b5e52d2ea661.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57700,7 +57706,7 @@
     {
      "src": "images/exams/master-2017-2026-q649-e2b625bcd6c9.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57725,7 +57731,7 @@
     {
      "src": "images/exams/master-2017-2026-q650-25bad8f249f8.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57750,7 +57756,7 @@
     {
      "src": "images/exams/master-2017-2026-q651-be1f31f2bc11.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57775,7 +57781,7 @@
     {
      "src": "images/exams/master-2017-2026-q652-8946313f89db.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57800,7 +57806,7 @@
     {
      "src": "images/exams/master-2017-2026-q653-cf04bd58cc82.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57825,7 +57831,7 @@
     {
      "src": "images/exams/master-2017-2026-q654-86e3d609a369.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57850,7 +57856,7 @@
     {
      "src": "images/exams/master-2017-2026-q655-05fcf4e8e5a2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57875,7 +57881,7 @@
     {
      "src": "images/exams/master-2017-2026-q656-6c5d2fec6b7c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57900,7 +57906,7 @@
     {
      "src": "images/exams/master-2017-2026-q657-9bc3760a9c59.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57925,7 +57931,7 @@
     {
      "src": "images/exams/master-2017-2026-q658-4940697a639f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57950,7 +57956,7 @@
     {
      "src": "images/exams/master-2017-2026-q659-3531e7861425.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -57975,7 +57981,7 @@
     {
      "src": "images/exams/master-2017-2026-q660-3c571232da31.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58000,7 +58006,7 @@
     {
      "src": "images/exams/master-2017-2026-q661-8571267b2987.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58012,7 +58018,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall incomplete (question reconstructed in the review). Best answer: The first pairing is correct\n\nKey point: LAD impairs leukocyte adhesion, CGD impairs oxidative burst and terminal complement deficiency impairs membrane-attack-complex killing.",
+  "explanation": "Recall incomplete (question reconstructed in the review). The first pairing is correct\n\nKey point: LAD impairs leukocyte adhesion, CGD impairs oxidative burst and terminal complement deficiency impairs membrane-attack-complex killing.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2538.; Critical Care Handbook reference file, PDF page 68."
   ],
@@ -58025,7 +58031,7 @@
     {
      "src": "images/exams/master-2017-2026-q662-27f1b1afe3b4.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58037,7 +58043,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall incomplete (question reconstructed in the review). Best answer: Lung consolidation, especially when dynamic air bronchograms are present\n\nKey point: Loss of aeration makes lung parenchyma resemble liver tissue on ultrasound.",
+  "explanation": "Recall incomplete (question reconstructed in the review). Lung consolidation, especially when dynamic air bronchograms are present\n\nKey point: Loss of aeration makes lung parenchyma resemble liver tissue on ultrasound.",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 215.; The Harriet Lane Handbook, 2026, PDF page 954."
   ],
@@ -58050,7 +58056,7 @@
     {
      "src": "images/exams/master-2017-2026-q663-ecc224565af2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58062,7 +58068,7 @@
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "Recall incomplete (question reconstructed in the review). Best answer: Evaluate the access limb and patient for inflow obstruction, catheter malposition, kinking, suction against the vessel wall or inadequate circulating volume\n\nKey point: CKRT alarms localize problems: access pressure reflects inflow, return pressure reflects outflow and rising TMP/filter pressure suggests membrane clotting.",
+  "explanation": "Recall incomplete (question reconstructed in the review). Evaluate the access limb and patient for inflow obstruction, catheter malposition, kinking, suction against the vessel wall or inadequate circulating volume\n\nKey point: CKRT alarms localize problems: access pressure reflects inflow, return pressure reflects outflow and rising TMP/filter pressure suggests membrane clotting.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1241.; ELSO Red Book, 6th ed., PDF page 582.; Independent current-guideline directory; These primary or society-endorsed sources were checked independently during the 2026 review. They complement—rather than replace—the page-specific library references listed under each question.; 2025 AHA/AAP Pediatric Advanced Life Support Circulation 2025; 152(suppl 2):S479–S537. DOI: 10.1161/CIR.0000000000001368 Open source; PALICC-2 executive summary Pediatric Critical Care Medicine 2023; 24:143–168. PMCID: PMC9848214 Open source; Pediatric and Adult BD/DNC Consensus Guideline Neurology 2023; 101. DOI: 10.1212/WNL.0000000000207740 Open source; Surviving Sepsis Campaign — Children Pediatric Critical Care Medicine 2020; 21:e52–e106. DOI: 10.1097/PCC.0000000000002198 Open source; Important source-specific clarifications; Saudi BD/DNC interval: the Saudi directory table specifies 12 hours between examinations for patients aged 31 days to 18 years; a 3-year-old therefore falls in the 12-hour row.; Drug confounding: a sedative or antiseizure concentration capable of suppressing examination findings must be excluded; a fixed waiting interval alone is not enough when clearance is uncertain.; Bank provenance: bank answers are reported as stored. When a bank answer conflicts with current evidence or needs context, the evidence review—not the bank answer—governs the adjudication."
   ],
@@ -58075,7 +58081,7 @@
     {
      "src": "images/exams/master-2017-2026-q664-a432fc63c990.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58142,7 +58148,7 @@
     {
      "src": "images/exams/master-2017-2026-q666-64f17d5ab74d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58173,7 +58179,7 @@
     {
      "src": "images/exams/master-2017-2026-q667-193ff1d79d68.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58203,7 +58209,7 @@
     {
      "src": "images/exams/master-2017-2026-q668-6dcc27b6c374.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58233,7 +58239,7 @@
     {
      "src": "images/exams/master-2017-2026-q669-ffc1e28d828e.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58304,7 +58310,7 @@
     {
      "src": "images/exams/master-2017-2026-q671-d37164620699.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58335,7 +58341,7 @@
     {
      "src": "images/exams/master-2017-2026-q672-ba7a47d26c17.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58366,7 +58372,7 @@
     {
      "src": "images/exams/master-2017-2026-q673-6530573a7cea.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58394,7 +58400,7 @@
     {
      "src": "images/exams/master-2017-2026-q674-96a14d50ee4b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58422,7 +58428,7 @@
     {
      "src": "images/exams/master-2017-2026-q675-9098aa61cd73.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58451,7 +58457,7 @@
     {
      "src": "images/exams/master-2017-2026-q676-5a1eba56067c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58481,7 +58487,7 @@
     {
      "src": "images/exams/master-2017-2026-q677-6d37fc9a252b.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58511,7 +58517,7 @@
     {
      "src": "images/exams/master-2017-2026-q678-a854900ec26d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58527,8 +58533,8 @@
    "D": "MAG3"
   },
   "correctAnswer": "A",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A. Renal allograft biopsy (definitive diagnosis of rejection)\n\nKey point: Doppler excludes vascular causes first.",
+  "correctAnswerText": "Renal biopsy",
+  "explanation": "A. Renal allograft biopsy (definitive diagnosis of rejection)\n\nKey point: Doppler excludes vascular causes first.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 1359  ·  Pediatric Nephrology 8e\n“Diagnosis is by allograft biopsy and assessment for donor-specific antibodies.”"
   ],
@@ -58606,7 +58612,7 @@
     {
      "src": "images/exams/master-2017-2026-q681-1df5afda5342.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58668,7 +58674,7 @@
     {
      "src": "images/exams/master-2017-2026-q683-b1b1d0d064f0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58769,7 +58775,7 @@
     {
      "src": "images/exams/master-2017-2026-q686-949444436637.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58798,7 +58804,7 @@
     {
      "src": "images/exams/master-2017-2026-q687-e6d6abc59384.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58827,7 +58833,7 @@
     {
      "src": "images/exams/master-2017-2026-q688-01695cfb8b07.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58856,7 +58862,7 @@
     {
      "src": "images/exams/master-2017-2026-q689-3d57078487e4.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -58907,8 +58913,8 @@
    "D": "CMV"
   },
   "correctAnswer": "A",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A. Acute rejection is the most likely listed choice\n\nKey point: Hepatic artery thrombosis is excluded by normal Doppler.",
+  "correctAnswerText": "Acute rejection",
+  "explanation": "A. Acute rejection is the most likely listed choice\n\nKey point: Hepatic artery thrombosis is excluded by normal Doppler.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2549  ·  Fuhrman & Zimmerman, 6e, liver transplantation\n“Children with acute rejection often remain asymptomatic, and diagnosis is suspected based on abnormal liver function studies.”"
   ],
@@ -58987,7 +58993,7 @@
     {
      "src": "images/exams/master-2017-2026-q693-0bdd570faa6a.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59153,7 +59159,7 @@
     {
      "src": "images/exams/master-2017-2026-q698-ac609fe091db.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59182,7 +59188,7 @@
     {
      "src": "images/exams/master-2017-2026-q699-436f8a0c904c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59211,7 +59217,7 @@
     {
      "src": "images/exams/master-2017-2026-q700-264109652b95.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59378,7 +59384,7 @@
     {
      "src": "images/exams/master-2017-2026-q705-037e42805771.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59408,7 +59414,7 @@
     {
      "src": "images/exams/master-2017-2026-q706-c76f33568273.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59438,7 +59444,7 @@
     {
      "src": "images/exams/master-2017-2026-q707-7ded153b7e45.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59468,7 +59474,7 @@
     {
      "src": "images/exams/master-2017-2026-q708-bd8ad504eeb9.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59498,7 +59504,7 @@
     {
      "src": "images/exams/master-2017-2026-q709-f50a60ed94cf.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q709-8a38926c0d23.jpg",
@@ -59567,7 +59573,7 @@
     {
      "src": "images/exams/master-2017-2026-q711-6250f3f9aa9c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59596,7 +59602,7 @@
     {
      "src": "images/exams/master-2017-2026-q712-a5cb9da4be8d.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59658,7 +59664,7 @@
     {
      "src": "images/exams/master-2017-2026-q714-3eea1b41e2f4.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59685,7 +59691,7 @@
     {
      "src": "images/exams/master-2017-2026-q715-d7424a85db4f.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -59712,7 +59718,7 @@
     {
      "src": "images/exams/master-2017-2026-q716-285a959f21b6.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -60144,9 +60150,9 @@
    "A": "MARS",
    "B": "CRRT"
   },
-  "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A. MARS\n\nKey point: Escalating encephalopathy requires transplant-center management, cerebral-protection measures, and evaluation for extracorporeal support.",
+  "correctAnswer": "A",
+  "correctAnswerText": "MARS",
+  "explanation": "A. MARS\n\nKey point: Escalating encephalopathy requires transplant-center management, cerebral-protection measures, and evaluation for extracorporeal support.",
   "references": [
    "PICU Handbook 2026, PDF p. 575; PREP ICU 2024, PDF p. 78."
   ],
@@ -60845,7 +60851,7 @@
   },
   "correctAnswer": null,
   "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: A. Surgical drainage and antibiotics\n\nKey point: Give IV antibiotics and obtain urgent ENT review.",
+  "explanation": "A. Surgical drainage and antibiotics\n\nKey point: Give IV antibiotics and obtain urgent ENT review.",
   "references": [
    "PICU Handbook 2026, PDF p. 638; PREP ICU 2024, PDF p. 97."
   ],
@@ -61192,7 +61198,7 @@
     {
      "src": "images/exams/master-2017-2026-q787-de8dbaa6eeb6.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61222,7 +61228,7 @@
     {
      "src": "images/exams/master-2017-2026-q788-668fd139efd7.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61247,7 +61253,7 @@
     {
      "src": "images/exams/master-2017-2026-q789-8f693aee0e91.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61277,7 +61283,7 @@
     {
      "src": "images/exams/master-2017-2026-q790-f3d6be9bc1d4.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61293,8 +61299,8 @@
    "D": "This is consistent with LCOS physiology despite preserved BP"
   },
   "correctAnswer": "D",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: D. LCOS physiology despite preserved BP\n\nKey point: Normal blood pressure does not guarantee adequate cardiac output: increased SVR and vasoactive drugs may maintain MAP while systemic flow falls.",
+  "correctAnswerText": "This is consistent with LCOS physiology despite preserved BP",
+  "explanation": "D. LCOS physiology despite preserved BP\n\nKey point: Normal blood pressure does not guarantee adequate cardiac output: increased SVR and vasoactive drugs may maintain MAP while systemic flow falls.",
   "references": [
    "Fuhrman & Zimmerman, 6e, PDF pp. 577,540"
   ],
@@ -61307,7 +61313,7 @@
     {
      "src": "images/exams/master-2017-2026-q791-53f052479a32.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61332,7 +61338,7 @@
     {
      "src": "images/exams/master-2017-2026-q792-2f4696eab11e.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61364,7 +61370,7 @@
     {
      "src": "images/exams/master-2017-2026-q793-be80d3ee7dda.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q558-0c28fd5af7bc.jpg",
@@ -61394,7 +61400,7 @@
     {
      "src": "images/exams/master-2017-2026-q794-1d6b056b6afa.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61419,7 +61425,7 @@
     {
      "src": "images/exams/master-2017-2026-q795-72bf3274acdf.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61435,8 +61441,8 @@
    "D": "Decelerating"
   },
   "correctAnswer": "D",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: D. Decelerating flow\n\nKey point: Decelerating flow reaches target pressure early, then declines as alveolar pressure rises. This can give units with longer time constants more opportunity to fill.",
+  "correctAnswerText": "Decelerating",
+  "explanation": "D. Decelerating flow\n\nKey point: Decelerating flow reaches target pressure early, then declines as alveolar pressure rises. This can give units with longer time constants more opportunity to fill.",
   "references": [
    "Fuhrman & Zimmerman, 6e, PDF p. 751 (printed p. 522); Rogers, 5e, Ch. 38, PDF p. 1117"
   ],
@@ -61449,7 +61455,7 @@
     {
      "src": "images/exams/master-2017-2026-q796-38499b6630eb.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61465,8 +61471,8 @@
    "D": "Recruitment manoeuvres"
   },
   "correctAnswer": "C",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: C. Decrease driving pressure\n\nKey point: Persistent air leak despite lung re-expansion suggests a bronchopleural/alveolopleural fistula. Lower driving and peak inspiratory pressures to reduce flow through the defect.",
+  "correctAnswerText": "↓ DP",
+  "explanation": "C. Decrease driving pressure\n\nKey point: Persistent air leak despite lung re-expansion suggests a bronchopleural/alveolopleural fistula. Lower driving and peak inspiratory pressures to reduce flow through the defect.",
   "references": [
    "Fuhrman & Zimmerman, 6e, Ch. 14/54, PDF pp. 195, 913; Grotberg et al., Critical Care Medicine (2021), review abstract"
   ],
@@ -61479,7 +61485,7 @@
     {
      "src": "images/exams/master-2017-2026-q797-a8336fcecc56.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61504,7 +61510,7 @@
     {
      "src": "images/exams/master-2017-2026-q798-4a65f9919af6.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61534,7 +61540,7 @@
     {
      "src": "images/exams/master-2017-2026-q799-62ba47638a83.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61559,7 +61565,7 @@
     {
      "src": "images/exams/master-2017-2026-q800-e51bf44284b3.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61584,7 +61590,7 @@
     {
      "src": "images/exams/master-2017-2026-q801-6af2390ce831.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61614,7 +61620,7 @@
     {
      "src": "images/exams/master-2017-2026-q802-a64fd8721941.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61639,7 +61645,7 @@
     {
      "src": "images/exams/master-2017-2026-q803-0fd7a5c0f3c6.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q165-6403a47fd581.jpg",
@@ -61672,7 +61678,7 @@
     {
      "src": "images/exams/master-2017-2026-q804-8ee4a8216077.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61697,7 +61703,7 @@
     {
      "src": "images/exams/master-2017-2026-q805-cc65b13dc9e9.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61722,7 +61728,7 @@
     {
      "src": "images/exams/master-2017-2026-q806-b7923a0f183c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q165-6403a47fd581.jpg",
@@ -61757,7 +61763,7 @@
     {
      "src": "images/exams/master-2017-2026-q807-b96a396318a3.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61773,8 +61779,8 @@
    "D": "No fixed Cr or BUN threshold; clinical context determines RRT initiation"
   },
   "correctAnswer": "D",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: D. No fixed creatinine or BUN threshold; clinical context determines RRT initiation\n\nKey point: RRT timing is determined by the trajectory and clinical indications, not a single creatinine or BUN value.",
+  "correctAnswerText": "No fixed Cr or BUN threshold; clinical context determines RRT initiation",
+  "explanation": "D. No fixed creatinine or BUN threshold; clinical context determines RRT initiation\n\nKey point: RRT timing is determined by the trajectory and clinical indications, not a single creatinine or BUN value.",
   "references": [
    "Fuhrman & Zimmerman, 6e, PDF pp. 1344-1350"
   ],
@@ -61787,7 +61793,7 @@
     {
      "src": "images/exams/master-2017-2026-q808-e07084bc30c3.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61812,7 +61818,7 @@
     {
      "src": "images/exams/master-2017-2026-q809-5d472cc04899.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61842,7 +61848,7 @@
     {
      "src": "images/exams/master-2017-2026-q810-beee56f30183.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61858,8 +61864,8 @@
    "D": "Give bolus heparin at start but no infusion"
   },
   "correctAnswer": "B",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: B. Stop systemic heparin and use regional citrate anticoagulation, if appropriate\n\nKey point: Severe thrombocytopenia increases bleeding risk; regional citrate can preserve circuit patency with less systemic anticoagulation.",
+  "correctAnswerText": "Discontinue heparin + use citrate dialysate",
+  "explanation": "B. Stop systemic heparin and use regional citrate anticoagulation, if appropriate\n\nKey point: Severe thrombocytopenia increases bleeding risk; regional citrate can preserve circuit patency with less systemic anticoagulation.",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, CRRT anticoagulation, PDF p. 1348-1349"
   ],
@@ -61872,7 +61878,7 @@
     {
      "src": "images/exams/master-2017-2026-q811-7fb20e8f2cc0.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61897,7 +61903,7 @@
     {
      "src": "images/exams/master-2017-2026-q812-28e624eed438.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61922,7 +61928,7 @@
     {
      "src": "images/exams/master-2017-2026-q813-d9b4f25d1f32.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q277-00617204dfa5.jpg",
@@ -61943,8 +61949,8 @@
    "D": "Persistent lactic acidosis needs urgent evaluation for vascular cause of graft dysfunction"
   },
   "correctAnswer": "D",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: D. Persistent lactic acidosis warrants urgent assessment for vascular or graft dysfunction\n\nKey point: Persistent lactic acidosis, coagulopathy and vasoplegia suggest inadequate liver graft function or compromised inflow/outflow rather than uncomplicated reperfusion.",
+  "correctAnswerText": "Persistent lactic acidosis needs urgent evaluation for vascular cause of graft dysfunction",
+  "explanation": "D. Persistent lactic acidosis warrants urgent assessment for vascular or graft dysfunction\n\nKey point: Persistent lactic acidosis, coagulopathy and vasoplegia suggest inadequate liver graft function or compromised inflow/outflow rather than uncomplicated reperfusion.",
   "references": [
    "Fuhrman & Zimmerman, 6e, PDF pp. 1736-1737"
   ],
@@ -61957,7 +61963,7 @@
     {
      "src": "images/exams/master-2017-2026-q814-1c586a414ca6.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -61982,7 +61988,7 @@
     {
      "src": "images/exams/master-2017-2026-q815-300e053effab.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -62007,7 +62013,7 @@
     {
      "src": "images/exams/master-2017-2026-q816-127184dc3fe9.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -62023,8 +62029,8 @@
    "D": "Lungs free / dry"
   },
   "correctAnswer": "D",
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: D. Lungs free of bronchorrhea / improved air entry\n\nKey point: Atropine is titrated to reversal of muscarinic pulmonary secretions and bronchospasm, with adequate perfusion.",
+  "correctAnswerText": "Lungs free / dry",
+  "explanation": "D. Lungs free of bronchorrhea / improved air entry\n\nKey point: Atropine is titrated to reversal of muscarinic pulmonary secretions and bronchospasm, with adequate perfusion.",
   "references": [
    "SCCM Comprehensive Critical Care: Pediatric, 3e (2025), Cholinergic toxicity, PDF p. 1180"
   ],
@@ -62037,7 +62043,7 @@
     {
      "src": "images/exams/master-2017-2026-q817-71f9530fb923.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -62067,7 +62073,7 @@
     {
      "src": "images/exams/master-2017-2026-q818-03bdcd204fc8.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -62096,7 +62102,7 @@
     {
      "src": "images/exams/master-2017-2026-q819-59e4f7990004.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -62121,7 +62127,7 @@
     {
      "src": "images/exams/master-2017-2026-q820-b2b0869e18ba.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -62146,7 +62152,7 @@
     {
      "src": "images/exams/master-2017-2026-q821-3d7e6075862c.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     },
     {
      "src": "images/exams/master-2017-2026-q268-7e23adc4c1d3.jpg",
@@ -62176,7 +62182,7 @@
     {
      "src": "images/exams/master-2017-2026-q822-b6e9bcb9e4b2.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
@@ -62201,7 +62207,7 @@
     {
      "src": "images/exams/master-2017-2026-q823-0071970b9f52.jpg",
      "label": "",
-     "caption": "Original Page"
+     "caption": ""
     }
    ]
   }
