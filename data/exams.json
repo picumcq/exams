@@ -48649,9 +48649,9 @@
    "C": "Most common in traumatic brain injury",
    "D": "Strong recommendation to start phenytoin in all traumatic patient"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Phenytoin not affect hemodynamics",
-  "explanation": "Exam answer: B. Phenytoin not affect hemodynamics\n\nBetter answer: Most early post-traumatic seizures occur within the first 24 h\n\nKey point: BTF 2019: prophylaxis is a level III recommendation to reduce early seizures.",
+  "correctAnswer": "A",
+  "correctAnswerText": "Most common seizure within first 24 hours",
+  "explanation": "Exam answer: A. Most common seizure within first 24 hours\n\nKey point: BTF 2019: prophylaxis is a level III recommendation to reduce early seizures.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5e, Post-traumatic seizures, PDF p. 497; Canadian Paediatric Society — acute head trauma, post-traumatic seizures"
   ],
@@ -60157,11 +60157,11 @@
  {
   "id": 1865,
   "title": "Master 2017–2026 Q411",
-  "scenario": "Complete heart block after congenital cardiac surgery\n\n6 months old had TOF repair earlier today and is now hypotensive with the rhythm strip shown. What is the most appropriate therapy:\n- Epinephrine 0.05 mcg/kg/min\n- NorEpinephrine 0.05 mcg/kg/min\n- Vasopressin 0.5 mU/kg/min\n- Atrial pacing at a rate of 40\n- Ventricular pacing at a rate of 140",
+  "scenario": "Complete heart block after congenital cardiac surgery\n\n6 months old had TOF repair earlier today and is now hypotensive with the rhythm strip shown. What is the most appropriate therapy:\n- Epinephrine 0.05 mcg/kg/min\n- NorEpinephrine 0.05 mcg/kg/min\n- Vasopressin 0.5 mU/kg/min\n- Atrial pacing at a rate of 140\n- Ventricular pacing at a rate of 140",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Ventricular pacing at 140/min",
-  "explanation": "Exam answer: Ventricular pacing at 140/min\n\nKey point: Postoperative arrhythmias are often driven by temperature, catecholamines, electrolytes and conduction injury.",
+  "correctAnswerText": "Atrial pacing 140/min",
+  "explanation": "Exam answer: Atrial pacing 140/min\n\nKey point: Postoperative arrhythmias are often driven by temperature, catecholamines, electrolytes and conduction injury.",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2365.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 322."
   ],
@@ -60218,9 +60218,9 @@
    "B": "Increase dobutamine to increase cardiac index to 3",
    "C": "Transfuse blood to a hemoglobin of 12 (option from the V03 book question)"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Give normal saline bolus to increase cardiac index to 3",
-  "explanation": "Exam answer: A. Give normal saline bolus to increase cardiac index to 3\n\nBetter answer: With SaO₂ 90%, CI 2.5 on dobutamine and Hb 8.2, the book answer is to transfuse to Hb ≈ 12 — the largest gain in O₂ content in cyanotic single-ventricle physiology\n\nKey point: DO₂ = CI × CaO₂; raising Hb from 8.2 to 12 increases CaO₂ by about 45%, more than a CI change from 2.5 to 3 (20%).\n\nCalculation:\nCaO₂ = 1.34 × Hb × SaO₂ + 0.003 × PaO₂\nHb 8.2: 1.34 × 8.2 × 0.9 ≈ 9.9 mL/dL\nHb 12: 1.34 × 12 × 0.9 ≈ 14.5 mL/dL (+46%)",
+  "correctAnswer": "C",
+  "correctAnswerText": "Transfuse blood to a hemoglobin of 12",
+  "explanation": "Exam answer: C. Transfuse blood to a hemoglobin of 12\n\nKey point: DO₂ = CI × CaO₂; raising Hb from 8.2 to 12 increases CaO₂ by about 45%, more than a CI change from 2.5 to 3 (20%).\n\nCalculation:\nCaO₂ = 1.34 × Hb × SaO₂ + 0.003 × PaO₂\nHb 8.2: 1.34 × 8.2 × 0.9 ≈ 9.9 mL/dL\nHb 12: 1.34 × 12 × 0.9 ≈ 14.5 mL/dL (+46%)",
   "references": [
    "V03 book question; Fuhrman & Zimmerman, 6e, single-ventricle physiology"
   ],
@@ -60455,9 +60455,9 @@
    "C": "Long-chain triglycerides",
    "D": "Albumin 20 percent"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Elimination of enteral feeding",
-  "explanation": "Exam answer: A. Elimination of enteral feeding\n\nBetter answer: Traumatic chylothorax: drain, then enteral diet with medium-chain triglycerides\n\nKey point: MCTs are absorbed into the portal vein, bypassing the thoracic duct.",
+  "correctAnswer": "B",
+  "correctAnswerText": "Medium-chain triglycerides",
+  "explanation": "Exam answer: B. Medium-chain triglycerides\n\nKey point: MCTs are absorbed into the portal vein, bypassing the thoracic duct.",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 582.; The Harriet Lane Handbook, 2026, PDF page 817."
   ],
@@ -60831,9 +60831,9 @@
    "B": "Cerebral Salt Wasting",
    "C": "SIADH"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Low sodium intake",
-  "explanation": "Exam answer: A. Low sodium intake\n\nBetter answer: Hypotonic fluid plus ADH (SIADH-type) → 3% saline\n\nKey point: D5 ½NS is hypotonic.\n\nCalculation:\n3% saline = 513 mmol/L\n2 mL/kg raises Na by about 1.5–2 mEq/L\nAim +4–6 mEq/L to stop seizures",
+  "correctAnswer": "C",
+  "correctAnswerText": "SIADH",
+  "explanation": "Exam answer: C. SIADH\n\nKey point: D5 ½NS is hypotonic.\n\nCalculation:\n3% saline = 513 mmol/L\n2 mL/kg raises Na by about 1.5–2 mEq/L\nAim +4–6 mEq/L to stop seizures",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3298.; Pediatric Nephrology, 8th ed., PDF page 1105."
   ],
@@ -61062,9 +61062,9 @@
    "B": "Both IVIG and plasmapheresis can be highly improve outcome",
    "C": "Absent peripheral reflexes"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Improve 2-4 weeks",
-  "explanation": "Exam answer: A. Improve 2-4 weeks\n\nBetter answer: Areflexia (or markedly reduced reflexes) is the hallmark\n\nKey point: Weakness reaches its nadir within 4 weeks; recovery takes weeks to months.",
+  "correctAnswer": "C",
+  "correctAnswerText": "Absent peripheral reflexes",
+  "explanation": "Exam answer: C. Absent peripheral reflexes\n\nKey point: Weakness reaches its nadir within 4 weeks; recovery takes weeks to months.",
   "references": [
    "van den Berg B et al. Nat Rev Neurol 2014; Fuhrman & Zimmerman, 6e"
   ],
@@ -61570,9 +61570,9 @@
    "D": "Increased preload increases cardiomyocyte stretch, troponin affinity for calcium and contractility",
    "E": "Sodium loading in the cardiomyocyte increases calcium co-transport, hence contractility"
   },
-  "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "No answer was marked. Best answer: Increased preload stretches myocytes, increasing troponin calcium sensitivity and contractility (Frank–Starling) — the V03 book answer\n\nKey point: Higher stroke volume lowers the reflex tachycardia.",
+  "correctAnswer": "D",
+  "correctAnswerText": "Increased preload increases cardiomyocyte stretch, troponin affinity for calcium and contractility",
+  "explanation": "Exam answer: D. Increased preload increases cardiomyocyte stretch, troponin affinity for calcium and contractility\n\nKey point: Higher stroke volume lowers the reflex tachycardia.",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Cardiovascular physiology, PDF p. 326,328"
   ],
@@ -64463,9 +64463,9 @@
    "C": "Systemic vasodilator",
    "D": "Inotropes"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Volume replacement",
-  "explanation": "Exam answer: B. Volume replacement\n\nBetter answer: Normal transpulmonary gradient with high LAP points to ventricular (or AV-valve) dysfunction → inotropes and afterload reduction, not volume\n\nKey point: Hypovolaemia gives low CVP and low LAP; high PVR gives a high TPG.\n\nCalculation:\nTPG = mean PAP (≈ CVP in Fontan) − LAP\nNormal TPG (< 6–8) + high LAP → ventricular dysfunction\nHigh TPG → PVR / pathway obstruction",
+  "correctAnswer": "D",
+  "correctAnswerText": "Inotropes",
+  "explanation": "Exam answer: D. Inotropes\n\nKey point: Hypovolaemia gives low CVP and low LAP; high PVR gives a high TPG.\n\nCalculation:\nTPG = mean PAP (≈ CVP in Fontan) − LAP\nNormal TPG (< 6–8) + high LAP → ventricular dysfunction\nHigh TPG → PVR / pathway obstruction",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 588  ·  Manual of Pediatric Cardiac Care 2e; Fuhrman & Zimmerman, 6e\n“Treatment consists of maintaining the high right-sided filling pressures (to maintain the transpulmonary gradient) and initiating inotropes and vasodilators.”"
   ],
@@ -64705,8 +64705,8 @@
   "scenario": "Burn: anterior trunk 3rd degree + right arm 2nd degree, weight 13 kg — calculate the 24-hour IV fluid.",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "No options or answer in the recall. Key point: Count only 2nd/3rd-degree areas: anterior trunk 18% + right arm 9% = 27% TBSA\n\nKey point: Parkland 4 mL/kg/%TBSA; half in 8 h from injury; children < 20–30 kg also need maintenance with dextrose.\n\nCalculation:\n4 × 13 × 27 = 1404 mL in 24 h\n702 mL first 8 h (≈ 88 mL/h), 702 mL next 16 h (≈ 44 mL/h)\n+ maintenance 10 kg × 100 + 3 × 50 = 1150 mL/day (≈ 48 mL/h)",
+  "correctAnswerText": "≈2,554 mL in 24 h (Parkland + maintenance)",
+  "explanation": "Exam answer: ≈2,554 mL in 24 h (Parkland + maintenance)\n\nKey point: Parkland 4 mL/kg/%TBSA; half in 8 h from injury; children < 20–30 kg also need maintenance with dextrose.\n\nCalculation:\n4 × 13 × 27 = 1404 mL in 24 h\n702 mL first 8 h (≈ 88 mL/h), 702 mL next 16 h (≈ 44 mL/h)\n+ maintenance 10 kg × 100 + 3 × 50 = 1150 mL/day (≈ 48 mL/h)",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2035  ·  Fuhrman & Zimmerman, 6e, pediatric burns\n“The Parkland formula was developed in 1968 by Baxter and Shires, originating from 30% to 50% TBSA flame burn experiments in dogs. They found that resuscitating with a higher volume in the first 8 …”"
   ],
