@@ -34411,11 +34411,11 @@
   "scenario": "Spastic cerebral palsy, worsening → diazepam dose increased; baclofen added 6 h ago → bradypnea + desaturation after the diazepam dose. Best action:",
   "choices": {
    "A": "D/C diazepam",
-   "B": "? Flumazenil",
+   "B": "Flumazenil",
    "C": "D/C baclofen"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "? Flumazenil",
+  "correctAnswer": "C",
+  "correctAnswerText": "D/C baclofen",
   "explanation": null,
   "references": [
    "Flumazenil prescribing information (seizure warning); Fuhrman & Zimmerman, 6e (toxicology)"
@@ -34493,8 +34493,8 @@
    "B": "Transcranial Doppler",
    "C": "Jugular venous saturation"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "NIRS",
+  "correctAnswer": "B",
+  "correctAnswerText": "Transcranial Doppler",
   "explanation": null,
   "references": [
    "BTF pediatric TBI guidelines 2019"
@@ -49097,12 +49097,12 @@
   "scenario": "Spastic cerebral palsy, worsening → diazepam dose increased; baclofen added 6 h ago → bradypnea + desaturation after the diazepam dose. Best action:",
   "choices": {
    "A": "D/C diazepam",
-   "B": "? Flumazenil",
+   "B": "Flumazenil",
    "C": "D/C baclofen"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "? Flumazenil",
-  "explanation": "Exam answer: B. ? Flumazenil\n\nKey point: Additive CNS depression from baclofen and diazepam.",
+  "correctAnswer": "C",
+  "correctAnswerText": "D/C baclofen",
+  "explanation": "Exam answer: C. D/C baclofen\n\nKey point: Additive CNS depression from baclofen and diazepam.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2345  ·  Flumazenil prescribing information (seizure warning); Fuhrman & Zimmerman, 6e (toxicology)\n“Thus, BZDs should be used judiciously until the patient response is known. Midazolam has been most often associated with this effect,93 and research in dogs has shown both negative inotropy and chronotropy, especially when …”"
   ],
@@ -49160,9 +49160,9 @@
    "B": "Transcranial Doppler",
    "C": "Jugular venous saturation"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "NIRS",
-  "explanation": "Exam answer: A. NIRS\n\nKey point: ONSD > 5.0–5.8 mm (age-dependent) correlates with raised ICP; TCD PI rises with ICP. None replaces invasive monitoring.",
+  "correctAnswer": "B",
+  "correctAnswerText": "Transcranial Doppler",
+  "explanation": "Exam answer: B. Transcranial Doppler\n\nKey point: ONSD > 5.0–5.8 mm (age-dependent) correlates with raised ICP; TCD PI rises with ICP. None replaces invasive monitoring.",
   "references": [
    "BTF pediatric TBI guidelines 2019"
   ],
