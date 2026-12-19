@@ -103,15 +103,20 @@
   "id": 5,
   "title": "PICU Final 2025 Q5",
   "scenario": "Newly diagnosed Lymphoma with lateral CXR",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "inadvertent event secondary to muscle paralysis, intubation,",
+  "choices": {
+   "A": "Tracheostomy",
+   "B": "Neuromuscular blockers",
+   "C": "Fibre-optic scope",
+   "D": "Bigger-size intubation"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Neuromuscular blockers",
   "explanation": "Exam answer: inadvertent event secondary to muscle paralysis, intubation,",
   "references": [
    "Critical Care Handbook reference file, PDF page 26.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 868."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -128,15 +133,19 @@
   "id": 6,
   "title": "PICU Final 2025 Q6",
   "scenario": "30 months old, JET vs SVT (HR 185, no P wave in attached ecg) & high LAP 17",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "atrial pacing 190, albumin bolus, synchronized CV",
+  "choices": {
+   "A": "Atrial pacing 190",
+   "B": "Epinephrine",
+   "C": "Dopamine"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Atrial pacing 190",
   "explanation": "Exam answer: atrial pacing 190, albumin bolus, synchronized CV",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 313.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2348.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -178,15 +187,17 @@
   "id": 8,
   "title": "PICU Final 2025 Q8",
   "scenario": "Patient with acute febrile illness (vomiting and diarrhea for 2 days) he has wheezy chest (arterial line waves with respiratory wave > drop during inspirations): Pulsus paradoxus",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Pulsus paradoxus",
+  "choices": {
+   "A": "Hypovolemia (pulsus paradoxus)"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Hypovolemia (pulsus paradoxus)",
   "explanation": "Exam answer: Pulsus paradoxus",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1431.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1345."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -353,15 +364,19 @@
   "id": 15,
   "title": "PICU Final 2025 Q15",
   "scenario": "Pulseless Torsades de pointes",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "defibrillator",
+  "choices": {
+   "A": "Mg",
+   "B": "NaHCO₃",
+   "C": "Defibrillator"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Mg",
   "explanation": "Exam answer: defibrillator",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 349.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 640.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -403,15 +418,17 @@
   "id": 17,
   "title": "PICU Final 2025 Q17",
   "scenario": "Sickler with MRI",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "ADEM"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "ADEM",
   "explanation": "Exam answer: ADEM\n\nAcute disseminated encephalomyelitis",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1191.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1819."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -503,15 +520,18 @@
   "id": 21,
   "title": "PICU Final 2025 Q21",
   "scenario": "Typical scenario, diagnosis",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "HLH",
+   "B": "Sepsis"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "HLH",
   "explanation": "Exam answer: HLH",
   "references": [
    "Critical Care Handbook reference file, PDF page 166.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1652."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -603,15 +623,17 @@
   "id": 26,
   "title": "PICU Final 2025 Q26",
   "scenario": "Other question of unknown amount of TCA with co-ingestion of benzo (scenario goes with TCA)",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "alkalization to increase protein binding of the drug to decrease the toxicity",
+  "choices": {
+   "A": "Alkalinization to increase protein binding and decrease toxicity"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Alkalinization to increase protein binding and decrease toxicity",
   "explanation": "Exam answer: alkalization to increase protein binding of the drug to decrease the toxicity",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2229.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1025.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -703,15 +725,20 @@
   "id": 30,
   "title": "PICU Final 2025 Q30",
   "scenario": "2 weeks post trauma with left side chest total opacity management",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "elimination of enteral feeding, MCT diet",
+  "choices": {
+   "A": "Elimination of enteral feeding",
+   "B": "Medium-chain triglycerides",
+   "C": "Long-chain triglycerides",
+   "D": "Albumin 20 percent"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Medium-chain triglycerides",
   "explanation": "Exam answer: elimination of enteral feeding, MCT diet",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 582.; The Harriet Lane Handbook, 2026, PDF page 817."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -728,15 +755,18 @@
   "id": 31,
   "title": "PICU Final 2025 Q31",
   "scenario": "TPN with hyperkalemia high K 6, next",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "stop TPN",
+  "choices": {
+   "A": "Stop TPN",
+   "B": "Start calcium chloride"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Stop TPN",
   "explanation": "Exam answer: stop TPN",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3006.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1049."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -803,15 +833,20 @@
   "id": 34,
   "title": "PICU Final 2025 Q34",
   "scenario": "Calculation of DO2",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Oxygen delivery formula",
+  "choices": {
+   "A": "260",
+   "B": "300",
+   "C": "390",
+   "D": "420"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "390",
   "explanation": "Exam answer: Oxygen delivery formula",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1962.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 327."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -853,15 +888,19 @@
   "id": 36,
   "title": "PICU Final 2025 Q36",
   "scenario": "Brain death scenario with high phenobarbital level",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "repeat after 24 - 48 hours",
+  "choices": {
+   "A": "processed with brain death",
+   "B": "repeat phenobarbital level after 24-48 hours",
+   "C": "CT scan"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "repeat phenobarbital level after 24-48 hours",
   "explanation": "Exam answer: repeat after 24 - 48 hours",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2063.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 275.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -878,15 +917,17 @@
   "id": 37,
   "title": "PICU Final 2025 Q37",
   "scenario": "Diaphragm rupture question with coronal view of chest and abdomen",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Diaphragmatic rupture"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Diaphragmatic rupture",
   "explanation": "Exam answer: Diaphragmatic rupture",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1089.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2107."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -953,15 +994,19 @@
   "id": 40,
   "title": "PICU Final 2025 Q40",
   "scenario": "Parkland formua 10 kg, 30% burn, total 24 hours fluids",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "2200",
+   "B": "1200",
+   "C": "1500"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "2200",
   "explanation": "Exam answer: 2200",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1111.; The Harriet Lane Handbook, 2026, PDF page 81."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -978,15 +1023,17 @@
   "id": 41,
   "title": "PICU Final 2025 Q41",
   "scenario": "Oil burn with strider and change in voice",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "intubation",
+  "choices": {
+   "A": "Endotracheal intubation"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Endotracheal intubation",
   "explanation": "Exam answer: intubation",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1107.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2052.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1003,15 +1050,19 @@
   "id": 42,
   "title": "PICU Final 2025 Q42",
   "scenario": "AML with WBC 150k, and bilateral infiltrates in CXR",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Leukostasis",
+  "choices": {
+   "A": "Plasma exchange",
+   "B": "Leukoreduction",
+   "C": "CRRT"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Leukoreduction",
   "explanation": "Exam answer: Leukostasis",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 865.; Critical Care Handbook reference file, PDF page 24."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1078,15 +1129,20 @@
   "id": 45,
   "title": "PICU Final 2025 Q45",
   "scenario": "Vancomycin toxicity",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "high flux dialysis",
+  "choices": {
+   "A": "Standard dialysis",
+   "B": "Peritoneal dialysis",
+   "C": "High Flux dialysis",
+   "D": "CRRT"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "High Flux dialysis",
   "explanation": "Exam answer: high flux dialysis",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1238.; The Harriet Lane Handbook, 2026, PDF page 1328."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1228,15 +1284,19 @@
   "id": 51,
   "title": "PICU Final 2025 Q51",
   "scenario": "ARDS scenario pathophysiology",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "intrapulmonary shunt",
+  "choices": {
+   "A": "Intrapulmonary shunt",
+   "B": "VQ mismatch",
+   "C": "Hypoventilation"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Intrapulmonary shunt",
   "explanation": "Exam answer: intrapulmonary shunt",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1535.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 733.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1278,15 +1338,19 @@
   "id": 53,
   "title": "PICU Final 2025 Q53",
   "scenario": "Intubated asthma with capnography showing air trapping",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "decrease rate",
+  "choices": {
+   "A": "Decrease vent rate",
+   "B": "Increase PEEP",
+   "C": "Increase vent rate"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Decrease vent rate",
   "explanation": "Exam answer: decrease rate",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 222.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1124.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1378,15 +1442,19 @@
   "id": 57,
   "title": "PICU Final 2025 Q57",
   "scenario": "PSV for extubation non comfortable with trigger -2 in the photo",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "change triggers",
+  "choices": {
+   "A": "Call RT to change circuit",
+   "B": "Change trigger",
+   "C": "Return to controlled ventilation"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Change trigger",
   "explanation": "Exam answer: change triggers",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1123.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 236."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1403,15 +1471,19 @@
   "id": 58,
   "title": "PICU Final 2025 Q58",
   "scenario": "4 kg infant with TV 25 ml in question (30 ml in ventilator photo 😬), flow graph doesn’t reach base line",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "obstructive, restrictive, high TV,",
+  "choices": {
+   "A": "Obstructive lung disease",
+   "B": "Restrictive lung disease",
+   "C": "High TV for age"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Obstructive lung disease",
   "explanation": "Exam answer: obstructive, restrictive, high TV,",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1430.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 694."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1428,15 +1500,17 @@
   "id": 59,
   "title": "PICU Final 2025 Q59",
   "scenario": "Post abdominal surgery, received morphine low K and Xr showing gaseous bowel",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "ileus",
+  "choices": {
+   "A": "Ileus"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Ileus",
   "explanation": "Exam answer: ileus",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1030.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3022."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1453,15 +1527,18 @@
   "id": 60,
   "title": "PICU Final 2025 Q60",
   "scenario": "Neonate with heart block and severe signs of septic shock with air under diaphragm and perforated bowel",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "stabilize patient and call surgeon, transcutaneous pacing, permanent pacemaker",
+  "choices": {
+   "A": "Stabilize and call surgeon",
+   "B": "Transcutaneous permanent pacing"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Stabilize and call surgeon",
   "explanation": "Exam answer: stabilize patient and call surgeon, transcutaneous pacing, permanent pacemaker",
   "references": [
    "The Harriet Lane Handbook, 2026, PDF page 705.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2864."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1478,15 +1555,19 @@
   "id": 61,
   "title": "PICU Final 2025 Q61",
   "scenario": "Vascular ring probably",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "require tracheostomy",
+  "choices": {
+   "A": "Tracheostomy maybe required later",
+   "B": "respiratory failure will resolved after OR quickly",
+   "C": "Post operative will be cyanotic"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Tracheostomy may be required later",
   "explanation": "Exam answer: require tracheostomy",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 120.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 746."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1503,15 +1584,19 @@
   "id": 62,
   "title": "PICU Final 2025 Q62",
   "scenario": "Hx of recurrent abscesses with pictures of abscess in the bilateral forearm",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "CGD",
+   "B": "SCID",
+   "C": "Hyper IgM"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "CGD",
   "explanation": "Exam answer: CGD",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 511.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2537."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1528,15 +1613,19 @@
   "id": 63,
   "title": "PICU Final 2025 Q63",
   "scenario": "TSS abx",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "ceftriaxone, vanco, clinda",
+  "choices": {
+   "A": "vancomycin ceftriaxone clindamycin",
+   "B": "Clindamycin, Gentamicin, Flagyl",
+   "C": "Vancomycin, Tazocin"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "vancomycin ceftriaxone clindamycin",
   "explanation": "Exam answer: ceftriaxone, vanco, clinda",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 524.; AAP Red Book, 2024, PDF page 845."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1578,15 +1667,17 @@
   "id": 65,
   "title": "PICU Final 2025 Q65",
   "scenario": "10 Year with soft palate penetration trauma",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "retropharyngeal air",
+  "choices": {
+   "A": "Retropharyngeal air"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Retropharyngeal air",
   "explanation": "Exam answer: retropharyngeal air",
   "references": [
    "The Harriet Lane Handbook, 2026, PDF page 209.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2111."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1603,15 +1694,19 @@
   "id": 66,
   "title": "PICU Final 2025 Q66",
   "scenario": "Strider, sick looking, diffuse wheezes (epiglottitis)",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "intubation",
+  "choices": {
+   "A": "Examine the throat",
+   "B": "Lateral neck X-ray",
+   "C": "Intubation in OR"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "Intubation in OR",
   "explanation": "Exam answer: intubation",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 124.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 713."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1628,15 +1723,19 @@
   "id": 67,
   "title": "PICU Final 2025 Q67",
   "scenario": "Lateral CXR with limited neck movement",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "retropharyngeal abscess, epiglottitis",
+  "choices": {
+   "A": "Tracheobronchitis",
+   "B": "Epiglottitis",
+   "C": "Retropharyngeal abscess"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Epiglottitis",
   "explanation": "Exam answer: retropharyngeal abscess, epiglottitis",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 126.; The Harriet Lane Handbook, 2026, PDF page 947."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1653,15 +1752,20 @@
   "id": 68,
   "title": "PICU Final 2025 Q68",
   "scenario": "Sepsis — IL-6 / IL-2",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "IL -2",
+   "B": "IL-6",
+   "C": "IL-8",
+   "D": "IL-10"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "IL-6",
   "explanation": "Exam answer: IL-6\n\nRecall incomplete (question reconstructed in the review). IL-6",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1797.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2575."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1703,15 +1807,17 @@
   "id": 70,
   "title": "PICU Final 2025 Q70",
   "scenario": "Post Norwood, SaO₂ 94%, FiO₂ 40% — wean FiO₂",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Wean FiO2",
+  "choices": {
+   "A": "↓ FiO₂ to 0.21"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "↓ FiO₂ to 0.21",
   "explanation": "Exam answer: Wean FiO2",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2390.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 600.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1728,15 +1834,17 @@
   "id": 71,
   "title": "PICU Final 2025 Q71",
   "scenario": "MRI, increased BP — PRES",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "PRES"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "PRES",
   "explanation": "Exam answer: PRES",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3479.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1062."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1753,15 +1861,18 @@
   "id": 72,
   "title": "PICU Final 2025 Q72",
   "scenario": "Urosepsis + CXR — pulmonary edema",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Pulmonary edema",
+   "B": "Hypoperfusion"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Pulmonary edema",
   "explanation": "Exam answer: Pulmonary edema\n\nRecall incomplete (question reconstructed in the review). Pulmonary edema",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1631.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 833."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1803,15 +1914,19 @@
   "id": 74,
   "title": "PICU Final 2025 Q74",
   "scenario": "Ultrasound for vascular access — 7–10 vs 10–13 (written Hz)",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "10-13 MHz",
+  "choices": {
+   "A": "1-3 Hz",
+   "B": "3-5",
+   "C": "7-13"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "7-13",
   "explanation": "Exam answer: 10-13 MHz\n\nRecall incomplete (question reconstructed in the review). A high-frequency linear transducer, commonly about 10-15 MHz depending on depth and child size",
   "references": [
    "The Harriet Lane Handbook, 2026, PDF page 119.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 209."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1828,15 +1943,17 @@
   "id": 75,
   "title": "PICU Final 2025 Q75",
   "scenario": "Chest US barcode — insert chest tube; lung point sketch",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Insert chest tube",
+  "choices": {
+   "A": "Pneumothorax"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Pneumothorax",
   "explanation": "Exam answer: Insert chest tube\n\nIn an unstable child, immediately decompress suspected tension pneumothorax and place a chest drain",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 215.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 196."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1853,15 +1970,19 @@
   "id": 76,
   "title": "PICU Final 2025 Q76",
   "scenario": "Post appendectomy on half-normal saline, low Na",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Low sodium intake",
+   "B": "Cerebral Salt Wasting",
+   "C": "SIADH"
+  },
+  "correctAnswer": "C",
   "correctAnswerText": "SIADH",
   "explanation": "Exam answer: SIADH",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3298.; Pediatric Nephrology, 8th ed., PDF page 1105."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1878,15 +1999,18 @@
   "id": 77,
   "title": "PICU Final 2025 Q77",
   "scenario": "Hypernatremic dehydration with convulsion — cerebral hemorrhage or CVT (Na 160",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Cerebral hypoperfusion or CVT was considered",
+  "choices": {
+   "A": "Sagittal sinus thrombosis",
+   "B": "Hemorrhage"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Sagittal sinus thrombosis",
   "explanation": "Exam answer: Cerebral hypoperfusion or CVT was considered\n\nRecall incomplete (question reconstructed in the review). Cerebral venous sinus thrombosis should be considered, while cerebral edema from overly rapid correction is another major concern",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1249.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3273."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
