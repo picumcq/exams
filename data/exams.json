@@ -46905,11 +46905,16 @@
  {
   "id": 1526,
   "title": "Master 2017–2026 Q72",
-  "scenario": "Ventilator flow waveform:\nA. Asynchrony\nB. Agitation",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Asynchrony",
-  "explanation": "Exam answer: A. Asynchrony\n\nKey point: Expiratory flow not returning to zero before the next breath = air trapping (auto-PEEP).",
+  "scenario": "Ventilator flow waveform:\nThis scalar is consistent with which of the following?",
+  "choices": {
+   "A": "Decrease airway resistance",
+   "B": "Increase lung compliance",
+   "C": "Flow asynchrony",
+   "D": "Agitation"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "Flow asynchrony",
+  "explanation": "Exam answer: C. Flow asynchrony\n\nKey point: Expiratory flow not returning to zero before the next breath = air trapping (auto-PEEP).",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 911  ·  Fuhrman & Zimmerman, 6e, mechanical ventilation\n“The most common form of flow asynchrony occurs when the patient’s demand exceeds the delivered flow. The pressure-time curve in ventilator graphics display can be useful in assessing flow asynchrony.”"
   ],
@@ -46922,7 +46927,7 @@
    "Answer recorded: Promotion 2022 · Q18 — red underlined option in the recall (all copies)",
    "Also asked: Promotion 2024 Q3 (similarity 0.592)"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -61102,11 +61107,16 @@
  {
   "id": 1887,
   "title": "Master 2017–2026 Q433",
-  "scenario": "Progressive post-URTI weakness\n\nProgressive weakness after URTI, nasal tone and absent soft palate movement next management:\nA. Elective intubation",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Elective intubation",
-  "explanation": "Exam answer: A. Elective intubation\n\nKey point: Pattern suggests GBS; planned intubation avoids crash airway.",
+  "scenario": "Progressive post-URTI weakness\n\nProgressive weakness after URTI, nasal tone and absent soft palate movement. Next management?",
+  "choices": {
+   "A": "Chest physiotherapy",
+   "B": "Elective tracheal intubation",
+   "C": "Incentive spirometry",
+   "D": "Measurement of arterial blood gas"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Elective tracheal intubation",
+  "explanation": "Exam answer: B. Elective tracheal intubation\n\nKey point: Pattern suggests GBS; planned intubation avoids crash airway.",
   "references": [
    "Rogers 5e, PDF p. 1645  ·  Fuhrman & Zimmerman, 6e, acute neuromuscular disease\n“Nasal speech, gurgling sounds, difficulty in swallowing, or protrusion of the tongue indicates significant bulbar muscle involvement and imminent airway obstruction and ventilatory failure.”"
   ],
@@ -61118,7 +61128,7 @@
    "Answer recorded: Promotion 2022 · Q56 — red underlined option in the recall (all copies)",
    "Also asked: Promotion 2024 Q5 (similarity 0.523)"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -63294,11 +63304,16 @@
  {
   "id": 1950,
   "title": "Master 2017–2026 Q496",
-  "scenario": "Myocarditis and iron overload\n\nA 10 year old male with known β thalassemia on frequent transfusion and chelation Q27 therapy. He presents with a 3-day history of flu symptoms. Patient was admitted to Pediatric intensive care. He was ill looking with respiratory distress and hepatomegaly . Heart rate 140 beat/min Tempreture 38.5°C Respiratory rate 60 breath/min Blood pressure 85/50 mmHg What is the most likely diagnosis ?\nA-Anemia\nB-Pneumonia\nC- Myocarditis\nD- Iron overload",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "C- Myocarditis",
-  "explanation": "Exam answer: C- Myocarditis\n\nKey point: A viral prodrome followed by acute ventricular dysfunction favors myocarditis.\n\nCalculation:\nCardiac T2* MRI:\n> 20 ms normal\n10–20 ms moderate iron\n< 10 ms severe → high heart-failure risk",
+  "scenario": "Myocarditis and iron overload\n\nA 10 year old male with known β thalassemia on frequent transfusion and chelation Q27 therapy. He presents with a 3-day history of flu symptoms. Patient was admitted to Pediatric intensive care. He was ill looking with respiratory distress and hepatomegaly . Heart rate 140 beat/min Tempreture 38.5°C Respiratory rate 60 breath/min Blood pressure 85/50 mmHg What is the most likely diagnosis ?",
+  "choices": {
+   "A": "Anemia",
+   "B": "Pneumonia",
+   "C": "Myocarditis",
+   "D": "Iron overload"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "Myocarditis",
+  "explanation": "Exam answer: C. Myocarditis\n\nKey point: A viral prodrome followed by acute ventricular dysfunction favors myocarditis.\n\nCalculation:\nCardiac T2* MRI:\n> 20 ms normal\n10–20 ms moderate iron\n< 10 ms severe → high heart-failure risk",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 1550.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 335."
   ],
@@ -63309,7 +63324,7 @@
    "Final 2026 Q7 (shown above · yellow highlight in V01): C- Myocarditis",
    "Answer recorded: Final 2026 · Q7 — yellow highlight in V01"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -66891,11 +66906,16 @@
  {
   "id": 2060,
   "title": "Master 2017–2026 Q606",
-  "scenario": "Embedded Q31. An 11-year-old boy with hemophilia A sustains significant chest wall trauma in a motor vehicle collision. After thoracostomy for a right pneumothorax, he has bloody output from the chest tube. He has received transfusions multiple times in the past and is known to have inhibitors to factor VIII. Which of the following treatments should be administered?\nA. Cryoprecipitate\nB. Factor XI concentrate [Remaining options are cropped in V01.]",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "A- recombinant factor VIIa",
-  "explanation": "Exam answer: A- recombinant factor VIIa\n\nKey point: Hematologic emergencies are driven by the bleeding or thrombotic phenotype and the specific missing or inhibited pathway.",
+  "scenario": "An 11-year-old boy with hemophilia A sustains significant chest wall trauma in a motor vehicle collision. After thoracostomy for a right pneumothorax, he has bloody output from the chest tube. He has received transfusions multiple times in the past and is known to have inhibitors to factor VIII. Which of the following treatments should be administered?",
+  "choices": {
+   "A": "Cryoprecipitate",
+   "B": "Factor XI concentrate",
+   "C": "Recombinant factor VIIa",
+   "D": "Fresh frozen plasma"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "Recombinant factor VIIa",
+  "explanation": "Exam answer: C. Recombinant factor VIIa\n\nKey point: Hematologic emergencies are driven by the bleeding or thrombotic phenotype and the specific missing or inhibited pathway.",
   "references": [
    "Harriet Lane Handbook, 2026, PDF page 532.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 811."
   ],
@@ -66909,7 +66929,7 @@
    "Answer recorded: “Correct answer” in V02",
    "Also asked: Promotion 2024 Q7 (similarity 0.534)"
   ],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
