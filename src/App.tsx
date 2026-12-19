@@ -10,6 +10,7 @@ import type { ClinicalDataBlock, Question, QuestionFigure } from "@/types/questi
 import { examGroups, type ExamGroup } from "./groups";
 import StatsView from "./StatsView";
 
+declare const __BUILD_DATE__: string;
 type Mode = "study" | "test";
 type Tab = "today" | "library" | "sessions" | "more";
 type AnswerState = "correct" | "incorrect" | "revealed" | "unkeyed";
@@ -177,6 +178,7 @@ export default function App() {
               <div className="hero-top"><p className="eyebrow">{today}</p><button className="search-fab glass" onClick={() => setSearchOpen(true)} aria-label="Search all questions"><Search size={21} /></button></div>
               <h1>Old exams.<br /><span className="grad-text">Real questions.</span></h1>
               <p className="subtitle">PICU Final & Promotion · Master 2017–2026 · offline</p>
+              <p className="last-update"><span className="last-update-dot" aria-hidden />Last update: {__BUILD_DATE__}</p>
             </header>
 
             <section className="hero-card rise" style={stagger(1)}>
