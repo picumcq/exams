@@ -6331,9 +6331,9 @@
    "A": "Ca gluconate",
    "B": "KCl"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Ca gluconate).",
-  "explanation": "Exam answer: A. Ca gluconate).",
+  "correctAnswer": "B",
+  "correctAnswerText": "KCl",
+  "explanation": "Exam answer: B. KCl",
   "references": [
    "Fuhrman & Zimmerman, 6e (potassium disorders)"
   ],
@@ -39824,9 +39824,9 @@
    "A": "Ca gluconate",
    "B": "KCl"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Ca gluconate",
-  "explanation": "Exam answer: A. Ca gluconate\n\nKey point: Hypokalemia is treated with K⁺ (oral, or IV 0.25–0.5 mEq/kg over 1–2 h for severe cases); calcium gluconate is for hyperkalemia.\n\nCalculation:\nIV KCl 0.25–0.5 mEq/kg over 1–2 h\nmax 1 mEq/kg/h with monitoring",
+  "correctAnswer": "B",
+  "correctAnswerText": "KCl",
+  "explanation": "Exam answer: B. KCl\n\nKey point: Hypokalemia is treated with K⁺ (oral, or IV 0.25–0.5 mEq/kg over 1–2 h for severe cases); calcium gluconate is for hyperkalemia.\n\nCalculation:\nIV KCl 0.25–0.5 mEq/kg over 1–2 h\nmax 1 mEq/kg/h with monitoring",
   "references": [
    "Rogers 5e, PDF p. 3226  ·  Fuhrman & Zimmerman, 6e (potassium disorders)\n“Early potassium replacement is important to correct the deficit.”"
   ],
