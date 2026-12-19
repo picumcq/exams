@@ -2,7 +2,7 @@
  {
   "id": 1,
   "title": "PICU Final 2025 Q1",
-  "scenario": "Hypoparathyrodism (received 2 iv Ca gluconate), labs: (low iCa, high PO4 4+, low Mg 0.5) next step",
+  "scenario": "Hypoparathyroidism (received 2 iv Ca gluconate), labs: (low iCa, high PO4 4+, low Mg 0.5) next step",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "mg correction, IV calcium",
@@ -352,7 +352,7 @@
  {
   "id": 15,
   "title": "PICU Final 2025 Q15",
-  "scenario": "Pulseless Dorsades de point",
+  "scenario": "Pulseless Torsades de pointes",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "defibrillator",
@@ -905,8 +905,8 @@
   "scenario": "Scenario of trauma",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "?TV rupture",
-  "explanation": "Exam answer: ?TV rupture\n\nToo little of the question was recalled to judge. Neither diagnosis can be selected reliably from the surviving recall",
+  "correctAnswerText": "?TV rupture; ? LPA thrombosis",
+  "explanation": "Exam answer: ?TV rupture; ? LPA thrombosis\n\nToo little of the question was recalled to judge. Neither diagnosis can be selected reliably from the surviving recall",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1350.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3171."
   ],
@@ -1630,8 +1630,8 @@
   "scenario": "Lateral CXR with limited neck movement",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "retropharyngeal abscess, epiflglottitia",
-  "explanation": "Exam answer: retropharyngeal abscess, epiflglottitia",
+  "correctAnswerText": "retropharyngeal abscess, epiglottitis",
+  "explanation": "Exam answer: retropharyngeal abscess, epiglottitis",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 126.; The Harriet Lane Handbook, 2026, PDF page 947."
   ],
@@ -6510,9 +6510,9 @@
    "A": "MRA",
    "B": "Conventional catheter angiography"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "MRA",
-  "explanation": "Exam answer: A. MRA).\n\nCatheter (digital subtraction) angiography is the gold standard",
+  "correctAnswer": "B",
+  "correctAnswerText": "Conventional catheter angiography",
+  "explanation": "Exam answer: B. Conventional catheter angiography\n\nCatheter (digital subtraction) angiography is the gold standard",
   "references": [
    "AHA/ASA stroke in children statement 2019"
   ],
@@ -9020,7 +9020,7 @@
  {
   "id": 339,
   "title": "PICU Final 2024 Q31",
-  "scenario": "Pt post Cardiac surgery Developed tachycardia 190 ECG (lt. looks JET) He is on milrinone ,Epinephrine , dopamine 10mg/kg/hr! Vital: T 39, What is your mangement:",
+  "scenario": "Pt post Cardiac surgery Developed tachycardia 190 ECG (lt. looks JET) He is on milrinone ,Epinephrine , dopamine 10mg/kg/hr! Vital: T 39, What is your management:",
   "choices": {
    "A": "Bolus of amiodarone",
    "B": "Atrial Pacing",
@@ -9448,7 +9448,7 @@
  {
   "id": 353,
   "title": "PICU Final 2024 Q45",
-  "scenario": "Case of thalassemia on chronic blood transfusions and iron chaleting therapy, came with URTI symptoms for 3 days in shock and febrile, he had 3 cm BCM hepatomegaly , CXR showed cardiomegaly with mild infiltration. What is cause of this finding :",
+  "scenario": "Case of thalassemia on chronic blood transfusions and iron chelating therapy, came with URTI symptoms for 3 days in shock and febrile, he had 3 cm BCM hepatomegaly , CXR showed cardiomegaly with mild infiltration. What is cause of this finding :",
   "choices": {
    "A": "Myocarditis",
    "B": "Iron overload",
@@ -9484,7 +9484,7 @@
   "title": "PICU Final 2024 Q46",
   "scenario": "Patient had different reading of BP upper limb is higher than lower limbs, want to insert Arterial line what is the best side",
   "choices": {
-   "A": "RT redial",
+   "A": "RT radial",
    "B": "LT radial",
    "C": "RT femoral",
    "D": "LT femoral"
@@ -10284,7 +10284,7 @@
   "choices": {
    "A": "LMA different sizes",
    "B": "ability to seal the mask",
-   "C": "gluidoscope",
+   "C": "Glidescope",
    "D": "fiberoptic"
   },
   "correctAnswer": "B",
@@ -11490,11 +11490,11 @@
  {
   "id": 422,
   "title": "PICU Final 2024 Q114",
-  "scenario": "patient with JET you want to sedate what is the best sedation ? precedix",
+  "scenario": "patient with JET you want to sedate what is the best sedation ? Precedex (dexmedetomidine)",
   "choices": {},
   "correctAnswer": "D",
-  "correctAnswerText": "Dexmetometidine",
-  "explanation": "Exam answer: D. Dexmetometidine",
+  "correctAnswerText": "Dexmedetomidine",
+  "explanation": "Exam answer: D. Dexmedetomidine",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2348.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 531."
   ],
@@ -11520,7 +11520,7 @@
  {
   "id": 423,
   "title": "PICU Final 2024 Q115",
-  "scenario": "action of precedix : central 2 agonist",
+  "scenario": "action of Precedex (dexmedetomidine) : central 2 agonist",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Central alpha-2 agonist.",
@@ -12740,8 +12740,8 @@
   "scenario": "VT with pulse.",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Synchronised",
-  "explanation": "Exam answer: Synchronised\n\nSynchronized cardioversion for unstable VT with a pulse",
+  "correctAnswerText": "Synchronised (2 J/kg)",
+  "explanation": "Exam answer: Synchronised (2 J/kg)\n\nSynchronized cardioversion for unstable VT with a pulse",
   "references": [
    "SCCM Comprehensive Critical Care: Pediatric, 3e (2025), Electrical cardioversion, PDF p. 1380; AHA/AAP PALS 2025 tachyarrhythmia algorithm, Box 11"
   ],
@@ -15000,7 +15000,7 @@
  {
   "id": 554,
   "title": "PICU Final 2026 Q7",
-  "scenario": "A 10 year old male with known β thalassemia on frequent transfusion and chelation Q27 therapy. He presents with a 3-day history of flu symptoms. Patient was admitted to Pediatric intensive care. He was ill looking with respiratory distress and hepatomegaly . Heart rate 140 beat/min Tempreture 38.5°C Respiratory rate 60 breath/min Blood pressure 85/50 mmHg What is the most likely diagnosis ?",
+  "scenario": "A 10 year old male with known β thalassemia on frequent transfusion and chelation therapy. He presents with a 3-day history of flu symptoms. Patient was admitted to Pediatric intensive care. He was ill looking with respiratory distress and hepatomegaly . Heart rate 140 beat/min Temperature 38.5°C Respiratory rate 60 breath/min Blood pressure 85/50 mmHg What is the most likely diagnosis ?",
   "choices": {
    "A": "Anemia",
    "B": "Pneumonia",
@@ -16550,7 +16550,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Amylase",
-  "explanation": "Serum lipase is preferred",
+  "explanation": "Serum lipase is preferred where offered; among these options, amylase.",
   "references": [
    "PICU Handbook 2026, PDF p. 625; PREP ICU 2024, PDF p. 87."
   ],
@@ -18197,7 +18197,10 @@
   "id": 700,
   "title": "PICU Promotion 2022 Q34",
   "scenario": "ICP wave form:",
-  "choices": {},
+  "choices": {
+   "A": "poor brain compliance",
+   "B": "EVD mal-positioned"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Poor brain compliance",
   "explanation": "Exam answer: A. Poor brain compliance.",
@@ -18205,7 +18208,7 @@
    "Fuhrman & Zimmerman, 6e, ICP monitoring"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2022",
   "category": "PICU Promotion 2022",
   "visuals": {
@@ -22707,8 +22710,8 @@
   "scenario": "Norepinephrine in TBI.",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "No options or answer in the recall. Key point: Norepinephrine raises MAP and CPP",
+  "correctAnswerText": "increase auto-regulation",
+  "explanation": "Exam answer: increase auto-regulation\n\nKey point: Norepinephrine raises MAP and CPP",
   "references": [
    "BTF pediatric TBI guidelines 2019"
   ],
@@ -22761,8 +22764,8 @@
   "scenario": "Calculate CPP.",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "No options or answer in the recall. Key point: CPP = MAP − ICP",
+  "correctAnswerText": "MAP - ICP",
+  "explanation": "Exam answer: MAP - ICP\n\nKey point: CPP = MAP − ICP",
   "references": [
    "BTF pediatric TBI guidelines 2019"
   ],
@@ -24596,7 +24599,7 @@
   "title": "PICU Final 2023 Q16",
   "scenario": "Patient present to ER with history of refuse feeding for 1 day, toxic look, febrile, limited neck movement , most likely diagnosis :",
   "choices": {
-   "A": "Traceobronchitis",
+   "A": "Tracheobronchitis",
    "B": "Epiglottitis",
    "C": "Retropharyngeal abscess"
   },
@@ -25008,7 +25011,7 @@
  {
   "id": 961,
   "title": "PICU Final 2023 Q31",
-  "scenario": "Pt presented with ingested of unknown amount of iron pills , he vomited and lethargic Xray showed multiple opacities on the stomach and intestine What is your next step in mangement :",
+  "scenario": "Pt presented with ingested of unknown amount of iron pills , he vomited and lethargic Xray showed multiple opacities on the stomach and intestine What is your next step in management :",
   "choices": {},
   "correctAnswer": "C",
   "correctAnswerText": "IV deferoxamine.",
@@ -25058,7 +25061,7 @@
  {
   "id": 963,
   "title": "PICU Final 2023 Q33",
-  "scenario": "Pt post Cardiac surgery Developed tachycardia 190 ECG(lt. looks JET) He is on milrinone ,Epinephrine , dopamine 10mg/kg/hr Vital : T 39 What is your mangement :",
+  "scenario": "Pt post Cardiac surgery Developed tachycardia 190 ECG(lt. looks JET) He is on milrinone ,Epinephrine , dopamine 10mg/kg/hr Vital : T 39 What is your management :",
   "choices": {
    "A": "Bolus of amiodarone",
    "B": "Atrial Pacing",
@@ -26106,7 +26109,7 @@
  {
   "id": 1001,
   "title": "PICU Final 2023 Q71",
-  "scenario": "Scenario of GBS , mangement:",
+  "scenario": "Scenario of GBS , management:",
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "IVIG",
@@ -26131,7 +26134,7 @@
  {
   "id": 1002,
   "title": "PICU Final 2023 Q72",
-  "scenario": "case of SCD presented with hemiplagia , mangement :",
+  "scenario": "case of SCD presented with hemiplagia , management :",
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "Exchange transfusion",
@@ -26461,12 +26464,12 @@
   "scenario": "patient known case of pheochromocytoma underwent OR for resection , he got his anti- hypertensive medication 3 days prior to OR , given 2 medications during OR , presented with severe hypotension , what to do :",
   "choices": {
    "A": "Take him back to OR",
-   "B": "Aggressive fluid mangement",
+   "B": "Aggressive fluid management",
    "C": "Immediate Epinephrine infusion",
    "D": "Immediate Norepinephrine infusion"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Aggressive fluid mangement",
+  "correctAnswerText": "Aggressive fluid management",
   "explanation": "Abrupt catecholamine withdrawal, residual alpha blockade and relative hypovolemia can cause shock",
   "references": [
    "Endocrine Society pheochromocytoma guideline; Fuhrman & Zimmerman, 6e, ch. 84"
@@ -26488,7 +26491,7 @@
  {
   "id": 1015,
   "title": "PICU Final 2023 Q85",
-  "scenario": "patient post OR need epidural for pain mangement , came screaming what to do:",
+  "scenario": "patient post OR need epidural for pain management , came screaming what to do:",
   "choices": {
    "A": "Check dermatome",
    "B": "Give opioid IV",
@@ -26774,7 +26777,7 @@
  {
   "id": 1025,
   "title": "PICU Final 2023 Q95",
-  "scenario": "Patient with Pompe disease , mangement:",
+  "scenario": "Patient with Pompe disease , management:",
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "Propranolol",
@@ -27221,9 +27224,9 @@
  {
   "id": 1042,
   "title": "PICU Final 2023 Q112",
-  "scenario": "Neonate with severe hypoxia intubated post delivery and symptoms improved , Ct-showing ( vascular ring with airway compression ) What do you think for the mangement",
+  "scenario": "Neonate with severe hypoxia intubated post delivery and symptoms improved , Ct-showing ( vascular ring with airway compression ) What do you think for the management",
   "choices": {
-   "A": "Trachestomy maybe required later",
+   "A": "Tracheostomy maybe required later",
    "B": "respiratory failure will resolved after OR quickly",
    "C": "Post operative will be cyanotic"
   },
@@ -27250,7 +27253,7 @@
  {
   "id": 1043,
   "title": "PICU Final 2023 Q113",
-  "scenario": "Patient with syncope after basketball playing , having hypertrophic obstructive cardiomyopathy, what is mangement :",
+  "scenario": "Patient with syncope after basketball playing , having hypertrophic obstructive cardiomyopathy, what is management :",
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "Propranolol",
@@ -28129,7 +28132,7 @@
  {
   "id": 1085,
   "title": "PICU Final 2021 Q18",
-  "scenario": "Acetaminophen ingestion presenting after 48 h with labs suggesting fulminant liver failure, level 940. Correct answer:",
+  "scenario": "Acetaminophen ingestion presenting after 48 h with labs suggesting fulminant liver failure, level 940.",
   "choices": {
    "A": "No role for NAC",
    "B": "Hemoperfusion superior to hemodialysis",
@@ -29094,9 +29097,9 @@
    "C": "Glidescope",
    "D": "Fiberoptic"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "LMA of different sizes",
-  "explanation": "In a predicted difficult airway, the priority is the ability to oxygenate — effective mask ventilation — with rescue supraglottic devices (LMA sizes) ready",
+  "correctAnswer": "B",
+  "correctAnswerText": "Ability to seal the mask",
+  "explanation": "Exam answer: B. Ability to seal the mask\n\nIn a predicted difficult airway, the priority is the ability to oxygenate — effective mask ventilation — with rescue supraglottic devices (LMA sizes) ready",
   "references": [
    "DAS/APA paediatric difficult airway guidelines 2015"
   ],
@@ -31279,7 +31282,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "LPA partial thrombosis",
-  "explanation": "Two readings fit",
+  "explanation": "Exam answer: B. LPA partial thrombosis\n\nKey point: High PA pressure with normal LA pressure is a pre-capillary pattern, and mosaic colour on echo supports partial LPA thrombosis.\n\nCalculation:\nPressure logic:\nPA ↑ + LAP normal → pre-capillary (lung vessels, PE/thrombus, effusion)\nPA ↑ + LAP ↑ → post-capillary (LV, MV)\nTR jet velocity → RVSP ≈ 4v² + RAP",
   "references": [
    "2023 deck Q52; Fuhrman & Zimmerman, 6e, ch. 34"
   ],
@@ -31432,7 +31435,7 @@
  {
   "id": 1224,
   "title": "PICU Final 2022 Q57",
-  "scenario": "case of thalassemia on chronic blood transfusion and irone chelating therapy, came with URTI symptoms for 3 days in shock and febrile, he had 3 cm BCM hepatomegaly. CXR showed cardiomegaly with mild infiltration. What is cause of this finding?",
+  "scenario": "case of thalassemia on chronic blood transfusion and iron chelating therapy, came with URTI symptoms for 3 days in shock and febrile, he had 3 cm BCM hepatomegaly. CXR showed cardiomegaly with mild infiltration. What is cause of this finding?",
   "choices": {
    "A": "Myocarditis",
    "B": "Iron overload",
@@ -31440,7 +31443,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "Myocarditis.",
-  "explanation": "Two causes compete",
+  "explanation": "Exam answer: A. Myocarditis\n\nKey point: A viral prodrome followed by acute ventricular dysfunction favors myocarditis, even in a chronically transfused thalassemia patient.\n\nCalculation:\nCardiac T2* MRI:\n> 20 ms normal\n10–20 ms moderate iron\n< 10 ms severe → high heart-failure risk",
   "references": [
    "TIF thalassemia guideline 2021; Fuhrman & Zimmerman, 6e, ch. 36"
   ],
@@ -31641,9 +31644,9 @@
    "B": "Call surgeon to assess and fluid EVD",
    "C": "Open drain and arrange for neuroimaging"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "Open drain and arrange for neuroimaging",
-  "explanation": "Verify the reading (drain clamped, zero and reference level) and escalate if ICP is truly high",
+  "correctAnswer": "A",
+  "correctAnswerText": "Do calibration",
+  "explanation": "Exam answer: A. Do calibration\n\nVerify the reading (drain clamped, zero and reference level) and escalate if ICP is truly high",
   "references": [
    "2023 deck Q58; BTF pediatric TBI 2019"
   ],
@@ -37753,7 +37756,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "PRISM III",
-  "explanation": "Exam answer: A. PRISM III\n\nKey point: The inserted book question (answer B) explains PRISM III as the widely used physiology-based PICU score; PIM2/3 are also widely used outside the US.",
+  "explanation": "Exam answer: A. PRISM III\n\nKey point: PRISM III is the widely used physiology-based PICU score; PIM2/3 are also widely used outside the US.",
   "references": [],
   "sourceNotes": [],
   "answerOnly": false,
@@ -44569,8 +44572,8 @@
   "scenario": "Norepinephrine in TBI.",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "No options or answer in the recall. Key point: Norepinephrine raises MAP and CPP\n\nKey point: BTF 2019 has no vasopressor preference; norepinephrine is commonly used.",
+  "correctAnswerText": "increase auto-regulation",
+  "explanation": "Exam answer: increase auto-regulation\n\nKey point: Norepinephrine raises MAP and CPP\n\nKey point: BTF 2019 has no vasopressor preference; norepinephrine is commonly used.",
   "references": [
    "BTF pediatric TBI guidelines 2019"
   ],
@@ -44597,8 +44600,8 @@
   "scenario": "Calculate CPP.",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "No options or answer in the recall. Key point: CPP = MAP − ICP\n\nKey point: Pediatric target 40–50 mm Hg by age.\n\nCalculation:\nCPP = MAP − ICP\nMAP 75, ICP 25 → 50",
+  "correctAnswerText": "MAP - ICP",
+  "explanation": "Exam answer: MAP - ICP\n\nKey point: CPP = MAP − ICP\n\nKey point: Pediatric target 40–50 mm Hg by age.\n\nCalculation:\nCPP = MAP − ICP\nMAP 75, ICP 25 → 50",
   "references": [
    "Rogers 5e, PDF p. 3685  ·  BTF pediatric TBI guidelines 2019\n“Section 3: Neurologic Equations Cerebral perfusion pressure CPP = MAP − ICP (or CVP) CPP MAP ICP CVP Cerebral perfusion pressure Mean arterial pressure Intracranial pressure Central venous pressure mm Hg mm Hg mm …”"
   ],
@@ -46501,7 +46504,7 @@
   "title": "Master 2017–2026 Q245",
   "scenario": "Extubation after Fontan\n\n1 fenestrate Fontan post OR , ECHO good Rt side function , borderline BP and normal spo2 what to do ?\nB-",
   "choices": {
-   "A": "Extubte"
+   "A": "Extubate"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Extubate",
@@ -46997,16 +47000,18 @@
  {
   "id": 1713,
   "title": "Master 2017–2026 Q259",
-  "scenario": "Symptomatic obstructive hypertrophic cardiomyopathy\n\nPatient with syncope after basketball playing , having hypertrophic obstructive cardiomyopathy, what is mangement :\nA-Propranolol",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "A-Propranolol",
-  "explanation": "Exam answer: A-Propranolol\n\nKey point: Dynamic obstruction worsens with tachycardia, reduced preload or afterload and increased contractility.",
+  "scenario": "Symptomatic obstructive hypertrophic cardiomyopathy\n\nPatient with syncope after basketball playing , having hypertrophic obstructive cardiomyopathy, what is management :",
+  "choices": {
+   "A": "Propranolol"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Propranolol",
+  "explanation": "Exam answer: A. Propranolol\n\nKey point: Dynamic obstruction worsens with tachycardia, reduced preload or afterload and increased contractility.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 335.; Harriet Lane Handbook, 2026, PDF page 245."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -48796,11 +48801,11 @@
   "title": "Master 2017–2026 Q310",
   "scenario": "Child abuse with rib fracture. Next action:",
   "choices": {
-   "A": "?? Foster family"
+   "A": "Foster family"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "?? Foster family",
-  "explanation": "Exam answer: A. ?? Foster family\n\nReport to child protective services, complete the evaluation (skeletal survey, head imaging, eye exam) and ensure a safe discharge\n\nKey point: Physicians are mandated reporters; posterior rib fractures in infants are highly specific for abuse.",
+  "correctAnswerText": "Foster family",
+  "explanation": "Exam answer: A. Foster family\n\nReport to child protective services, complete the evaluation (skeletal survey, head imaging, eye exam) and ensure a safe discharge\n\nKey point: Physicians are mandated reporters; posterior rib fractures in infants are highly specific for abuse.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2585  ·  AAP evaluation of suspected child physical abuse 2015"
   ],
@@ -48895,13 +48900,13 @@
   "scenario": "Anterior mediastinal mass — concern\n\nMediastinal mass on CT chest — your concern in management:",
   "choices": {
    "A": "Tracheostomy",
-   "B": "?? Neuromuscular blockers",
+   "B": "Neuromuscular blockers",
    "C": "Fibre-optic scope",
    "D": "Bigger-size intubation"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "?? Neuromuscular blockers",
-  "explanation": "Exam answer: B. ?? Neuromuscular blockers\n\nKey point: Loss of muscle tone and positive pressure can collapse the trachea or compress the heart, causing complete obstruction or arrest.",
+  "correctAnswerText": "Neuromuscular blockers",
+  "explanation": "Exam answer: B. Neuromuscular blockers\n\nKey point: Loss of muscle tone and positive pressure can collapse the trachea or compress the heart, causing complete obstruction or arrest.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 868.; Critical Care Handbook reference file, PDF page 26."
   ],
@@ -50011,7 +50016,7 @@
  {
   "id": 1798,
   "title": "Master 2017–2026 Q344",
-  "scenario": "First disease-directed treatment for GBS\n\nScenario of GBS , mangement:",
+  "scenario": "First disease-directed treatment for GBS\n\nScenario of GBS , management:",
   "choices": {
    "A": "IVIG"
   },
@@ -50443,16 +50448,18 @@
  {
   "id": 1809,
   "title": "Master 2017–2026 Q355",
-  "scenario": "Traumatic diaphragmatic rupture\n\npatient presented after blunt trauma to the abdomen with respiratory failure Most likely cause:\nA-Diaphragmatic rupture",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "A-Diaphragmatic rupture",
-  "explanation": "Exam answer: A-Diaphragmatic rupture\n\nKey point: A discontinuous diaphragm or abdominal viscera above the hemidiaphragm supports rupture. Stabilize ventilation and perfusion and obtain pediatric surgical assessment.",
+  "scenario": "Traumatic diaphragmatic rupture\n\npatient presented after blunt trauma to the abdomen with respiratory failure Most likely cause:",
+  "choices": {
+   "A": "Diaphragmatic rupture"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Diaphragmatic rupture",
+  "explanation": "Exam answer: A. Diaphragmatic rupture\n\nKey point: A discontinuous diaphragm or abdominal viscera above the hemidiaphragm supports rupture. Stabilize ventilation and perfusion and obtain pediatric surgical assessment.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1089.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2107."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -51069,7 +51076,7 @@
   "choices": {
    "A": "LMA different sizes",
    "B": "ability to seal the mask",
-   "C": "gluidoscope",
+   "C": "Glidescope",
    "D": "fiberoptic"
   },
   "correctAnswer": "B",
@@ -55207,7 +55214,7 @@
  {
   "id": 1938,
   "title": "Master 2017–2026 Q484",
-  "scenario": "Pulmonary overcirculation in single-ventricle physiology\n\nSingle ventricle had poor perfusion and Spo2 of 90, on PEEP 4 and Fio2 70, what to do\na.",
+  "scenario": "Pulmonary overcirculation in single-ventricle physiology\n\nSingle ventricle had poor perfusion and Spo2 of 90, on PEEP 4 and Fio2 70, what to do",
   "choices": {
    "A": "give NS bolus",
    "B": "Start inotropic support",
@@ -55287,7 +55294,7 @@
   "title": "Master 2017–2026 Q486",
   "scenario": "Arterial-line site in suspected coarctation\n\nPatient had different reading of BP upper limb is higher than lower limbs, want to insert Arterial line what is the best side",
   "choices": {
-   "A": "RT redial",
+   "A": "RT radial",
    "B": "LT radial",
    "C": "RT femoral",
    "D": "LT femoral"
@@ -55594,7 +55601,7 @@
  {
   "id": 1950,
   "title": "Master 2017–2026 Q496",
-  "scenario": "Myocarditis and iron overload\n\nA 10 year old male with known β thalassemia on frequent transfusion and chelation Q27 therapy. He presents with a 3-day history of flu symptoms. Patient was admitted to Pediatric intensive care. He was ill looking with respiratory distress and hepatomegaly . Heart rate 140 beat/min Tempreture 38.5°C Respiratory rate 60 breath/min Blood pressure 85/50 mmHg What is the most likely diagnosis ?",
+  "scenario": "Myocarditis and iron overload\n\nA 10 year old male with known β thalassemia on frequent transfusion and chelation therapy. He presents with a 3-day history of flu symptoms. Patient was admitted to Pediatric intensive care. He was ill looking with respiratory distress and hepatomegaly . Heart rate 140 beat/min Temperature 38.5°C Respiratory rate 60 breath/min Blood pressure 85/50 mmHg What is the most likely diagnosis ?",
   "choices": {
    "A": "Anemia",
    "B": "Pneumonia",
@@ -56609,10 +56616,11 @@
  {
   "id": 1984,
   "title": "Master 2017–2026 Q530",
-  "scenario": "Oliguric AKI after illness\n\nPt with periorbital edema, low UOP, Cr 200 mcmol. For diagnosis :\nC-Blood culture",
+  "scenario": "Oliguric AKI after illness\n\nPt with periorbital edema, low UOP, Cr 200 mcmol. For diagnosis :",
   "choices": {
    "A": "Complement level",
-   "B": "Blood smear"
+   "B": "Blood smear",
+   "C": "Blood culture"
   },
   "correctAnswer": "B",
   "correctAnswerText": "Blood smear",
@@ -57188,7 +57196,7 @@
   "title": "Master 2017–2026 Q547",
   "scenario": "Retropharyngeal abscess versus epiglottitis\n\nPatient present to ER with history of refuse feeding for 1 day, toxic look, febrile, limited neck movement , most likely diagnosis :",
   "choices": {
-   "A": "Traceobronchitis",
+   "A": "Tracheobronchitis",
    "B": "Epiglottitis",
    "C": "Retropharyngeal abscess"
   },
@@ -57290,7 +57298,7 @@
   "title": "Master 2017–2026 Q550",
   "scenario": "pt after electrical injury has brown urine , AKI and decrease UOP Urinalysis no RBC , Cr kinase high Most likely cause:",
   "choices": {
-   "A": "Myoglobinurea"
+   "A": "Myoglobinuria"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Myoglobinuria",
@@ -57553,7 +57561,7 @@
  {
   "id": 2012,
   "title": "Master 2017–2026 Q558",
-  "scenario": "Junctional ectopic tachycardia with fever\n\nPt post Cardiac surgery Developed tachycardia 190 ECG (lt. looks JET) He is on milrinone ,Epinephrine , dopamine 10mg/kg/hr! Vital: T 39, What is your mangement:",
+  "scenario": "Junctional ectopic tachycardia with fever\n\nPt post Cardiac surgery Developed tachycardia 190 ECG (lt. looks JET) He is on milrinone ,Epinephrine , dopamine 10mg/kg/hr! Vital: T 39, What is your management:",
   "choices": {
    "A": "Bolus of amiodarone",
    "B": "Atrial Pacing",
@@ -57596,9 +57604,9 @@
  {
   "id": 2013,
   "title": "Master 2017–2026 Q559",
-  "scenario": "Airway recovery after vascular ring surgery\n\nNeonate with severe hypoxia intubated post delivery and symptoms improved , Ct-showing ( vascular ring with airway compression ) What do you think for the mangement",
+  "scenario": "Airway recovery after vascular ring surgery\n\nNeonate with severe hypoxia intubated post delivery and symptoms improved , Ct-showing ( vascular ring with airway compression ) What do you think for the management",
   "choices": {
-   "A": "Trachestomy maybe required later",
+   "A": "Tracheostomy maybe required later",
    "B": "respiratory failure will resolved after OR quickly",
    "C": "Post operative will be cyanotic"
   },
@@ -57886,13 +57894,13 @@
   "scenario": "patient known case of pheochromocytoma underwent OR for resection , he got his anti- hypertensive medication 3 days prior to OR , given 2 medications during OR , presented with severe hypotension , what to do :",
   "choices": {
    "A": "Take him back to OR",
-   "B": "Aggressive fluid mangement",
+   "B": "Aggressive fluid management",
    "C": "Immediate Epinephrine infusion",
    "D": "Immediate Norepinephrine infusion"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Aggressive fluid mangement",
-  "explanation": "Exam answer: B- Aggressive fluid mangement\n\nAbrupt catecholamine withdrawal, residual alpha blockade and relative hypovolemia can cause shock\n\nKey point: Exclude surgical bleeding, myocardial dysfunction and other causes.",
+  "correctAnswerText": "Aggressive fluid management",
+  "explanation": "Exam answer: B- Aggressive fluid management\n\nAbrupt catecholamine withdrawal, residual alpha blockade and relative hypovolemia can cause shock\n\nKey point: Exclude surgical bleeding, myocardial dysfunction and other causes.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 1386  ·  Endocrine Society pheochromocytoma guideline; Fuhrman & Zimmerman, 6e, ch. 84\n“However, other drugs—including esmolol and nicardipine—have been safely used. Pheochromocytoma Although rare as a cause of HTN in childhood,123 pheochromocytomas present a unique set of management challenges to the intensivist.”"
   ],
@@ -58059,7 +58067,7 @@
  {
   "id": 2026,
   "title": "Master 2017–2026 Q572",
-  "scenario": "Patient with Pompe disease , mangement:",
+  "scenario": "Patient with Pompe disease , management:",
   "choices": {
    "A": "Propranolol"
   },
@@ -58168,7 +58176,7 @@
   "title": "Master 2017–2026 Q575",
   "scenario": "Patient on sedation , he was hypertensive and tachycardic then Bradycardia and low BP , what is the most likely agents used :",
   "choices": {
-   "A": "Dexmetometidine"
+   "A": "Dexmedetomidine"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Dexmedetomidine",
@@ -59177,11 +59185,11 @@
   "title": "Master 2017–2026 Q610",
   "scenario": "patient with JET you want to sedate what is the best sedation ?",
   "choices": {
-   "A": "precedix"
+   "A": "Precedex (dexmedetomidine)"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Dexmetometidine",
-  "explanation": "Exam answer: A. Dexmetometidine\n\nKey point: Postoperative arrhythmias are often driven by temperature, catecholamines, electrolytes and conduction injury.",
+  "correctAnswerText": "Dexmedetomidine",
+  "explanation": "Exam answer: A. Dexmedetomidine\n\nKey point: Postoperative arrhythmias are often driven by temperature, catecholamines, electrolytes and conduction injury.",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2348.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 531."
   ],
@@ -59210,7 +59218,7 @@
  {
   "id": 2065,
   "title": "Master 2017–2026 Q611",
-  "scenario": "action of precedix :",
+  "scenario": "action of Precedex (dexmedetomidine) :",
   "choices": {
    "A": "central 2 agonist"
   },
@@ -59620,7 +59628,7 @@
  {
   "id": 2077,
   "title": "Master 2017–2026 Q623",
-  "scenario": "Hypoparathyrodism (received 2 iv Ca gluconate), labs: (low iCa, high PO4 4+, low Mg 0.5) next step",
+  "scenario": "Hypoparathyroidism (received 2 iv Ca gluconate), labs: (low iCa, high PO4 4+, low Mg 0.5) next step",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "mg correction, IV calcium",
@@ -60216,8 +60224,8 @@
   "scenario": "Scenario of trauma",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "?TV rupture",
-  "explanation": "Exam answer: ?TV rupture\n\nToo little of the question was recalled to judge. Neither diagnosis can be selected reliably from the surviving recall\n\nKey point: Traumatic valvular injury and pulmonary-artery thrombosis require different imaging and hemodynamic evidence.",
+  "correctAnswerText": "?TV rupture; ? LPA thrombosis",
+  "explanation": "Exam answer: ?TV rupture; ? LPA thrombosis\n\nToo little of the question was recalled to judge. Neither diagnosis can be selected reliably from the surviving recall\n\nKey point: Traumatic valvular injury and pulmonary-artery thrombosis require different imaging and hemodynamic evidence.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1350.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3171."
   ],

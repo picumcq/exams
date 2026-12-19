@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import {
   Activity, BookOpen, Bookmark, Brain, Check, ChevronLeft, ChevronRight, Clock3,
-  Flame, GraduationCap, HeartPulse, Home, Layers, Library, List, ListChecks, Moon, Play,
+  Flame, GraduationCap, HeartPulse, Home, Layers, Library, List, ListChecks, Maximize2, Minus, Moon, Play,
   Crown, Download, MoreVertical, Plus, RotateCcw, Search, Share, Shuffle, Smartphone, Sparkles, Stethoscope, StickyNote, Sun, Target, Trash2, Trophy, X, Zap,
 } from "lucide-react";
 import { questions as allQuestions } from "@/data/questions";
@@ -703,6 +704,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
 
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
+      if (document.body.dataset.lightboxOpen) return;
       if (showList || summary || e.metaKey || e.ctrlKey || e.altKey) return;
       const letters = Object.keys(q.choices);
       const k = e.key.toLowerCase();
@@ -907,15 +909,164 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
 }
 
 function Figures({ figures }: { figures: QuestionFigure[] }) {
+  const [open, setOpen] = useState<number | null>(null);
   if (!figures.length) return null;
   return (
     <div className="figures">
       {figures.map((f, i) => (
-        <figure key={i} className="glass"><img src={asset(f.src)} alt={f.label} loading="lazy" />
+        <figure key={i} className="glass">
+          <button type="button" className="figure-zoom" onClick={() => setOpen(i)}
+            aria-label={`Enlarge image${f.caption ? `: ${f.caption}` : f.label ? `: ${f.label}` : ""}`}>
+            <img src={asset(f.src)} alt={f.label || f.caption || ""} loading="lazy" />
+            <span className="figure-zoom-badge" aria-hidden><Maximize2 size={15} /></span>
+          </button>
           {(f.label || f.caption) && <figcaption>{[f.label, f.caption].filter(Boolean).join(" — ")}</figcaption>}
         </figure>
       ))}
+      {open !== null && (
+        <ImageLightbox figures={figures} index={open} setIndex={setOpen} close={() => setOpen(null)} />
+      )}
     </div>
+  );
+}
+
+function ImageLightbox({ figures, index, setIndex, close }: {
+  figures: QuestionFigure[]; index: number; setIndex: (i: number) => void; close: () => void;
+}) {
+  const [scale, setScale] = useState(1);
+  const [tx, setTx] = useState(0);
+  const [ty, setTy] = useState(0);
+  const stageRef = useRef<HTMLDivElement>(null);
+  const imgRef = useRef<HTMLImageElement>(null);
+  const pointers = useRef(new Map<number, { x: number; y: number }>());
+  const gesture = useRef<{ moved: number; startX: number; startY: number; pinchDist: number; pinchScale: number; lastTap: number; downAt: number; lastToggle: number }>(
+    { moved: 0, startX: 0, startY: 0, pinchDist: 0, pinchScale: 1, lastTap: 0, downAt: 0, lastToggle: 0 });
+  const f = figures[index];
+  const many = figures.length > 1;
+
+  const clampPan = useCallback((s: number, x: number, y: number) => {
+    const stage = stageRef.current, img = imgRef.current;
+    if (!stage || !img || s <= 1) return { x: 0, y: 0 };
+    const maxX = Math.max(0, (img.offsetWidth * s - stage.clientWidth) / 2);
+    const maxY = Math.max(0, (img.offsetHeight * s - stage.clientHeight) / 2);
+    return { x: Math.min(maxX, Math.max(-maxX, x)), y: Math.min(maxY, Math.max(-maxY, y)) };
+  }, []);
+  const applyZoom = useCallback((s: number, x = tx, y = ty) => {
+    const ns = Math.min(5, Math.max(1, s));
+    const p = clampPan(ns, ns <= 1 ? 0 : x, ns <= 1 ? 0 : y);
+    setScale(ns); setTx(p.x); setTy(p.y);
+  }, [clampPan, tx, ty]);
+  const reset = useCallback(() => { setScale(1); setTx(0); setTy(0); }, []);
+  const go = useCallback((d: number) => {
+    if (!many) return;
+    reset(); setIndex((index + d + figures.length) % figures.length);
+  }, [figures.length, index, many, reset, setIndex]);
+
+  useEffect(() => { reset(); }, [index, reset]);
+
+  useEffect(() => {
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.body.dataset.lightboxOpen = "1";
+    const h = (e: KeyboardEvent) => {
+      if (e.key === "Escape") { e.preventDefault(); close(); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+      else if (e.key === "+" || e.key === "=") applyZoom(scale * 1.3);
+      else if (e.key === "-") applyZoom(scale / 1.3);
+    };
+    window.addEventListener("keydown", h, true);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      delete document.body.dataset.lightboxOpen;
+      window.removeEventListener("keydown", h, true);
+    };
+  }, [applyZoom, close, go, scale]);
+
+  useEffect(() => {
+    const stage = stageRef.current;
+    if (!stage) return;
+    const onWheel = (e: WheelEvent) => {
+      e.preventDefault();
+      applyZoom(scale * Math.exp(-e.deltaY * 0.0016));
+    };
+    stage.addEventListener("wheel", onWheel, { passive: false });
+    return () => stage.removeEventListener("wheel", onWheel);
+  }, [applyZoom, scale]);
+
+  const onPointerDown = (e: React.PointerEvent) => {
+    try { (e.target as HTMLElement).setPointerCapture(e.pointerId); } catch { /* synthetic pointer */ }
+    pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const g = gesture.current;
+    if (pointers.current.size === 1) { g.moved = 0; g.startX = e.clientX; g.startY = e.clientY; g.downAt = Date.now(); }
+    if (pointers.current.size === 2) {
+      const [a, b] = [...pointers.current.values()];
+      g.pinchDist = Math.hypot(a.x - b.x, a.y - b.y); g.pinchScale = scale; g.moved = 99;
+    }
+  };
+  const onPointerMove = (e: React.PointerEvent) => {
+    const prev = pointers.current.get(e.pointerId);
+    if (!prev) return;
+    pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const g = gesture.current;
+    if (pointers.current.size === 2) {
+      const [a, b] = [...pointers.current.values()];
+      const dist = Math.hypot(a.x - b.x, a.y - b.y);
+      if (g.pinchDist > 0) applyZoom(g.pinchScale * (dist / g.pinchDist));
+      return;
+    }
+    const dx = e.clientX - prev.x, dy = e.clientY - prev.y;
+    g.moved += Math.abs(dx) + Math.abs(dy);
+    if (scale > 1 && g.moved > 2) {
+      const p = clampPan(scale, tx + dx, ty + dy); setTx(p.x); setTy(p.y);
+    }
+  };
+  const endPointer = (e: React.PointerEvent) => {
+    const wasPinch = pointers.current.size >= 2;
+    pointers.current.delete(e.pointerId);
+    if (pointers.current.size > 0) return;
+    const g = gesture.current;
+    const totalDx = e.clientX - g.startX;
+    if (!wasPinch && scale <= 1 && many && Math.abs(totalDx) > 60 && g.moved > 60) { go(totalDx < 0 ? 1 : -1); return; }
+    // double-tap (touch/pen; mouse uses dblclick)
+    if (!wasPinch && e.pointerType !== "mouse" && g.moved < 12 && Date.now() - g.downAt < 350
+        && (e.target as HTMLElement).tagName === "IMG") {
+      const now = Date.now();
+      if (now - g.lastTap < 320) { applyZoom(scale > 1 ? 1 : 2.5); g.lastTap = 0; g.lastToggle = now; }
+      else g.lastTap = now;
+    }
+  };
+  const onStageClick = (e: React.MouseEvent) => {
+    if (e.target === stageRef.current && gesture.current.moved < 12) close();
+  };
+
+  return createPortal(
+    <div className="lightbox" role="dialog" aria-modal="true"
+      aria-label={f.caption || f.label || "Image viewer"}>
+      <div className="lightbox-bar">
+        <span className="lightbox-caption">{[f.label, f.caption].filter(Boolean).join(" — ") || "Image"}</span>
+        {many && <span className="lightbox-count">{index + 1} / {figures.length}</span>}
+        <button type="button" className="lightbox-btn" aria-label="Zoom out" onClick={() => applyZoom(scale / 1.4)}><Minus size={19} /></button>
+        <button type="button" className="lightbox-btn" aria-label="Zoom in" onClick={() => applyZoom(scale * 1.4)}><Plus size={19} /></button>
+        <button type="button" className="lightbox-btn lightbox-close" aria-label="Close image viewer" onClick={close}><X size={20} /></button>
+      </div>
+      <div className="lightbox-stage" ref={stageRef} onClick={onStageClick}
+        onPointerDown={onPointerDown} onPointerMove={onPointerMove}
+        onPointerUp={endPointer} onPointerCancel={endPointer}
+        onDoubleClick={(e) => { if (Date.now() - gesture.current.lastToggle > 600 && (e.target as HTMLElement).tagName === "IMG") applyZoom(scale > 1 ? 1 : 2.5); }}>
+        <div className="lightbox-matte" style={{ transform: `translate(${tx}px, ${ty}px) scale(${scale})` }}>
+          <img ref={imgRef} src={asset(f.src)} alt={f.label || f.caption || ""} draggable={false} />
+        </div>
+      </div>
+      {many && (
+        <>
+          <button type="button" className="lightbox-nav prev" aria-label="Previous image" onClick={() => go(-1)}><ChevronLeft size={26} /></button>
+          <button type="button" className="lightbox-nav next" aria-label="Next image" onClick={() => go(1)}><ChevronRight size={26} /></button>
+        </>
+      )}
+      <p className="lightbox-hint">Pinch or double-tap to zoom · drag to pan{many ? " · swipe for next" : ""}</p>
+    </div>,
+    document.body,
   );
 }
 function DataTable({ block }: { block: ClinicalDataBlock }) {
