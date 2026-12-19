@@ -9335,9 +9335,9 @@
    "C": "Intraaortic balloon pump",
    "D": "VV ECMO"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "VA ECMO",
-  "explanation": "Use VA-ECMO for rapidly deteriorating cardiogenic shock requiring immediate rescue",
+  "correctAnswer": "B",
+  "correctAnswerText": "LVAD",
+  "explanation": "An LVAD is the durable bridge to transplantation: she is already booked for transplant and needs support that can last weeks to months while awaiting a donor. VA ECMO is short-term rescue support for acute deterioration, not a durable bridge to transplant.",
   "references": [
    "ELSO Red Book, 6th ed., PDF page 443.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2232."
   ],
@@ -27969,9 +27969,9 @@
    "B": "LVAD",
    "C": "Intra-aortic balloon pump"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "VA ECMO",
-  "explanation": null,
+  "correctAnswer": "B",
+  "correctAnswerText": "LVAD",
+  "explanation": "An LVAD is the durable bridge to transplantation: she is already booked for transplant and needs support that can last weeks to months while awaiting a donor. VA ECMO is short-term rescue support for acute deterioration, not a durable bridge to transplant.",
   "references": [
    "AHA myocarditis in children statement 2021; Fuhrman & Zimmerman, 6e, ch. 39"
   ],
@@ -49646,9 +49646,9 @@
    "C": "Intraaortic balloon pump",
    "D": "VV ECMO"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "VA ECMO",
-  "explanation": "Exam answer: A. VA ECMO\n\nUse VA-ECMO for rapidly deteriorating cardiogenic shock requiring immediate rescue\n\nKey point: ECMO is rescue support for reversible failure or bridge strategy after conventional optimization, not a number-based reflex.",
+  "correctAnswer": "B",
+  "correctAnswerText": "LVAD",
+  "explanation": "Exam answer: B. LVAD\n\nShe is already booked for heart transplant, so she needs a durable bridge to transplantation while she waits for a donor. An LVAD provides long-term mechanical support in a 10-year-old and can sustain her for weeks to months until transplant.\n\nKey point: VA ECMO is short-term rescue support for acute deterioration or a bridge to decision/recovery — it is not a durable bridge to transplant. When transplant is already the plan and the wait may be prolonged, a ventricular assist device is the bridging strategy.",
   "references": [
    "ELSO Red Book, 6th ed., PDF page 443.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2232."
   ],
