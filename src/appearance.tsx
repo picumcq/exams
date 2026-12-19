@@ -1,5 +1,6 @@
-import { useEffect, useState } from "react";
-import { Contrast, Moon, Sun } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import { Contrast, Moon, Sun, X } from "lucide-react";
 
 export type ThemeMode = "light" | "system" | "dark";
 export const TEXT_STEPS = [85, 92, 100, 110, 120];
@@ -66,11 +67,29 @@ function AppearanceSheet({ prefix, close }: { prefix: string; close: () => void 
   const [mode, setMode] = useState<ThemeMode>(() => loadThemeMode(prefix));
   const [step, setStep] = useState<number>(() => loadTextStep(prefix));
   const [closing, setClosing] = useState(false);
-  const dismiss = () => { setClosing(true); setTimeout(close, 260); };
+  const [dragY, setDragY] = useState(0);
+  const drag = useRef<{ y: number; id: number } | null>(null);
+  const timer = useRef<number | undefined>(undefined);
+  const dismiss = () => {
+    if (closing) return;
+    setClosing(true);
+    timer.current = window.setTimeout(close, 240);
+  };
   useEffect(() => {
-    const h = (e: KeyboardEvent) => { if (e.key === "Escape") dismiss(); };
-    window.addEventListener("keydown", h);
-    return () => window.removeEventListener("keydown", h);
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") dismiss(); };
+    const onNav = () => close();
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("hashchange", onNav);
+    window.addEventListener("popstate", onNav);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("hashchange", onNav);
+      window.removeEventListener("popstate", onNav);
+      window.clearTimeout(timer.current);
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   const pickMode = (m: ThemeMode) => { setMode(m); update(prefix, m, step); };
@@ -83,14 +102,26 @@ function AppearanceSheet({ prefix, close }: { prefix: string; close: () => void 
     { id: "system" as ThemeMode, label: "System", Icon: Contrast },
     { id: "dark" as ThemeMode, label: "Dark", Icon: Moon },
   ];
-  return (
-    <div className={`sheet-backdrop ${closing ? "closing" : ""}`} onClick={dismiss}>
-      <div className="sheet appearance-sheet" onClick={(e) => e.stopPropagation()}
-        role="dialog" aria-label="Appearance">
-        <div className="grabber" />
-        <div className="appearance-head">
-          <h2>Appearance</h2>
-          <span className="appearance-aa" aria-hidden>Aa</span>
+  // Portal to <body>: the Aa button sits inside glass/animated headers, whose
+  // backdrop-filter/transform would otherwise trap position:fixed inside the
+  // header box (sheet stuck at top, page scrolling behind it).
+  return createPortal(
+    <div className={`sheet-backdrop appearance-backdrop ${closing ? "closing" : ""}`}
+      onPointerDown={(e) => { if (e.target === e.currentTarget) dismiss(); }}>
+      <div className="sheet appearance-sheet" role="dialog" aria-modal="true" aria-label="Appearance"
+        style={dragY ? { transform: `translateY(${dragY}px)`, animation: "none" } : undefined}>
+        <div className="sheet-drag-zone"
+          onPointerDown={(e) => { drag.current = { y: e.clientY, id: e.pointerId }; (e.target as HTMLElement).setPointerCapture?.(e.pointerId); }}
+          onPointerMove={(e) => { if (drag.current?.id === e.pointerId) setDragY(Math.max(0, e.clientY - drag.current.y)); }}
+          onPointerUp={(e) => { if (drag.current?.id !== e.pointerId) return; drag.current = null; if (dragY > 70) dismiss(); else setDragY(0); }}
+          onPointerCancel={() => { drag.current = null; setDragY(0); }}>
+          <div className="grabber" />
+          <div className="appearance-head">
+            <h2>Appearance</h2>
+            <button className="appearance-close" onClick={dismiss} aria-label="Close appearance">
+              <X size={18} strokeWidth={2.2} />
+            </button>
+          </div>
         </div>
         <p className="appearance-label">Theme</p>
         <div className="theme-segmented" role="radiogroup" aria-label="Theme">
@@ -122,6 +153,7 @@ function AppearanceSheet({ prefix, close }: { prefix: string; close: () => void 
         </div>
         <p className="appearance-foot">Applies instantly · saved on this device</p>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
