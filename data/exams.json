@@ -48008,9 +48008,9 @@
    "C": "Autonomy",
    "D": "Social justice"
   },
-  "correctAnswer": "D",
-  "correctAnswerText": "Social justice",
-  "explanation": "Exam answer: D. Social justice\n\nBetter answer: Non-maleficence and beneficence (avoiding burdensome, non-beneficial interventions) together with respect for the family's autonomy\n\nKey point: Social justice concerns fair allocation of resources and is not the basis of an individual DNR decision.",
+  "correctAnswer": "B",
+  "correctAnswerText": "Non-maleficence",
+  "explanation": "Exam answer: B. Non-maleficence\n\nNon-maleficence and beneficence (avoiding burdensome, non-beneficial interventions) together with respect for the family's autonomy.\n\nKey point: Social justice concerns fair allocation of resources and is not the basis of an individual DNR decision.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 248  ·  Beauchamp & Childress, Principles of Biomedical Ethics; AAP palliative care policy\n“Closely related to the principle of beneficence is the principle of nonmaleficence.”"
   ],
