@@ -24177,7 +24177,7 @@
    "D": "standard"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "c-contact",
+  "correctAnswerText": "contact",
   "explanation": null,
   "references": [
    "CDC isolation precautions, Appendix A; Fuhrman & Zimmerman, 6e, ch. 49"
@@ -41238,13 +41238,16 @@
  {
   "id": 1579,
   "title": "Master 2017–2026 Q125",
-  "scenario": "RSV isolation\n\nPatient with respiratory failure , intubated , viral screening: Rsv positive , what is the type of isolation\na-droplet\nb-airborne\nc-contact",
+  "scenario": "RSV isolation\n\nPatient with respiratory failure , intubated , viral screening: Rsv positive , what is the type of isolation",
   "choices": {
-   "A": "standard"
+   "A": "droplet",
+   "B": "airborne",
+   "C": "contact",
+   "D": "standard"
   },
-  "correctAnswer": null,
-  "correctAnswerText": "c-contact",
-  "explanation": "Exam answer: c-contact\n\nKey point: RSV spreads through respiratory secretions, contaminated hands and close contact. Follow duration of illness and institutional policy, which may add droplet protection.",
+  "correctAnswer": "C",
+  "correctAnswerText": "contact",
+  "explanation": "Exam answer: C. contact\n\nKey point: RSV spreads through respiratory secretions, contaminated hands and close contact. Follow duration of illness and institutional policy, which may add droplet protection.",
   "references": [
    "Rogers 5e, PDF p. 2771  ·  CDC isolation precautions, Appendix A; Fuhrman & Zimmerman, 6e, ch. 49\n“Contact isolation should include singlepatient rooms or cohorting, gowns, and gloves in addition to standard precautions.”"
   ],
@@ -46084,11 +46087,14 @@
  {
   "id": 1720,
   "title": "Master 2017–2026 Q266",
-  "scenario": "Systemic oxygen delivery\n\nscenario ; Calculate oxygen delivery Co 2.5 L/ min Hb:12 , Spo2: 96% , PaO2:90\nA-260\nB-300\nC-390",
+  "scenario": "Systemic oxygen delivery\n\nscenario ; Calculate oxygen delivery Co 2.5 L/ min Hb:12 , Spo2: 96% , PaO2:90",
   "choices": {
-   "A": "420"
+   "A": "260",
+   "B": "300",
+   "C": "390",
+   "D": "420"
   },
-  "correctAnswer": null,
+  "correctAnswer": "C",
   "correctAnswerText": "390",
   "explanation": "Exam answer: C – 390\n\nKey point: Estimate SaO₂ from the supplied SpO₂ for this calculation.\n\nCalculation:\nCaO₂ = 1.34 × Hb × SaO₂ + 0.003 × PaO₂\nDO₂ = CO × CaO₂ × 10\nHb 10, SaO₂ 0.95, PaO₂ 80, CO 3 L/min → CaO₂ 12.97 → DO₂ ≈ 389 mL/min",
   "references": [
@@ -46217,10 +46223,12 @@
  {
   "id": 1724,
   "title": "Master 2017–2026 Q270",
-  "scenario": "Antibiotic-associated pseudomembranous colitis\n\nA 7-year-old female patient is admitted to the pediatric intensive care unit after undergoing colonoscopy for evaluation of persistent diarrhea. Her medical history is remarkable for receiving ablative chemotherapy for leukemia in preparation for bone marrow transplantation. She has a history of a poor appetite resulting from chemotherapy, causing cachexia and requiring placement of a nasogastric tube for nutritional support. Recently, she had 3 separate fever events associated with neutropenia requiring the use of broad-spectrum antibiotics, though she is not neutropenic currently. An image from her colonoscopy is shown Of the following, the statement that BEST explains the pathogenesis of this disease is\nB-chemotherapy altered the patient's host defenses\nD-the pathogen migrated through the patient's intestinal M cells",
+  "scenario": "Antibiotic-associated pseudomembranous colitis\n\nA 7-year-old female patient is admitted to the pediatric intensive care unit after undergoing colonoscopy for evaluation of persistent diarrhea. Her medical history is remarkable for receiving ablative chemotherapy for leukemia in preparation for bone marrow transplantation. She has a history of a poor appetite resulting from chemotherapy, causing cachexia and requiring placement of a nasogastric tube for nutritional support. Recently, she had 3 separate fever events associated with neutropenia requiring the use of broad-spectrum antibiotics, though she is not neutropenic currently. An image from her colonoscopy is shown Of the following, the statement that BEST explains the pathogenesis of this disease is",
   "choices": {
    "A": "antibiotic pressure changed the patient's bile acid composition",
-   "B": "chronic poor nutrition decreased the patient's villus formation"
+   "B": "chemotherapy altered the patient's host defenses",
+   "C": "chronic poor nutrition decreased the patient's villus formation",
+   "D": "the pathogen migrated through the patient's intestinal M cells"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Antibiotic pressure changed the patient's bile acid composition",
@@ -60360,16 +60368,19 @@
  {
   "id": 2202,
   "title": "Master 2017–2026 Q748",
-  "scenario": "patient came with leg swelling blister with spreading redness , high fever , significant pain , lower extremities loss sensation ( necrotizing fasciitis) Abx started ,what to do\nA.I & D for Culture\nB .Exploratory & fasciotomy",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "B.Exploratory & fasciotomy",
-  "explanation": "Exam answer: B.Exploratory & fasciotomy\n\nKey point: Pain out of proportion, bullae, anesthesia, rapid progression, and systemic toxicity demand immediate surgical exploration.",
+  "scenario": "patient came with leg swelling blister with spreading redness , high fever , significant pain , lower extremities loss sensation ( necrotizing fasciitis) Abx started ,what to do",
+  "choices": {
+   "A": "I & D for Culture",
+   "B": "Exploratory & fasciotomy"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Exploratory & fasciotomy",
+  "explanation": "Exam answer: B. Exploratory & fasciotomy\n\nKey point: Pain out of proportion, bullae, anesthesia, rapid progression, and systemic toxicity demand immediate surgical exploration.",
   "references": [
    "PICU Handbook 2026, PDF p. 483; PREP ICU 2024, PDF p. 27."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026"
  },
