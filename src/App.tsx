@@ -788,7 +788,6 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
               {(q.explanationData || []).map((b, i) => <DataTable key={i} block={b} />)}
               <Figures figures={explanationFigures} />
               {!!q.references?.length && <><h4>References</h4><ul>{q.references.map((r, i) => <li key={i}>{r}</li>)}</ul></>}
-              {!!q.sourceNotes?.length && <><h4>Source notes</h4><ul>{q.sourceNotes.map((r, i) => <li key={i}>{r}</li>)}</ul></>}
             </section>
           )}
         </div>
