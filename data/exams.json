@@ -1852,11 +1852,11 @@
  {
   "id": 76,
   "title": "PICU Final 2025 Q76",
-  "scenario": "Post appendectomy on half-normal saline, low Na — low sodium intake",
+  "scenario": "Post appendectomy on half-normal saline, low Na",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Handwritten answer appears to say decrease sodium intake",
-  "explanation": "Exam answer: Handwritten answer appears to say decrease sodium intake",
+  "correctAnswerText": "SIADH",
+  "explanation": "Exam answer: SIADH",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3298.; Pediatric Nephrology, 8th ed., PDF page 1105."
   ],
@@ -3813,9 +3813,9 @@
    "C": "HbS less than 70",
    "D": "HbS less than 30"
   },
-  "correctAnswer": "D",
-  "correctAnswerText": "HbS less than 30",
-  "explanation": null,
+  "correctAnswer": "A",
+  "correctAnswerText": "Hb target more than 100",
+  "explanation": "Exam answer: A. Hb target more than 100",
   "references": [
    "Chou ST et al. ASH SCD transfusion guideline 2020"
   ],
@@ -4331,9 +4331,9 @@
    "B": "Cerebral Salt Wasting",
    "C": "SIADH"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Low sodium intake",
-  "explanation": null,
+  "correctAnswer": "C",
+  "correctAnswerText": "SIADH",
+  "explanation": "Exam answer: C. SIADH",
   "references": [
    "Feld LG et al. AAP maintenance fluids 2018"
   ],
@@ -5058,9 +5058,9 @@
    "C": "Autonomy",
    "D": "Social justice"
   },
-  "correctAnswer": "D",
-  "correctAnswerText": "Social justice",
-  "explanation": null,
+  "correctAnswer": "B",
+  "correctAnswerText": "Non-maleficence",
+  "explanation": "Exam answer: B. Non-maleficence",
   "references": [
    "Beauchamp & Childress, Principles of Biomedical Ethics; AAP palliative care policy"
   ],
@@ -7863,15 +7863,20 @@
   "id": 300,
   "title": "PICU Final 2018 Q78",
   "scenario": "Heart transplant, deteriorates within 24 h:",
-  "choices": {},
-  "correctAnswer": "A",
-  "correctAnswerText": "Acute rejection",
-  "explanation": "Exam answer: A. Acute rejection",
+  "choices": {
+   "A": "Hyperacute rejection",
+   "B": "Acute rejection",
+   "C": "Reperfusion after ischemia time",
+   "D": "Hypocalcemia"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "Reperfusion injury",
+  "explanation": "Exam answer: C. Reperfusion injury",
   "references": [
    "ISHLT registry"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2018",
   "category": "PICU Final 2018",
   "visuals": {
@@ -17461,15 +17466,19 @@
   "id": 673,
   "title": "PICU Promotion 2022 Q7",
   "scenario": "Fontan circulation 6 month back with shock and respiratory failure started on dobutamine:",
-  "choices": {},
-  "correctAnswer": "A",
-  "correctAnswerText": "Give normal saline bolus to increase cardiac index to 3",
-  "explanation": "Exam answer: A. Give normal saline bolus to increase cardiac index to 3.",
+  "choices": {
+   "A": "Give normal saline bolus to increase cardiac index to 3",
+   "B": "Increase dobutamine to increase cardiac index to 3",
+   "C": "Transfuse blood to a hemoglobin of 12"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "Transfuse blood to a hemoglobin of 12",
+  "explanation": "Exam answer: C. Transfuse blood to a hemoglobin of 12",
   "references": [
    "Book question (2021 file); Fuhrman & Zimmerman, 6e, single-ventricle physiology"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2022",
   "category": "PICU Promotion 2022",
   "visuals": {
@@ -17602,9 +17611,9 @@
    "C": "Reperfusion after ischemia time",
    "D": "Hypocalcemia"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Acute rejection",
-  "explanation": null,
+  "correctAnswer": "C",
+  "correctAnswerText": "Reperfusion after ischemia time",
+  "explanation": "Exam answer: C. Reperfusion after ischemia time",
   "references": [
    "Book question (2021 file); Fuhrman & Zimmerman, 6e, heart transplantation"
   ],
@@ -17787,9 +17796,9 @@
    "C": "Long-chain triglycerides",
    "D": "Albumin 20 percent"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Elimination of enteral feeding",
-  "explanation": null,
+  "correctAnswer": "B",
+  "correctAnswerText": "Medium-chain triglycerides",
+  "explanation": "Exam answer: B. Medium-chain triglycerides",
   "references": [
    "Fuhrman & Zimmerman, 6e, chylothorax"
   ],
@@ -18093,9 +18102,9 @@
    "C": "Most common in traumatic brain injury",
    "D": "Strong recommendation to start phenytoin in all traumatic patient"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Phenytoin not affect hemodynamics",
-  "explanation": null,
+  "correctAnswer": "A",
+  "correctAnswerText": "Most common seizure within first 24 hours",
+  "explanation": "Exam answer: A. Most common seizure within first 24 hours",
   "references": [
    "Kochanek PM et al. BTF pediatric severe TBI guidelines 2019"
   ],
@@ -18280,9 +18289,9 @@
    "B": "Cerebral Salt Wasting",
    "C": "SIADH"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Low sodium intake",
-  "explanation": null,
+  "correctAnswer": "C",
+  "correctAnswerText": "SIADH",
+  "explanation": "Exam answer: C. SIADH",
   "references": [
    "Feld LG et al. AAP maintenance IV fluids guideline, Pediatrics 2018"
   ],
@@ -18309,9 +18318,9 @@
    "B": "Septic emboli",
    "C": "Autonomic dysregulation due to sepsis"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Septic emboli",
-  "explanation": null,
+  "correctAnswer": "C",
+  "correctAnswerText": "Autonomic dysregulation due to sepsis",
+  "explanation": "Exam answer: C. Autonomic dysregulation due to sepsis",
   "references": [
    "Fuhrman & Zimmerman, 6e, septic shock"
   ],
@@ -19830,9 +19839,9 @@
    "C": "Systemic vasodilator",
    "D": "Inotropes"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Volume replacement",
-  "explanation": null,
+  "correctAnswer": "D",
+  "correctAnswerText": "Inotropes",
+  "explanation": "Exam answer: D. Inotropes",
   "references": [
    "Manual of Pediatric Cardiac Care 2e; Fuhrman & Zimmerman, 6e"
   ],
@@ -22957,9 +22966,9 @@
    "C": "Upgrade to vancomycin and cefepime",
    "D": "Repeat cultures and wait for sensitivity"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "Upgrade to vancomycin and cefepime.",
-  "explanation": "Broaden to anti-pseudomonal cover with vancomycin",
+  "correctAnswer": "B",
+  "correctAnswerText": "Upgrade to vancomycin, ceftazidime, metronidazole",
+  "explanation": "Exam answer: B. Upgrade to vancomycin, ceftazidime, metronidazole\n\nBroaden to anti-pseudomonal cover with vancomycin",
   "references": [
    "IDSA guidance; Fuhrman & Zimmerman, 6e"
   ],
@@ -30594,13 +30603,13 @@
   "title": "PICU Final 2022 Q14",
   "scenario": "Case of recurrent aspiration CT chest, and bronchoscopy showed tracheal bulging RX",
   "choices": {
-   "A": "Surgical vessel proxy",
+   "A": "Aortopexy (surgical vessel proxy)",
    "B": "Tracheostomy",
    "C": "Tracheal stent"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "Tracheal stent",
-  "explanation": null,
+  "correctAnswer": "A",
+  "correctAnswerText": "Aortopexy",
+  "explanation": "Exam answer: A. Aortopexy",
   "references": [
    "Fuhrman & Zimmerman, 6e, ch. 44"
   ],
@@ -31033,11 +31042,12 @@
   "choices": {
    "A": "Persistent left SVC",
    "B": "PDA",
-   "C": "ASD"
+   "C": "ASD",
+   "D": "Decompressing venous collateral"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "PDA",
-  "explanation": null,
+  "correctAnswer": "D",
+  "correctAnswerText": "Decompressing venous collateral",
+  "explanation": "Exam answer: D. Decompressing venous collateral",
   "references": [
    "Fuhrman & Zimmerman, 6e, ch. 36"
   ],
@@ -34753,9 +34763,9 @@
    "B": "Increase dobutamine to increase cardiac index to 3",
    "C": "Transfuse blood to a hemoglobin of 12"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Give normal saline bolus to increase cardiac index to 3.",
-  "explanation": null,
+  "correctAnswer": "C",
+  "correctAnswerText": "Transfuse blood to a hemoglobin of 12",
+  "explanation": "Exam answer: C. Transfuse blood to a hemoglobin of 12",
   "references": [
    "Fuhrman & Zimmerman, 6e, single-ventricle physiology"
   ],
@@ -35564,15 +35574,19 @@
   "id": 1394,
   "title": "PICU Promotion 2021 Q38",
   "scenario": "Post-surgical, NPO on D5 ½NS, developed convulsion, Na 112:",
-  "choices": {},
-  "correctAnswer": "A",
-  "correctAnswerText": "Low sodium intake.",
-  "explanation": "Exam answer: A. Low sodium intake.",
+  "choices": {
+   "A": "Low sodium intake",
+   "B": "Cerebral Salt Wasting",
+   "C": "SIADH"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "SIADH",
+  "explanation": "Exam answer: C. SIADH",
   "references": [
    "Feld LG et al. AAP maintenance IV fluids guideline, Pediatrics 2018"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2021",
   "category": "PICU Promotion 2021",
   "visuals": {
@@ -35595,9 +35609,9 @@
    "C": "Thrombosis",
    "D": "Compensatory vasoconstriction of extremity skin and muscle vascular beds"
   },
-  "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "(high-dose epinephrine, falling lactate): compensatory vasoconstriction of skin and muscle beds",
+  "correctAnswer": "B",
+  "correctAnswerText": "Autonomic due to sepsis",
+  "explanation": "Exam answer: B. Autonomic due to sepsis",
   "references": [
    "Fuhrman & Zimmerman, 6e, septic shock"
   ],
@@ -36105,13 +36119,13 @@
   "scenario": "Neonate, gram-negative rod bacteremia, empyema, intervention:",
   "choices": {
    "A": "Convert to cefepime, vancomycin",
-   "B": "Convert to cefepime, vancomycin, metronidazole",
+   "B": "Convert to ceftazidime, vancomycin, metronidazole",
    "C": "Repeat culture, continue on gentamicin",
    "D": "Wait for culture sensitivity"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Convert to cefepime, vancomycin, metronidazole.",
-  "explanation": "Broaden to an anti-pseudomonal β-lactam (cefepime) ± vancomycin and drain the empyema",
+  "correctAnswerText": "Convert to ceftazidime, vancomycin, metronidazole",
+  "explanation": "Exam answer: B. Convert to ceftazidime, vancomycin, metronidazole\n\nBroaden to an anti-pseudomonal β-lactam (ceftazidime) with vancomycin and metronidazole and drain the empyema",
   "references": [
    "AAP Red Book 2024–2027"
   ],
@@ -36789,15 +36803,19 @@
   "id": 1440,
   "title": "PICU Promotion 2021 Q84",
   "scenario": "Abdominal trauma not responding to fluid, unstable hemodynamics:",
-  "choices": {},
+  "choices": {
+   "A": "To give un-crossmatched O negative blood",
+   "B": "Exploratory laparotomy",
+   "C": "Urgent abdominal CT"
+  },
   "correctAnswer": "A",
-  "correctAnswerText": "Abdominal drain",
-  "explanation": "Exam answer: A. Abdominal drain",
+  "correctAnswerText": "To give un-crossmatched O negative blood",
+  "explanation": "Exam answer: A. To give un-crossmatched O negative blood",
   "references": [
    "Fuhrman & Zimmerman, 6e, pediatric trauma"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2021",
   "category": "PICU Promotion 2021",
   "visuals": {
@@ -53401,9 +53419,9 @@
    "B": "Both IVIG and plasmapheresis can be highly improve outcome",
    "C": "Absent peripheral reflexes"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "Absent peripheral reflexes",
-  "explanation": "Exam answer: C. Absent peripheral reflexes\n\nKey point: Weakness reaches its nadir within 4 weeks; recovery takes weeks to months.",
+  "correctAnswer": "A",
+  "correctAnswerText": "Improve 2-4 weeks",
+  "explanation": "Exam answer: A. Improve 2-4 weeks\n\nKey point: Weakness reaches its nadir within 4 weeks, with improvement typically beginning over the following 2–4 weeks; full recovery takes weeks to months.",
   "references": [
    "van den Berg B et al. Nat Rev Neurol 2014; Fuhrman & Zimmerman, 6e"
   ],
