@@ -74330,7 +74330,7 @@
   "title": "PICU Promotion 2024 Q16",
   "scenario": "Tetralogy of Fallot, post repair, in shock (capillary refill 5 s, weak pulses, cool extremities, HR 150, BP 80/20, temperature 37 °C) with arrhythmia. Management?",
   "choices": {
-   "A": "Atrial pacing 140/min",
+   "A": "Atrial pacing 150/min",
    "B": "Epinephrine 0.05 mcg/kg/min",
    "C": "Norepinephrine 0.05 mcg/kg/min",
    "D": "Ventricular pacing 140/min"
@@ -74511,12 +74511,12 @@
   "choices": {
    "A": "0.21",
    "B": "0.46",
-   "C": "0.57",
+   "C": "0.52",
    "D": "0.67"
   },
   "correctAnswer": "C",
-  "correctAnswerText": "≈0.52 (closest option 0.57)",
-  "explanation": "Exam answer: ≈0.52 (closest option 0.57)\n\nAlveolar gas equation: PAO2 in Abha = 0.80×(500−47) − 40/0.8 = 362 − 50 = 312 mmHg. In Jeddah: FiO2 = (312 + 50)/(747−47) = 362/700 ≈ 0.52.",
+  "correctAnswerText": "≈0.52.",
+  "explanation": "Exam answer: ≈0.52.\n\nAlveolar gas equation: PAO2 in Abha = 0.80×(500−47) − 40/0.8 = 362 − 50 = 312 mmHg. In Jeddah: FiO2 = (312 + 50)/(747−47) = 362/700 ≈ 0.52.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — altitude / alveolar gas equation (chapter-level)."
   ],
@@ -74653,7 +74653,7 @@
   "scenario": "Asthma on bronchodilators, difficulty speaking but communicating, good perfusion, SpO2 88%, PaCO2 48 mmHg.",
   "choices": {
    "A": "Non-rebreathing mask ventilation",
-   "B": "CPAP",
+   "B": "CPAP” non-invasive ventilation trial”",
    "C": "Intubation"
   },
   "correctAnswer": "B",
@@ -75373,11 +75373,11 @@
    "A": "NS 20 mL/kg bolus",
    "B": "D10% 4 mL/kg bolus",
    "C": "D10 4 mL/kg in addition to NS 20 mL/kg",
-   "D": "D5NS 20 mL/kg"
+   "D": "D5NS 20ml/kg"
   },
   "correctAnswer": "D",
-  "correctAnswerText": "D5NS 20 mL/kg",
-  "explanation": "Exam answer: D5NS 20 mL/kg",
+  "correctAnswerText": "D5NS 20ml/kg",
+  "explanation": "Exam answer: D5NS 20ml/kg",
   "references": [],
   "sourceNotes": [],
   "answerOnly": false,
@@ -75434,13 +75434,13 @@
   "scenario": "Epidural bupivacaine toxicity: sudden hypotension and bradycardia, CPR with epinephrine boluses; HR 40, BP 50/38. What medication to give?",
   "choices": {
    "A": "Atropine",
-   "B": "Amino acid infusion (as recalled)",
+   "B": "IV lipid emulsion",
    "C": "Norepinephrine",
    "D": "Epinephrine"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "IV lipid emulsion (recalled as 'amino acid infusion')",
-  "explanation": "Exam answer: IV lipid emulsion (recalled as 'amino acid infusion')\n\nLocal anaesthetic systemic toxicity (LAST) from bupivacaine is treated with 20% intravenous lipid emulsion alongside CPR, airway/oxygenation and benzodiazepine for seizures; avoid vasopressin/calcium-channel blockers and use reduced-dose epinephrine.",
+  "correctAnswerText": "IV lipid emulsion",
+  "explanation": "Exam answer: IV lipid emulsion\n\nLocal anaesthetic systemic toxicity (LAST) from bupivacaine is treated with 20% intravenous lipid emulsion alongside CPR, airway/oxygenation and benzodiazepine for seizures; avoid vasopressin/calcium-channel blockers and use reduced-dose epinephrine.",
   "references": [
    "ASRA LAST checklist. Fuhrman & Zimmerman, 6th ed. — local anaesthetic toxicity (chapter-level)."
   ],
@@ -75630,13 +75630,13 @@
   "title": "PICU Promotion 2024 Q84",
   "scenario": "Blunt abdominal trauma, hemodynamically unstable, not responding to IV crystalloid.",
   "choices": {
-   "A": "Give uncrossmatched O-negative blood",
+   "A": "Give uncross matched O-negative blood",
    "B": "Exploratory laparotomy",
    "C": "Urgent abdominal CT"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Give uncrossmatched O-negative blood",
-  "explanation": "Exam answer: Give uncrossmatched O-negative blood\n\nAn unstable blunt-trauma patient who does not respond to fluids needs damage-control resuscitation (blood products, TXA) and immediate operative hemorrhage control not CT. Uncrossmatched O-negative blood is given en route/in theatre.",
+  "correctAnswerText": "Give uncross matched O-negative blood",
+  "explanation": "Exam answer: Give uncross matched O-negative blood\n\nAn unstable blunt-trauma patient who does not respond to fluids needs damage-control resuscitation (blood products, TXA) and immediate operative hemorrhage control not CT. Uncrossmatched O-negative blood is given en route/in theatre.",
   "references": [
    "ATLS / pediatric trauma guidance. Fuhrman & Zimmerman, 6th ed. — trauma (chapter-level)."
   ],
@@ -75651,7 +75651,7 @@
   "title": "PICU Promotion 2024 Q85",
   "scenario": "Chest ultrasound A-line picture.",
   "choices": {
-   "A": "A-lines with bat sign (as recalled: 'Pat signs')",
+   "A": "A-lines with bat sign ('Pat signs')",
    "B": "A-lines with sinusoidal wave",
    "C": "B-lines"
   },
@@ -76164,11 +76164,11 @@
    "A": "NS 20 mL/kg bolus",
    "B": "D10% 4 mL/kg bolus",
    "C": "D10 4 mL/kg in addition to NS 20 mL/kg",
-   "D": "D5NS 20 mL/kg"
+   "D": "D5NS 20ml/kg"
   },
   "correctAnswer": "D",
-  "correctAnswerText": "D5NS 20 mL/kg",
-  "explanation": "Exam answer: D. D5NS 20 mL/kg",
+  "correctAnswerText": "D5NS 20ml/kg",
+  "explanation": "Exam answer: D. D5NS 20ml/kg",
   "references": [],
   "sourceNotes": [
    "Asked once  ·  Promotion 2024"
