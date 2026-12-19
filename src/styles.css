@@ -260,6 +260,7 @@ a{color:var(--blue);text-decoration:none}
 .choice.correct{border-color:var(--green);background:color-mix(in srgb,var(--green) 13%,var(--card));
   box-shadow:0 16px 38px rgba(201,162,39,.34),inset 0 0 0 1px rgba(201,162,39,.45);animation:correctPop .65s var(--spring) both}
 .choice.wrong{border-color:var(--red);background:color-mix(in srgb,var(--red) 11%,var(--card))}
+.choice:disabled{opacity:1}
 .choice.dim{opacity:.48}
 .shake{animation:shake .5s ease both}
 @keyframes correctPop{0%{transform:scale(.97)}55%{transform:scale(1.022)}100%{transform:scale(1)}}
