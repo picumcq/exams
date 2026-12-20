@@ -17,6 +17,7 @@ declare const __BUILD_DATE__: string;
 type Mode = "study" | "test";
 type Tab = "today" | "library" | "sessions" | "more";
 type AnswerState = "correct" | "incorrect" | "revealed" | "unkeyed";
+type ListFilter = "correct" | "incorrect" | "answered" | "notanswered" | "marked" | "note";
 interface Session {
   id: string; examId: string; examLabel: string; subCat: string; mode: Mode;
   random: boolean; questionIds: number[]; currentIndex: number;
@@ -759,6 +760,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
   const [summary, setSummary] = useState(session.status === "completed");
   const [showList, setShowList] = useState(false);
   const [listQuery, setListQuery] = useState("");
+  const [listFilters, setListFilters] = useState<ListFilter[]>([]);
   const [notes, setNotes] = useState<NotesMap>(loadNotes);
   const [noteOpen, setNoteOpen] = useState(false);
   const saveNote = useCallback((qid: number, note: NoteData) => {
@@ -794,6 +796,30 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
   const revealedN = revealedCount(session.progress);
   const correct = Object.values(session.progress).filter((p) => p.state === "correct").length;
   const marked = session.marked.includes(q.id);
+
+  const toggleListFilter = (f: ListFilter) =>
+    setListFilters((prev) => (prev.includes(f) ? prev.filter((x) => x !== f) : [...prev, f]));
+  const matchesListFilters = (qq: Question) => {
+    if (!listFilters.length) return true;
+    const st = session.progress[qq.id]?.state;
+    const isAnswered = st === "correct" || st === "incorrect";
+    return listFilters.every((f) =>
+      f === "correct" ? st === "correct"
+      : f === "incorrect" ? st === "incorrect"
+      : f === "answered" ? isAnswered
+      : f === "notanswered" ? !isAnswered
+      : f === "marked" ? session.marked.includes(qq.id)
+      : hasNote(notes[qq.id + 100000]));
+  };
+  const listQ = listQuery.trim().toLowerCase();
+  const visibleItems = questions
+    .map((qq, i) => ({ qq, i }))
+    .filter(({ qq, i }) => {
+      if (!matchesListFilters(qq)) return false;
+      if (!listQ) return true;
+      const stem = (cleanScenario(qq.displayScenario || qq.scenario) || qq.title || "").replace(/\s+/g, " ").trim();
+      return String(i + 1) === listQ || stem.toLowerCase().includes(listQ) || (qq.title || "").toLowerCase().includes(listQ);
+    });
 
   const record = (sel: string, state: AnswerState) =>
     patch({ progress: { ...session.progress, [q.id]: { selected: sel, state } } });
@@ -980,20 +1006,38 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
                 placeholder="Go to number or search…" inputMode="search" />
               {listQuery && <button aria-label="Clear" onClick={() => setListQuery("")}><X size={15} /></button>}
             </label>
-            <div className="drawer-legend">
-              <span><i className="dot current" />Current</span>
-              <span><i className="dot correct" />Correct</span>
-              <span><i className="dot incorrect" />Incorrect</span>
-              <span><i className="dot answered" />Answered</span>
-              <span><Bookmark size={12} fill="currentColor" />Marked</span>
-              <span><StickyNote size={12} />Note</span>
+            <div className="drawer-legend" role="group" aria-label="Filter questions">
+              <span className="legend-static"><i className="dot current" />Current</span>
+              <button type="button" className={`filter-chip ${listFilters.includes("correct") ? "active" : ""}`}
+                aria-pressed={listFilters.includes("correct")} onClick={() => toggleListFilter("correct")}>
+                <i className="dot correct" />Correct</button>
+              <button type="button" className={`filter-chip ${listFilters.includes("incorrect") ? "active" : ""}`}
+                aria-pressed={listFilters.includes("incorrect")} onClick={() => toggleListFilter("incorrect")}>
+                <i className="dot incorrect" />Incorrect</button>
+              <button type="button" className={`filter-chip ${listFilters.includes("answered") ? "active" : ""}`}
+                aria-pressed={listFilters.includes("answered")} onClick={() => toggleListFilter("answered")}>
+                <i className="dot answered" />Answered</button>
+              <button type="button" className={`filter-chip ${listFilters.includes("notanswered") ? "active" : ""}`}
+                aria-pressed={listFilters.includes("notanswered")} onClick={() => toggleListFilter("notanswered")}>
+                <i className="dot notanswered" />Not answered</button>
+              <button type="button" className={`filter-chip ${listFilters.includes("marked") ? "active" : ""}`}
+                aria-pressed={listFilters.includes("marked")} onClick={() => toggleListFilter("marked")}>
+                <Bookmark size={12} fill="currentColor" />Marked</button>
+              <button type="button" className={`filter-chip ${listFilters.includes("note") ? "active" : ""}`}
+                aria-pressed={listFilters.includes("note")} onClick={() => toggleListFilter("note")}>
+                <StickyNote size={12} />Note</button>
+              {listFilters.length > 0 && (
+                <button type="button" className="filter-chip clear" onClick={() => setListFilters([])}>
+                  <X size={12} />Clear all</button>
+              )}
             </div>
+            {listFilters.length > 0 && (
+              <p className="drawer-filter-count">{visibleItems.length} of {questions.length} questions match</p>
+            )}
             <div className="drawer-list" ref={listRef}>
-              {questions.map((qq, i) => {
+              {visibleItems.map(({ qq, i }) => {
                 const p = session.progress[qq.id];
                 const stem = (cleanScenario(qq.displayScenario || qq.scenario) || qq.title || "").replace(/\s+/g, " ").trim();
-                const q2 = listQuery.trim().toLowerCase();
-                if (q2 && String(i + 1) !== q2 && !stem.toLowerCase().includes(q2) && !(qq.title || "").toLowerCase().includes(q2)) return null;
                 const status = p?.state || "";
                 return (
                   <button key={qq.id} ref={i === index ? currentRef : undefined}
@@ -1007,11 +1051,11 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
                   </button>
                 );
               })}
-              {listQuery && !questions.some((qq, i) => {
-                const stem = (cleanScenario(qq.displayScenario || qq.scenario) || qq.title || "").toLowerCase();
-                const q2 = listQuery.trim().toLowerCase();
-                return String(i + 1) === q2 || stem.includes(q2) || (qq.title || "").toLowerCase().includes(q2);
-              }) && <p className="drawer-empty">No question matches “{listQuery}”.</p>}
+              {visibleItems.length === 0 && (
+                <p className="drawer-empty">{listFilters.length
+                  ? "No questions match the selected filters."
+                  : <>No question matches “{listQuery}”.</>}</p>
+              )}
             </div>
           </aside>
         </div>
