@@ -50425,6 +50425,13 @@
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
+   "question": [
+    {
+     "src": "images/exams/master-2017-2026-q350-34ce81ae08f1.jpg",
+     "label": "",
+     "caption": "Final 2022  ·  Q54"
+    }
+   ],
    "explanation": [
     {
      "src": "images/exams/master-2017-2026-q350-d31171cf4cb5.jpg",
@@ -50435,11 +50442,6 @@
      "src": "images/exams/master-2017-2026-q350-4e5c9bdbf0c0.jpg",
      "label": "",
      "caption": "Final 2021  ·  Q30"
-    },
-    {
-     "src": "images/exams/master-2017-2026-q350-34ce81ae08f1.jpg",
-     "label": "",
-     "caption": "Final 2022  ·  Q54"
     }
    ]
   },
