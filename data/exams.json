@@ -10205,7 +10205,7 @@
  {
   "id": 373,
   "title": "PICU Final 2024 Q65",
-  "scenario": "12y old , pneumonia with ARDS required HFOV , still with ventilation failure , although maintain oxygen, HFOV setting MAP 30 , P 90 , H 7 ABG PH 7.1 , Paco2 80 , Pao2. 75 Hco3 22 Next step :",
+  "scenario": "12y old, pneumonia with ARDS required HFOV, still with ventilation failure, although maintain oxygen, HFOV setting MAP 30, ΔP 90, Hz 7, ABG pH 7.1, PaCO2 80, PaO2 75, HCO3 22. Next step:",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Decrease frequency.",
@@ -37688,7 +37688,7 @@
  {
   "id": 1466,
   "title": "Master 2017–2026 Q12",
-  "scenario": "GBS intubation criteria\n\nA 10 y case of GBS of the following indication for intubation?",
+  "scenario": "A 10 y case of GBS of the following indication for intubation?",
   "choices": {
    "A": "Vital capacity <30 mL/kg",
    "B": "NIF > -30 cmH2O",
@@ -37774,7 +37774,7 @@
  {
   "id": 1468,
   "title": "Master 2017–2026 Q14",
-  "scenario": "2019 TBI guideline — level of evidence\n\n2019 TBI guidelines: statement → level of evidence (two recall items, 84 and 85).",
+  "scenario": "2019 TBI guidelines: statement → level of evidence (two recall items, 84 and 85).",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
@@ -37808,7 +37808,7 @@
  {
   "id": 1469,
   "title": "Master 2017–2026 Q15",
-  "scenario": "Caustic ingestion — endoscopy\n\nIngested unknown soda bottle suspected acidic, no lesions in oral or nasopharynx, clinically:",
+  "scenario": "Ingested unknown soda bottle suspected acidic, no lesions in oral or nasopharynx, clinically:",
   "choices": {
    "A": "Referral for emergent esophagoscopy",
    "B": "Emergent serial upper GI study",
@@ -38102,7 +38102,7 @@
  {
   "id": 1478,
   "title": "Master 2017–2026 Q24",
-  "scenario": "Capnogram evidence of incomplete exhalation\n\n10 y , asthma patient , ventilated , rate 16 , Peep 5 , pic of ETco2 ( do not go to the baseline ) intervention ?",
+  "scenario": "10 y , asthma patient , ventilated , rate 16 , Peep 5 , pic of ETco2 ( do not go to the baseline ) intervention ?",
   "choices": {
    "A": "decrease vent rate"
   },
@@ -38274,7 +38274,7 @@
  {
   "id": 1483,
   "title": "Master 2017–2026 Q29",
-  "scenario": "Respiratory deterioration after transfusion\n\nAfter MVA with upper GI bleed, received RBC, FFP and platelets, respiratory deterioration:",
+  "scenario": "After MVA with upper GI bleed, received RBC, FFP and platelets, respiratory deterioration:",
   "choices": {
    "A": "TRALI"
   },
@@ -38374,7 +38374,7 @@
  {
   "id": 1486,
   "title": "Master 2017–2026 Q32",
-  "scenario": "Abdominal compartment syndrome in septic shock\n\nSeptic shock, given 60 ml/kg NS, low UOP, abdominal pressure 18",
+  "scenario": "Septic shock, given 60 ml/kg NS, low UOP, abdominal pressure 18",
   "choices": {
    "A": "Insert abdominal drain",
    "B": "Give Lasix"
@@ -38458,7 +38458,7 @@
  {
   "id": 1488,
   "title": "Master 2017–2026 Q34",
-  "scenario": "Brain-dead donor management\n\nBrain-dead donor being prepared for donation — what is needed?",
+  "scenario": "Brain-dead donor being prepared for donation — what is needed?",
   "choices": {
    "A": "Thyroxine, steroid, desmopressin, insulin",
    "B": "Thyroxine, steroid, insulin, erythropoietin"
@@ -38764,7 +38764,7 @@
  {
   "id": 1497,
   "title": "Master 2017–2026 Q43",
-  "scenario": "Cerebral edema in DKA\n\nBrain edema in a DKA patient (from articles):",
+  "scenario": "Brain edema in a DKA patient (from articles):",
   "choices": {
    "A": "Imaging if clinical symptoms",
    "B": "Mannitol"
@@ -38889,7 +38889,7 @@
  {
   "id": 1501,
   "title": "Master 2017–2026 Q47",
-  "scenario": "Benzodiazepine-refractory hyponatremic seizure\n\nCase of seizure lab showed Na 116 given 3 lorazepam what is the next:",
+  "scenario": "Case of seizure lab showed Na 116 given 3 lorazepam what is the next:",
   "choices": {
    "A": ". 3% hypertonic saline",
    "B": "Phenobarbital"
@@ -38939,7 +38939,7 @@
  {
   "id": 1502,
   "title": "Master 2017–2026 Q48",
-  "scenario": "Polyuria with hyponatremia after neurosurgery\n\nPost neurosurgery repaired Na 134, and increase UOP:",
+  "scenario": "Post neurosurgery repaired Na 134, and increase UOP:",
   "choices": {
    "A": "Cerebral salt wasting."
   },
@@ -39428,7 +39428,7 @@
  {
   "id": 1517,
   "title": "Master 2017–2026 Q63",
-  "scenario": "Refractory status epilepticus\n\ncase of recurrent seizures despitee lorazepam and phenytoin, phenobarbitone. What is Next therapy?",
+  "scenario": "case of recurrent seizures despitee lorazepam and phenytoin, phenobarbitone. What is Next therapy?",
   "choices": {
    "A": "Continuous midazolam infusion",
    "B": "Topamax"
@@ -39557,7 +39557,7 @@
  {
   "id": 1521,
   "title": "Master 2017–2026 Q67",
-  "scenario": "Hypocalcemia and infection after truncus repair\n\nPost truncus arteriosus repair; small thymus found at surgery; fever/infection; ↓ Ca. The reason:",
+  "scenario": "Post truncus arteriosus repair; small thymus found at surgery; fever/infection; ↓ Ca. The reason:",
   "choices": {
    "A": "Isolated T-cell defect",
    "B": "Combined immunodeficiency",
@@ -39667,7 +39667,7 @@
  {
   "id": 1524,
   "title": "Master 2017–2026 Q70",
-  "scenario": "CVP with prominent a wave\n\nCVP waveform with a prominent a wave:",
+  "scenario": "CVP waveform with a prominent a wave:",
   "choices": {
    "A": "Tricuspid stenosis"
   },
@@ -39727,7 +39727,7 @@
  {
   "id": 1525,
   "title": "Master 2017–2026 Q71",
-  "scenario": "ICP waveform with raised P2\n\nICP wave form (picture with raised P2)",
+  "scenario": "ICP wave form (picture with raised P2)",
   "choices": {
    "A": "Poor brain compliance",
    "B": "EVD malposition",
@@ -39860,7 +39860,7 @@
  {
   "id": 1527,
   "title": "Master 2017–2026 Q73",
-  "scenario": "Neonate with bilateral dysplastic kidneys\n\nDysplastic kidneys (neonate) — management:",
+  "scenario": "Dysplastic kidneys (neonate) — management:",
   "choices": {
    "A": "Peritoneal dialysis",
    "B": "Hemodialysis",
@@ -39966,7 +39966,7 @@
  {
   "id": 1530,
   "title": "Master 2017–2026 Q76",
-  "scenario": "Sickle cell before cholecystectomy\n\nPatient with sickle cell anemia going for cholecystectomy. What should be done?",
+  "scenario": "Patient with sickle cell anemia going for cholecystectomy. What should be done?",
   "choices": {
    "A": "HbS should be less than 70%",
    "B": "HbS should be less than 40%",
@@ -40024,7 +40024,7 @@
  {
   "id": 1531,
   "title": "Master 2017–2026 Q77",
-  "scenario": "Acute chest syndrome with Hb 8\n\nSickle cell disease with acute chest syndrome; Hb around 8 — management:",
+  "scenario": "Sickle cell disease with acute chest syndrome; Hb around 8 — management:",
   "choices": {
    "A": "Exchange transfusion",
    "B": "Simple transfusion"
@@ -40147,7 +40147,7 @@
  {
   "id": 1534,
   "title": "Master 2017–2026 Q80",
-  "scenario": "Post-op tamponade with hypotension\n\nScenario of case had post OP signs of tamponade with hypotension. What to do next",
+  "scenario": "Scenario of case had post OP signs of tamponade with hypotension. What to do next",
   "choices": {
    "A": "5% albumin bolus",
    "B": "Pericardiocentesis",
@@ -40200,7 +40200,7 @@
  {
   "id": 1535,
   "title": "Master 2017–2026 Q81",
-  "scenario": "Norepinephrine and cerebral blood flow\n\nCBF and norepinephrine:",
+  "scenario": "CBF and norepinephrine:",
   "choices": {
    "A": "Increase MAP to and effect auto-regulation",
    "B": "Works on alpha 1",
@@ -40400,7 +40400,7 @@
  {
   "id": 1541,
   "title": "Master 2017–2026 Q87",
-  "scenario": "Asthma: hypotension on ventilation\n\n11-year-old with asthma, on all meds: ↓BP, ↑RR. Cause?",
+  "scenario": "11-year-old with asthma, on all meds: ↓BP, ↑RR. Cause?",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Lung overdistension → ↓ venous return",
@@ -40526,7 +40526,7 @@
  {
   "id": 1545,
   "title": "Master 2017–2026 Q91",
-  "scenario": "Heat stroke with family history of MH\n\nWent for Umrah, heat stroke, family history of malignant hyperthermia:",
+  "scenario": "Went for Umrah, heat stroke, family history of malignant hyperthermia:",
   "choices": {
    "A": "Dark urine",
    "B": "Hemiparesis"
@@ -40606,7 +40606,7 @@
  {
   "id": 1547,
   "title": "Master 2017–2026 Q93",
-  "scenario": "Acute pancreatitis\n\nPatient came complaining of severe epigastric Abdominal pain , laying forward , provided CT image showed inflamed pancreas,diagnostic test:",
+  "scenario": "Patient came complaining of severe epigastric Abdominal pain , laying forward , provided CT image showed inflamed pancreas,diagnostic test:",
   "choices": {
    "A": "Amylase",
    "B": "Troponin",
@@ -40756,7 +40756,7 @@
  {
   "id": 1550,
   "title": "Master 2017–2026 Q96",
-  "scenario": "Ethical principle behind DNR\n\nChild with a recurrent brain tumor; decision for DNR. What is the concept of DNR in this patient?",
+  "scenario": "Child with a recurrent brain tumor; decision for DNR. What is the concept of DNR in this patient?",
   "choices": {
    "A": "Beneficence",
    "B": "Non-maleficence",
@@ -40801,7 +40801,7 @@
  {
   "id": 1551,
   "title": "Master 2017–2026 Q97",
-  "scenario": "Disclosure of errors\n\nOncology patient, medical error:",
+  "scenario": "Oncology patient, medical error:",
   "choices": {
    "A": "Full Disclosure to the family",
    "B": "Refer to morbidity committee"
@@ -40851,7 +40851,7 @@
  {
   "id": 1552,
   "title": "Master 2017–2026 Q98",
-  "scenario": "Research consent with only the brother present\n\nResearch requiring consent; only the brother is available:",
+  "scenario": "Research requiring consent; only the brother is available:",
   "choices": {
    "A": "Parent not available — can't enrol in research"
   },
@@ -40982,7 +40982,7 @@
  {
   "id": 1556,
   "title": "Master 2017–2026 Q102",
-  "scenario": "Burn fluid method\n\nBurn about 25% TBSA, vitally stable in ED, ABC maintained — which method for fluid resuscitation?",
+  "scenario": "Burn about 25% TBSA, vitally stable in ED, ABC maintained — which method for fluid resuscitation?",
   "choices": {
    "A": "Parkland formula"
   },
@@ -41030,7 +41030,7 @@
  {
   "id": 1557,
   "title": "Master 2017–2026 Q103",
-  "scenario": "MAP 98/56\n\nBlood pressure 98 / 56. Mean arterial blood pressure calculation :",
+  "scenario": "Blood pressure 98 / 56. Mean arterial blood pressure calculation :",
   "choices": {
    "A": "70",
    "B": "55",
@@ -41168,7 +41168,7 @@
  {
   "id": 1560,
   "title": "Master 2017–2026 Q106",
-  "scenario": "Paralytic in renal failure\n\nBest muscle relaxant in a patient with renal failure?",
+  "scenario": "Best muscle relaxant in a patient with renal failure?",
   "choices": {
    "A": "Rocuronium",
    "B": "Vecuronium",
@@ -41255,7 +41255,7 @@
  {
   "id": 1562,
   "title": "Master 2017–2026 Q108",
-  "scenario": "Delayed acetaminophen toxicity with liver failure\n\npt with acetaminophen toxicity present after 48 hr of ingestion , has signs of grade 3 liver failure (written in details), ammonia >670, high AST >2000, ALT>2000",
+  "scenario": "pt with acetaminophen toxicity present after 48 hr of ingestion , has signs of grade 3 liver failure (written in details), ammonia >670, high AST >2000, ALT>2000",
   "choices": {
    "A": "hemofiltration is superior to hemodialysis at this condition",
    "B": "no role of acetyl cystine at this time",
@@ -41300,7 +41300,7 @@
  {
   "id": 1563,
   "title": "Master 2017–2026 Q109",
-  "scenario": "TCA toxicity with ECG changes\n\nTCA ingestion with ECG changes:",
+  "scenario": "TCA ingestion with ECG changes:",
   "choices": {
    "A": "NaHCO₃"
   },
@@ -41396,7 +41396,7 @@
  {
   "id": 1566,
   "title": "Master 2017–2026 Q112",
-  "scenario": "Raccoon eyes\n\nTBI with Raccoon eye:",
+  "scenario": "TBI with Raccoon eye:",
   "choices": {
    "A": "Basal skull fracture",
    "B": "Epidural",
@@ -41447,7 +41447,7 @@
  {
   "id": 1567,
   "title": "Master 2017–2026 Q113",
-  "scenario": "Cushing triad in trauma\n\nTrauma with Cushing triad — management:",
+  "scenario": "Trauma with Cushing triad — management:",
   "choices": {
    "A": "Intubate"
   },
@@ -41490,7 +41490,7 @@
  {
   "id": 1568,
   "title": "Master 2017–2026 Q114",
-  "scenario": "Post-traumatic seizures\n\nTBI, anti-seizure phenytoin, correct statement:",
+  "scenario": "TBI, anti-seizure phenytoin, correct statement:",
   "choices": {
    "A": "Most common seizure within first 24 hours",
    "B": "Phenytoin not affect hemodynamics",
@@ -41662,7 +41662,7 @@
  {
   "id": 1572,
   "title": "Master 2017–2026 Q118",
-  "scenario": "Anterior mediastinal mass\n\nPatient with mediastinal mass when lying down distress and desating next.",
+  "scenario": "Patient with mediastinal mass when lying down distress and desating next.",
   "choices": {
    "A": "Continue Ct without sedation",
    "B": "Intubate and proceed with CT",
@@ -41714,7 +41714,7 @@
  {
   "id": 1573,
   "title": "Master 2017–2026 Q119",
-  "scenario": "Pre-operative fasting\n\nChild fasting from food for 6 hours for the OR, had water 3 hours ago — action (review fasting times for liquids, water, milk, food).",
+  "scenario": "Child fasting from food for 6 hours for the OR, had water 3 hours ago — action (review fasting times for liquids, water, milk, food).",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
@@ -41806,7 +41806,7 @@
  {
   "id": 1576,
   "title": "Master 2017–2026 Q122",
-  "scenario": "Suspected meningitis\n\nA 3 year-old case of fever, headache, skin rash, neck stiffness, normal platelets and coagulation profile:",
+  "scenario": "A 3 year-old case of fever, headache, skin rash, neck stiffness, normal platelets and coagulation profile:",
   "choices": {
    "A": "Start antibiotics immediately, if LP and CT needed to be delayed",
    "B": "Wait for ct then do LP"
@@ -41926,7 +41926,7 @@
  {
   "id": 1579,
   "title": "Master 2017–2026 Q125",
-  "scenario": "RSV isolation\n\nPatient with respiratory failure , intubated , viral screening: Rsv positive , what is the type of isolation",
+  "scenario": "Patient with respiratory failure , intubated , viral screening: Rsv positive , what is the type of isolation",
   "choices": {
    "A": "droplet",
    "B": "airborne",
@@ -41993,7 +41993,7 @@
  {
   "id": 1581,
   "title": "Master 2017–2026 Q127",
-  "scenario": "IAA with absent thymus\n\nRecurrent infections, interrupted aortic arch, X-ray shows an absent thymus — most likely diagnosis?",
+  "scenario": "Recurrent infections, interrupted aortic arch, X-ray shows an absent thymus — most likely diagnosis?",
   "choices": {
    "A": "DiGeorge syndrome"
   },
@@ -42059,7 +42059,7 @@
  {
   "id": 1582,
   "title": "Master 2017–2026 Q128",
-  "scenario": "Seizure during dialysis with alkalosis\n\nDialysis, seizure — next step (VBG: alkalosis):",
+  "scenario": "Dialysis, seizure — next step (VBG: alkalosis):",
   "choices": {
    "A": "Calcium"
   },
@@ -42121,7 +42121,7 @@
  {
   "id": 1584,
   "title": "Master 2017–2026 Q130",
-  "scenario": "Thiopental weaning\n\nStatus epilepticus Midazolam 24 mcg/kg/min. and thiopental with burst suppression after 50 hours:",
+  "scenario": "Status epilepticus Midazolam 24 mcg/kg/min. and thiopental with burst suppression after 50 hours:",
   "choices": {
    "A": "Weaning of thiopental by 25 % Q 3 hr",
    "B": "Wean midazolam by 1 mcg Q 1 hr",
@@ -42184,7 +42184,7 @@
  {
   "id": 1585,
   "title": "Master 2017–2026 Q131",
-  "scenario": "Lung ultrasound A-lines\n\nChest US picu , what shows ?",
+  "scenario": "Chest US picu , what shows ?",
   "choices": {
    "A": "A lines with bat sign",
    "B": "A lines with sinusoidal wave",
@@ -42246,7 +42246,7 @@
  {
   "id": 1586,
   "title": "Master 2017–2026 Q132",
-  "scenario": "Warm shock with wide pulse pressure\n\nTachycardia, tachypnea and wide pulse pressure, CRT 1 second — which vasoactive drug will you start?",
+  "scenario": "Tachycardia, tachypnea and wide pulse pressure, CRT 1 second — which vasoactive drug will you start?",
   "choices": {
    "A": "Norepinephrine",
    "B": "Epinephrine",
@@ -42310,7 +42310,7 @@
  {
   "id": 1587,
   "title": "Master 2017–2026 Q133",
-  "scenario": "Adrenal crisis (CAH) with hypoglycemia and shock\n\nBaby in shock with hypoglycemia and hypotension (congenital adrenal hyperplasia scenario) — what will you give?",
+  "scenario": "Baby in shock with hypoglycemia and hypotension (congenital adrenal hyperplasia scenario) — what will you give?",
   "choices": {
    "A": "D10 4 mL/kg",
    "B": "NS 20 mL/kg",
@@ -42361,7 +42361,7 @@
  {
   "id": 1588,
   "title": "Master 2017–2026 Q134",
-  "scenario": "Unilateral eyelid swelling and proptosis\n\nPicture of viral illness followed by both right eyelids swelling, protrusion on syndrome:",
+  "scenario": "Picture of viral illness followed by both right eyelids swelling, protrusion on syndrome:",
   "choices": {
    "A": "Cavernous sinus thrombosis",
    "B": "Bacteria",
@@ -42412,7 +42412,7 @@
  {
   "id": 1589,
   "title": "Master 2017–2026 Q135",
-  "scenario": "Purple glove syndrome\n\nThis finding in the hand of the patient (picture) is a side effect of which medication?",
+  "scenario": "This finding in the hand of the patient (picture) is a side effect of which medication?",
   "choices": {
    "A": "IV phenytoin",
    "B": "IV vancomycin"
@@ -42534,7 +42534,7 @@
  {
   "id": 1592,
   "title": "Master 2017–2026 Q138",
-  "scenario": "Intubation drugs in severe asthma\n\nHIE patient and asthmatic with respiratory failure for intubation what is the proper agents",
+  "scenario": "HIE patient and asthmatic with respiratory failure for intubation what is the proper agents",
   "choices": {
    "A": "Ketamine (? and Rocuronium)",
    "B": "Fentanyl and Midazolam"
@@ -42584,7 +42584,7 @@
  {
   "id": 1593,
   "title": "Master 2017–2026 Q139",
-  "scenario": "Intussusception ultrasound diagnosis\n\nscenario of acute abdomen with US showed donut sign Diagnosis ?",
+  "scenario": "scenario of acute abdomen with US showed donut sign Diagnosis ?",
   "choices": {
    "A": "intussusception"
   },
@@ -42650,7 +42650,7 @@
  {
   "id": 1594,
   "title": "Master 2017–2026 Q140",
-  "scenario": "Early graft failure after heart transplant\n\nPost cadaveric heart transplant with heart failure, diagnosis:",
+  "scenario": "Post cadaveric heart transplant with heart failure, diagnosis:",
   "choices": {
    "A": "Hyperacute rejection",
    "B": "Acute rejection",
@@ -42707,7 +42707,7 @@
  {
   "id": 1595,
   "title": "Master 2017–2026 Q141",
-  "scenario": "Ventilating an asthmatic with pneumonia\n\nWeight 14 Kg, known Asthma and had Pneumonia and resp. failure. select ventilator setting:",
+  "scenario": "Weight 14 Kg, known Asthma and had Pneumonia and resp. failure. select ventilator setting:",
   "choices": {
    "A": "PC 18, PEEP 6, Rate 16, FiO2 100",
    "B": "PC 16, PEEP 0, Rate 16, FiO2 100",
@@ -42752,7 +42752,7 @@
  {
   "id": 1596,
   "title": "Master 2017–2026 Q142",
-  "scenario": "Empiric antibiotics in toxic shock\n\ncase of toxic shock syndrome what is best abx:",
+  "scenario": "case of toxic shock syndrome what is best abx:",
   "choices": {
    "A": "vancomycin ceftriaxone clindamycin",
    "B": "Clindamycin, Gentamicin, Flagyl",
@@ -42905,7 +42905,7 @@
  {
   "id": 1599,
   "title": "Master 2017–2026 Q145",
-  "scenario": "Snakebite first aid\n\nSnake bite, 30 min far away from hospital:",
+  "scenario": "Snake bite, 30 min far away from hospital:",
   "choices": {
    "A": "Splint arm and comfortable Position",
    "B": "Incision and suck",
@@ -43050,7 +43050,7 @@
  {
   "id": 1603,
   "title": "Master 2017–2026 Q149",
-  "scenario": "Seizure in renal failure starting CRRT\n\nChild known to have chronic renal failure missed 2 dialysis sessions, started now on CRRT, developed convulsions. What is your action?",
+  "scenario": "Child known to have chronic renal failure missed 2 dialysis sessions, started now on CRRT, developed convulsions. What is your action?",
   "choices": {
    "A": "Midazolam",
    "B": "Phenytoin",
@@ -43295,7 +43295,7 @@
  {
   "id": 1610,
   "title": "Master 2017–2026 Q156",
-  "scenario": "Post-pericardiotomy syndrome\n\nAfter VSD repair, presents to the ER 10 days later with pericardial rub and chest pain — management:",
+  "scenario": "After VSD repair, presents to the ER 10 days later with pericardial rub and chest pain — management:",
   "choices": {
    "A": "Steroid",
    "B": "Paracetamol",
@@ -43475,7 +43475,7 @@
  {
   "id": 1615,
   "title": "Master 2017–2026 Q161",
-  "scenario": "HFOV — what ΔP changes\n\nARDS on HFOV, pH 7.18, pCO2 92 to adjust setting:",
+  "scenario": "ARDS on HFOV, pH 7.18, pCO2 92 to adjust setting:",
   "choices": {
    "A": "Increase amplitude",
    "B": "Increase frequency",
@@ -43528,7 +43528,7 @@
  {
   "id": 1616,
   "title": "Master 2017–2026 Q162",
-  "scenario": "DKA cerebral edema after mannitol\n\nDKA with cerebral edema; you gave mannitol — what next?",
+  "scenario": "DKA with cerebral edema; you gave mannitol — what next?",
   "choices": {
    "A": "Furosemide",
    "B": "Keep the fluid rate the same",
@@ -43574,7 +43574,7 @@
  {
   "id": 1617,
   "title": "Master 2017–2026 Q163",
-  "scenario": "Anisocoria after head trauma\n\nafter Trauma , developed twitch on the left side of the face what is the worsening sign :",
+  "scenario": "after Trauma , developed twitch on the left side of the face what is the worsening sign :",
   "choices": {
    "A": "Unequal pupils",
    "B": "Paresis of left leg"
@@ -43661,7 +43661,7 @@
  {
   "id": 1619,
   "title": "Master 2017–2026 Q165",
-  "scenario": "Investigation of suspected abusive head trauma\n\nCT with subdural hemorrhage sister told you have fall down and family bring child with irritability and crying, what to do",
+  "scenario": "CT with subdural hemorrhage sister told you have fall down and family bring child with irritability and crying, what to do",
   "choices": {
    "A": "Dilation fundoscopy",
    "B": "Clotting factor study",
@@ -43716,7 +43716,7 @@
  {
   "id": 1620,
   "title": "Master 2017–2026 Q166",
-  "scenario": "Phenytoin after TBI\n\nPost-traumatic seizures — phenytoin:",
+  "scenario": "Post-traumatic seizures — phenytoin:",
   "choices": {
    "A": "Has no effect on hemodynamics",
    "B": "Does not reduce post-traumatic seizures"
@@ -43753,7 +43753,7 @@
  {
   "id": 1621,
   "title": "Master 2017–2026 Q167",
-  "scenario": "Medication error — response\n\nKayexalate given by mistake — what to do?",
+  "scenario": "Kayexalate given by mistake — what to do?",
   "choices": {
    "A": "Plan–Do–Act",
    "B": "Root cause analysis",
@@ -43809,7 +43809,7 @@
  {
   "id": 1622,
   "title": "Master 2017–2026 Q168",
-  "scenario": "Unstable VT after a first synchronized shock\n\nWeak pulse and mottled with ventricular tachycardia, given synchronized cardioversion 0.5 J/kg management:",
+  "scenario": "Weak pulse and mottled with ventricular tachycardia, given synchronized cardioversion 0.5 J/kg management:",
   "choices": {
    "A": "Defibrillation 2J/kg",
    "B": "Defibrillation 4J/kg",
@@ -44054,7 +44054,7 @@
  {
   "id": 1629,
   "title": "Master 2017–2026 Q175",
-  "scenario": "Pressure–volume loop in aortic stenosis\n\npatient had aortic stenosis , select the left ventricular pressure volume loop most llikely to be obtained.",
+  "scenario": "patient had aortic stenosis , select the left ventricular pressure volume loop most llikely to be obtained.",
   "choices": {
    "A": "Curve A",
    "B": "Curve B",
@@ -44093,7 +44093,7 @@
  {
   "id": 1630,
   "title": "Master 2017–2026 Q176",
-  "scenario": "NADPH oxidase defect\n\nAbscesses with an NADPH defect in the pathophysiology — diagnosis:",
+  "scenario": "Abscesses with an NADPH defect in the pathophysiology — diagnosis:",
   "choices": {
    "A": "Chronic granulomatous disease"
   },
@@ -44307,7 +44307,7 @@
  {
   "id": 1637,
   "title": "Master 2017–2026 Q183",
-  "scenario": "RV pressure above systemic with normal PA pressure\n\nCath pt with RV pressure > systemic, but PA pressure is 25, PCWP 12, Dx:",
+  "scenario": "Cath pt with RV pressure > systemic, but PA pressure is 25, PCWP 12, Dx:",
   "choices": {
    "A": "Pulmonary stenosis",
    "B": "Pulmonary hypertension",
@@ -44376,7 +44376,7 @@
  {
   "id": 1639,
   "title": "Master 2017–2026 Q185",
-  "scenario": "Air trapping on the ventilator\n\n. BA on MV, with PEEP 8, high PaCO2, FiO2 50%, Flow volume loop showed air trapping. Next step:",
+  "scenario": ". BA on MV, with PEEP 8, high PaCO2, FiO2 50%, Flow volume loop showed air trapping. Next step:",
   "choices": {
    "A": "Decrease vent rate",
    "B": "Increase PEEP",
@@ -44443,7 +44443,7 @@
  {
   "id": 1640,
   "title": "Master 2017–2026 Q186",
-  "scenario": "Varicella exposure on steroids\n\nNephrotic syndrome on steroids — which post-exposure immunoglobulin is useful?",
+  "scenario": "Nephrotic syndrome on steroids — which post-exposure immunoglobulin is useful?",
   "choices": {
    "A": "Measles",
    "B": "Chickenpox (VZIG)",
@@ -44487,7 +44487,7 @@
  {
   "id": 1641,
   "title": "Master 2017–2026 Q187",
-  "scenario": "FiO₂ when moving from altitude\n\nPatient in Abha (Pb 500) with a given SpO₂ and PaO₂ on a known FiO₂ — what FiO₂ keeps the same saturation and PaO₂ in Jeddah (Pb 747) with the same PaCO₂?",
+  "scenario": "Patient in Abha (Pb 500) with a given SpO₂ and PaO₂ on a known FiO₂ — what FiO₂ keeps the same saturation and PaO₂ in Jeddah (Pb 747) with the same PaCO₂?",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
@@ -44591,7 +44591,7 @@
  {
   "id": 1644,
   "title": "Master 2017–2026 Q190",
-  "scenario": "Pressure-limited ventilation and compliance\n\nA 4-month-old infant is receiving time-cycled pressure-limited ventilation with a constant flow. If the patient's compliance decreases:",
+  "scenario": "A 4-month-old infant is receiving time-cycled pressure-limited ventilation with a constant flow. If the patient's compliance decreases:",
   "choices": {
    "A": "More gas will be delivered to the patient with each breath",
    "B": "PaCO2 will decrease",
@@ -44664,7 +44664,7 @@
  {
   "id": 1646,
   "title": "Master 2017–2026 Q192",
-  "scenario": "TPN calories per kg\n\nTPN 20 kg, D20% 30 ml/hr, Intralipid 20% 10 ml/hr, Calculate non-protein calories per k per day ?",
+  "scenario": "TPN 20 kg, D20% 30 ml/hr, Intralipid 20% 10 ml/hr, Calculate non-protein calories per k per day ?",
   "choices": {
    "A": "52.5 kcal\\kg",
    "B": "48.5 kcal\\kg",
@@ -44800,7 +44800,7 @@
  {
   "id": 1650,
   "title": "Master 2017–2026 Q196",
-  "scenario": "Nephrotic child on steroids with pneumonia\n\nNephrotic syndrome on steroid weaning, fever not responding to antibiotics, intervention:",
+  "scenario": "Nephrotic syndrome on steroid weaning, fever not responding to antibiotics, intervention:",
   "choices": {
    "A": "BAL start anti-fungal",
    "B": "BAL start Septra",
@@ -44858,7 +44858,7 @@
  {
   "id": 1651,
   "title": "Master 2017–2026 Q197",
-  "scenario": "Severe TBI — ventilation target\n\nMVA, CT brain edema, GCS 6/15, intubated:",
+  "scenario": "MVA, CT brain edema, GCS 6/15, intubated:",
   "choices": {
    "A": "Hyperhydration",
    "B": "Mild hyperventilation",
@@ -44909,7 +44909,7 @@
  {
   "id": 1652,
   "title": "Master 2017–2026 Q198",
-  "scenario": "Highest TLS risk\n\nThe patient most llikely at risk of tumor lysis?",
+  "scenario": "The patient most llikely at risk of tumor lysis?",
   "choices": {
    "A": "Burkitt",
    "B": "PreB ALL WBC150"
@@ -44946,7 +44946,7 @@
  {
   "id": 1653,
   "title": "Master 2017–2026 Q199",
-  "scenario": "Central-line candidemia in oncology\n\nOncology patient, central line day 4, central-line candidemia, intervention:",
+  "scenario": "Oncology patient, central line day 4, central-line candidemia, intervention:",
   "choices": {
    "A": "Remove line, start voriconazole",
    "B": "Remove line, amphotericin B",
@@ -45003,7 +45003,7 @@
  {
   "id": 1654,
   "title": "Master 2017–2026 Q200",
-  "scenario": "GNR empyema after TEF repair\n\nNeonate post op. esophageal fistula repair. On Ampicillin and gentamicin. Has gram negative rods bacteremia, empyema, intervention:",
+  "scenario": "Neonate post op. esophageal fistula repair. On Ampicillin and gentamicin. Has gram negative rods bacteremia, empyema, intervention:",
   "choices": {
    "A": "Convert to cefepime, vancomycin",
    "B": "Convert to ceftazidime, vancomycin, metronidazole",
@@ -45049,7 +45049,7 @@
  {
   "id": 1655,
   "title": "Master 2017–2026 Q201",
-  "scenario": "ICU-acquired weakness\n\nCase of respiratory failure prolong intubation, was on steroids, gentamicin and tazocin, extubated, found to have muscle weakness, which of the following may increase the risk of muscle weakness",
+  "scenario": "Case of respiratory failure prolong intubation, was on steroids, gentamicin and tazocin, extubated, found to have muscle weakness, which of the following may increase the risk of muscle weakness",
   "choices": {
    "A": "Hyperglycemia",
    "B": "TPN",
@@ -45169,7 +45169,7 @@
  {
   "id": 1658,
   "title": "Master 2017–2026 Q204",
-  "scenario": "Local anaesthetic systemic toxicity\n\nEpidural bupivacaine toxicity, arrest and CPR Ongoing with epinephrine. What medication to give:",
+  "scenario": "Epidural bupivacaine toxicity, arrest and CPR Ongoing with epinephrine. What medication to give:",
   "choices": {
    "A": "Lipid emulsion 20%"
   },
@@ -45276,7 +45276,7 @@
  {
   "id": 1661,
   "title": "Master 2017–2026 Q207",
-  "scenario": "Haemophilia with inhibitor\n\npatient with Hemophilia A with inhibitors, knee trauma:",
+  "scenario": "patient with Hemophilia A with inhibitors, knee trauma:",
   "choices": {
    "A": "Recombinant activated factor VII",
    "B": "FFP",
@@ -45332,7 +45332,7 @@
  {
   "id": 1662,
   "title": "Master 2017–2026 Q208",
-  "scenario": "Liver failure vs DIC\n\n4 years , with vomiting and diarrhea , jaundice and ascites , coagulopathy , What different liver failure from DIC ?",
+  "scenario": "4 years , with vomiting and diarrhea , jaundice and ascites , coagulopathy , What different liver failure from DIC ?",
   "choices": {
    "A": "Thrombocytopenia predominant in AFLF",
    "B": "Factor VII,VIII,PT,PTT will affected in AFLF",
@@ -45688,7 +45688,7 @@
  {
   "id": 1673,
   "title": "Master 2017–2026 Q219",
-  "scenario": "Tumor lysis with arrhythmia\n\nTumor lysis syndrome with arrhythmia:",
+  "scenario": "Tumor lysis syndrome with arrhythmia:",
   "choices": {
    "A": "Calcium chloride",
    "B": "Na",
@@ -45802,7 +45802,7 @@
  {
   "id": 1676,
   "title": "Master 2017–2026 Q222",
-  "scenario": "ICP monitor in trauma\n\nTrauma patient intubated with an ICP monitor — correct statement?",
+  "scenario": "Trauma patient intubated with an ICP monitor — correct statement?",
   "choices": {
    "A": "The ICP monitor (EVD) is both diagnostic and therapeutic"
   },
@@ -45838,7 +45838,7 @@
  {
   "id": 1677,
   "title": "Master 2017–2026 Q223",
-  "scenario": "ARDS: improving O₂ delivery\n\n8-year-old, 28 kg, ARDS on MV (200/12, 20/80%): O2 sat 87%, CI 2.5, Hb 8.5. What improves O2 delivery?",
+  "scenario": "8-year-old, 28 kg, ARDS on MV (200/12, 20/80%): O2 sat 87%, CI 2.5, Hb 8.5. What improves O2 delivery?",
   "choices": {
    "A": "↑ PEEP 14",
    "B": "↑ O2 sat 97%",
@@ -45936,7 +45936,7 @@
  {
   "id": 1680,
   "title": "Master 2017–2026 Q226",
-  "scenario": "Duct-dependent congenital heart disease presenting with cyanosis\n\n3 days, cyanosis, deteriorated with saturation 75% what to do next :",
+  "scenario": "3 days, cyanosis, deteriorated with saturation 75% what to do next :",
   "choices": {
    "A": "Start prostaglandin",
    "B": "Intubate"
@@ -46008,7 +46008,7 @@
  {
   "id": 1682,
   "title": "Master 2017–2026 Q228",
-  "scenario": "AAI pacing code\n\nPatient on pacemaker, AAI stands for:",
+  "scenario": "Patient on pacemaker, AAI stands for:",
   "choices": {
    "A": "Pacing, Sensing, inhibition",
    "B": "Sensing, pacing, inhibition"
@@ -46051,7 +46051,7 @@
  {
   "id": 1683,
   "title": "Master 2017–2026 Q229",
-  "scenario": "Neonatal hyperammonemia with low BUN\n\nNeonate, lethargic, respiratory alkalosis, hyperammonemia very high, low BUN:",
+  "scenario": "Neonate, lethargic, respiratory alkalosis, hyperammonemia very high, low BUN:",
   "choices": {
    "A": "Urea cycle defect"
   },
@@ -46099,7 +46099,7 @@
  {
   "id": 1684,
   "title": "Master 2017–2026 Q230",
-  "scenario": "Water 4 h before surgery\n\nNPO for OR, drank water 4 hours ago:",
+  "scenario": "NPO for OR, drank water 4 hours ago:",
   "choices": {
    "A": "Proceed for the procedure without delay",
    "B": "Delay procedure for another 3 hours"
@@ -46149,7 +46149,7 @@
  {
   "id": 1685,
   "title": "Master 2017–2026 Q231",
-  "scenario": "PPV and the LV\n\nEffect of PPV on LV?",
+  "scenario": "Effect of PPV on LV?",
   "choices": {
    "A": "Decrease LV transmural pressure",
    "B": "Increase LV preload"
@@ -46192,7 +46192,7 @@
  {
   "id": 1686,
   "title": "Master 2017–2026 Q232",
-  "scenario": "GBS lesion site\n\nGBS scenario with a picture of the neuron pathway — site of the neurological damage? (options not recalled)",
+  "scenario": "GBS scenario with a picture of the neuron pathway — site of the neurological damage? (options not recalled)",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
@@ -46288,7 +46288,7 @@
  {
   "id": 1689,
   "title": "Master 2017–2026 Q235",
-  "scenario": "Abdominal compartment with ascites\n\nScenario of abdominal compartment in liver failure patient with high PIP and uop 0.5ml\\kg\\h with rising creatinine , and abdomen xray shows huge ascites , what is best management?",
+  "scenario": "Scenario of abdominal compartment in liver failure patient with high PIP and uop 0.5ml\\kg\\h with rising creatinine , and abdomen xray shows huge ascites , what is best management?",
   "choices": {
    "A": "Drain ascites",
    "B": "Conservative"
@@ -46387,7 +46387,7 @@
  {
   "id": 1692,
   "title": "Master 2017–2026 Q238",
-  "scenario": "Digoxin and ventricular pre-excitation\n\nwhat is of the drug is contraindication to give in patient with WPW syndrome ?",
+  "scenario": "what is of the drug is contraindication to give in patient with WPW syndrome ?",
   "choices": {
    "A": "Digoxin"
   },
@@ -46423,7 +46423,7 @@
  {
   "id": 1693,
   "title": "Master 2017–2026 Q239",
-  "scenario": "Polyarteritis nodosa with abdominal and coronary ischemia\n\nabdominal pain  appendicitis S/P appendectomy came normal , biopsy pic of vasculitis , ECG showed MI , which type of vasculitis",
+  "scenario": "abdominal pain  appendicitis S/P appendectomy came normal , biopsy pic of vasculitis , ECG showed MI , which type of vasculitis",
   "choices": {
    "A": "Takayasu’s",
    "B": "PAN",
@@ -46491,7 +46491,7 @@
  {
   "id": 1695,
   "title": "Master 2017–2026 Q241",
-  "scenario": "Bicarbonate in renal failure — what to check\n\nChronic renal failure with gastroenteritis and metabolic acidosis, given fluid + NaHCO₃; gases pre and post NaHCO₃. Next:",
+  "scenario": "Chronic renal failure with gastroenteritis and metabolic acidosis, given fluid + NaHCO₃; gases pre and post NaHCO₃. Next:",
   "choices": {
    "A": "Check ionized calcium"
   },
@@ -46527,7 +46527,7 @@
  {
   "id": 1696,
   "title": "Master 2017–2026 Q242",
-  "scenario": "Peritoneal dialysis — more fluid removal\n\nChronic renal failure on peritoneal dialysis with pulmonary edema — step in PD to increase volume removal:",
+  "scenario": "Chronic renal failure on peritoneal dialysis with pulmonary edema — step in PD to increase volume removal:",
   "choices": {
    "A": "↑ Dextrose (glucose) concentration of the dialysate"
   },
@@ -46564,7 +46564,7 @@
  {
   "id": 1697,
   "title": "Master 2017–2026 Q243",
-  "scenario": "Maneuver that enlarges the internal jugular vein\n\nGastroenteritis in shock; for CVC insertion, ultrasound pictures of the internal jugular before and after a maneuver that increased its size:",
+  "scenario": "Gastroenteritis in shock; for CVC insertion, ultrasound pictures of the internal jugular before and after a maneuver that increased its size:",
   "choices": {
    "A": "Cough (↑ size of the IJ)",
    "B": "Probe movement",
@@ -46608,7 +46608,7 @@
  {
   "id": 1698,
   "title": "Master 2017–2026 Q244",
-  "scenario": "Lung ultrasound — barcode sign\n\nChest ultrasound in pneumothorax — barcode sign. Diagnosis:",
+  "scenario": "Chest ultrasound in pneumothorax — barcode sign. Diagnosis:",
   "choices": {
    "A": "Pneumothorax"
   },
@@ -46649,7 +46649,7 @@
  {
   "id": 1699,
   "title": "Master 2017–2026 Q245",
-  "scenario": "Extubation after Fontan\n\n1 fenestrate Fontan post OR , ECHO good Rt side function , borderline BP and normal spo2 what to do ?\nB-",
+  "scenario": "1 fenestrate Fontan post OR , ECHO good Rt side function , borderline BP and normal spo2 what to do ?\nB-",
   "choices": {
    "A": "Extubate"
   },
@@ -46721,7 +46721,7 @@
  {
   "id": 1701,
   "title": "Master 2017–2026 Q247",
-  "scenario": "Mainstem endotracheal tube after intubation\n\nPatient intubated with hypoxia and asymmetrical chest expansion , fio2 100%, high PIP , CXR done , what to do next :",
+  "scenario": "Patient intubated with hypoxia and asymmetrical chest expansion , fio2 100%, high PIP , CXR done , what to do next :",
   "choices": {
    "A": "Pull ETT"
   },
@@ -46764,7 +46764,7 @@
  {
   "id": 1702,
   "title": "Master 2017–2026 Q248",
-  "scenario": "Clinically significant leak around an uncuffed endotracheal tube\n\nPatient with respiratory failure secondary to pneumonia, intubated with size 4 uncuffed ETT, blood gas show respiratory acidosis, flow volume loop given , what to do next :",
+  "scenario": "Patient with respiratory failure secondary to pneumonia, intubated with size 4 uncuffed ETT, blood gas show respiratory acidosis, flow volume loop given , what to do next :",
   "choices": {
    "A": "Change ETT upgrade.",
    "B": "Be sure ballon is inflated or ruptured."
@@ -46807,7 +46807,7 @@
  {
   "id": 1703,
   "title": "Master 2017–2026 Q249",
-  "scenario": "Ventricular fibrillation during CPR\n\nVentricular fibrillation on CPR. Next:",
+  "scenario": "Ventricular fibrillation on CPR. Next:",
   "choices": {
    "A": "Defibrillation, continue CPR"
   },
@@ -46868,7 +46868,7 @@
  {
   "id": 1705,
   "title": "Master 2017–2026 Q251",
-  "scenario": "Dialysis disequilibrium syndrome\n\nAKI , connected to dialysis given pre and post dialysis lab . Diagnosis",
+  "scenario": "AKI , connected to dialysis given pre and post dialysis lab . Diagnosis",
   "choices": {
    "A": "disequilibrium"
   },
@@ -46904,7 +46904,7 @@
  {
   "id": 1706,
   "title": "Master 2017–2026 Q252",
-  "scenario": "TOF spell after O₂, fluid and morphine\n\nTOF with a cyanotic spell, given IV fluid, morphine and O₂:",
+  "scenario": "TOF with a cyanotic spell, given IV fluid, morphine and O₂:",
   "choices": {
    "A": "Phenylephrine"
   },
@@ -46971,7 +46971,7 @@
  {
   "id": 1708,
   "title": "Master 2017–2026 Q254",
-  "scenario": "Upper-airway obstruction on heavy sedation\n\nUpper-airway problem with frequent desaturation on heavy sedation:",
+  "scenario": "Upper-airway problem with frequent desaturation on heavy sedation:",
   "choices": {
    "A": "↑ Sedation",
    "B": "Add propofol",
@@ -47040,7 +47040,7 @@
  {
   "id": 1710,
   "title": "Master 2017–2026 Q256",
-  "scenario": "Acute splenic sequestration\n\nA 15-month-old child with sickle cell disease presents to emergency department with pallor, respiratory difficulty, and decrease urine output for the last 24 hours. He has cold clammy extremities with poor peripheral pulses. Blood pressure 70/32 mmHg , Heart rate 180 beats /min Respiratory rate Temperature 35 breaths /min 37.00C\nTest WBC 24 ,Hemoglobin 38 , Platelets 285 , Reticulocytes count 10% , Lactic acid 5 His hemodynamic instability worsens despite packed red blood transfusions What is the best intervention?",
+  "scenario": "A 15-month-old child with sickle cell disease presents to emergency department with pallor, respiratory difficulty, and decrease urine output for the last 24 hours. He has cold clammy extremities with poor peripheral pulses. Blood pressure 70/32 mmHg , Heart rate 180 beats /min Respiratory rate Temperature 35 breaths /min 37.00C\nTest WBC 24 ,Hemoglobin 38 , Platelets 285 , Reticulocytes count 10% , Lactic acid 5 His hemodynamic instability worsens despite packed red blood transfusions What is the best intervention?",
   "choices": {
    "A": "Splenectomy",
    "B": "Plasmapheresis",
@@ -47147,7 +47147,7 @@
  {
   "id": 1713,
   "title": "Master 2017–2026 Q259",
-  "scenario": "Symptomatic obstructive hypertrophic cardiomyopathy\n\nPatient with syncope after basketball playing , having hypertrophic obstructive cardiomyopathy, what is management :",
+  "scenario": "Patient with syncope after basketball playing , having hypertrophic obstructive cardiomyopathy, what is management :",
   "choices": {
    "A": "Propranolol"
   },
@@ -47252,7 +47252,7 @@
  {
   "id": 1716,
   "title": "Master 2017–2026 Q262",
-  "scenario": "PaCO2 to ETCO2 gap\n\nPatient in shock and noticed to have dropping of ETco2 with high arterial Co2 cause?",
+  "scenario": "Patient in shock and noticed to have dropping of ETco2 with high arterial Co2 cause?",
   "choices": {
    "A": "hypoventilation",
    "B": "low CO",
@@ -47292,7 +47292,7 @@
  {
   "id": 1717,
   "title": "Master 2017–2026 Q263",
-  "scenario": "Mechanisms of hypoxemia\n\nPatient admitted with septic shock secondary to pneumonia, blood gas given pre/post\nintubation and want to know what is mechanism of hypoxia (calculated A-a ratio was 290 and with PF ratio of 100):",
+  "scenario": "Patient admitted with septic shock secondary to pneumonia, blood gas given pre/post\nintubation and want to know what is mechanism of hypoxia (calculated A-a ratio was 290 and with PF ratio of 100):",
   "choices": {
    "A": "Intrapulmonary shunt",
    "B": "VQ mismatch",
@@ -47338,7 +47338,7 @@
  {
   "id": 1718,
   "title": "Master 2017–2026 Q264",
-  "scenario": "GVHD two months after BMT\n\nBMT; 2 months later a scenario of GVHD. Diagnosis:",
+  "scenario": "BMT; 2 months later a scenario of GVHD. Diagnosis:",
   "choices": {
    "A": "Acute GVHD",
    "B": "Chronic GVHD"
@@ -47375,7 +47375,7 @@
  {
   "id": 1719,
   "title": "Master 2017–2026 Q265",
-  "scenario": "Oxygenation index calculation\n\nCalculate oxygenation index:",
+  "scenario": "Calculate oxygenation index:",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Oxygenation index",
@@ -47409,7 +47409,7 @@
  {
   "id": 1720,
   "title": "Master 2017–2026 Q266",
-  "scenario": "Systemic oxygen delivery\n\nscenario ; Calculate oxygen delivery Co 2.5 L/ min Hb:12 , Spo2: 96% , PaO2:90",
+  "scenario": "scenario ; Calculate oxygen delivery Co 2.5 L/ min Hb:12 , Spo2: 96% , PaO2:90",
   "choices": {
    "A": "260",
    "B": "300",
@@ -47454,7 +47454,7 @@
  {
   "id": 1721,
   "title": "Master 2017–2026 Q267",
-  "scenario": "Distended abdomen on morphine with hypokalemia\n\nAbdominal X-ray distended, on morphine, ↓ K⁺:",
+  "scenario": "Abdominal X-ray distended, on morphine, ↓ K⁺:",
   "choices": {
    "A": "Ileus"
   },
@@ -47526,7 +47526,7 @@
  {
   "id": 1723,
   "title": "Master 2017–2026 Q269",
-  "scenario": "Cardiac-associated necrotizing enterocolitis\n\npt post cardiac surgery repair ( coaorcation of aorta repair) , started feeding then started to have distended abdomen, not tolerate feeding , they give abdomen x ray show pneumatosis intestinalis What is most likely diagnosis :\nB-",
+  "scenario": "pt post cardiac surgery repair ( coaorcation of aorta repair) , started feeding then started to have distended abdomen, not tolerate feeding , they give abdomen x ray show pneumatosis intestinalis What is most likely diagnosis :\nB-",
   "choices": {
    "A": "NEC"
   },
@@ -47562,7 +47562,7 @@
  {
   "id": 1724,
   "title": "Master 2017–2026 Q270",
-  "scenario": "Antibiotic-associated pseudomembranous colitis\n\nA 7-year-old female patient is admitted to the pediatric intensive care unit after undergoing colonoscopy for evaluation of persistent diarrhea. Her medical history is remarkable for receiving ablative chemotherapy for leukemia in preparation for bone marrow transplantation. She has a history of a poor appetite resulting from chemotherapy, causing cachexia and requiring placement of a nasogastric tube for nutritional support. Recently, she had 3 separate fever events associated with neutropenia requiring the use of broad-spectrum antibiotics, though she is not neutropenic currently. An image from her colonoscopy is shown Of the following, the statement that BEST explains the pathogenesis of this disease is",
+  "scenario": "A 7-year-old female patient is admitted to the pediatric intensive care unit after undergoing colonoscopy for evaluation of persistent diarrhea. Her medical history is remarkable for receiving ablative chemotherapy for leukemia in preparation for bone marrow transplantation. She has a history of a poor appetite resulting from chemotherapy, causing cachexia and requiring placement of a nasogastric tube for nutritional support. Recently, she had 3 separate fever events associated with neutropenia requiring the use of broad-spectrum antibiotics, though she is not neutropenic currently. An image from her colonoscopy is shown Of the following, the statement that BEST explains the pathogenesis of this disease is",
   "choices": {
    "A": "antibiotic pressure changed the patient's bile acid composition",
    "B": "chemotherapy altered the patient's host defenses",
@@ -47661,7 +47661,7 @@
  {
   "id": 1727,
   "title": "Master 2017–2026 Q273",
-  "scenario": "Unstable infant SVT without IV access\n\nInfant with abrupt onset of symptoms of irritability , HR 240 , ECG : SVT , no line available what to do :",
+  "scenario": "Infant with abrupt onset of symptoms of irritability , HR 240 , ECG : SVT , no line available what to do :",
   "choices": {
    "A": "Synchronized cardioversion",
    "B": "Defibrillator",
@@ -47704,7 +47704,7 @@
  {
   "id": 1728,
   "title": "Master 2017–2026 Q274",
-  "scenario": "Citrate anticoagulation\n\nDialysis with citrate:",
+  "scenario": "Dialysis with citrate:",
   "choices": {
    "A": "Metabolic alkalosis"
   },
@@ -47770,7 +47770,7 @@
  {
   "id": 1730,
   "title": "Master 2017–2026 Q276",
-  "scenario": "Guillain-Barre syndrome with weak cough\n\npatient with GBS , normal breathing , weak cough , no secretion :",
+  "scenario": "patient with GBS , normal breathing , weak cough , no secretion :",
   "choices": {
    "A": "close monitor + IVIG"
   },
@@ -47867,7 +47867,7 @@
  {
   "id": 1733,
   "title": "Master 2017–2026 Q279",
-  "scenario": "Neurologic findings — MRI diagnosis\n\nSickle cell disease with neurological findings; MRI:",
+  "scenario": "Sickle cell disease with neurological findings; MRI:",
   "choices": {
    "A": "ADEM"
   },
@@ -47938,7 +47938,7 @@
  {
   "id": 1735,
   "title": "Master 2017–2026 Q281",
-  "scenario": "Heart block after AVSD repair\n\nAVSD closure with heart block post-op (ECG). Treatment:",
+  "scenario": "AVSD closure with heart block post-op (ECG). Treatment:",
   "choices": {
    "A": "Pacing"
   },
@@ -47974,7 +47974,7 @@
  {
   "id": 1736,
   "title": "Master 2017–2026 Q282",
-  "scenario": "JET with fever after TOF repair\n\nPost-TOF repair JET on amiodarone, tachycardic but stable, temperature 39 °C:",
+  "scenario": "Post-TOF repair JET on amiodarone, tachycardic but stable, temperature 39 °C:",
   "choices": {
    "A": "Control the temperature"
   },
@@ -48040,7 +48040,7 @@
  {
   "id": 1738,
   "title": "Master 2017–2026 Q284",
-  "scenario": "Damage-control resuscitation\n\npatient trauma scenario , principle of damage control :",
+  "scenario": "patient trauma scenario , principle of damage control :",
   "choices": {
    "A": "control hemostasis"
   },
@@ -48076,7 +48076,7 @@
  {
   "id": 1739,
   "title": "Master 2017–2026 Q285",
-  "scenario": "Neonatal hyperammonemia 1,050 µmol/L\n\n2-day-old, urea-cycle scenario, ammonia 1,050:",
+  "scenario": "2-day-old, urea-cycle scenario, ammonia 1,050:",
   "choices": {
    "A": "CRRT"
   },
@@ -48112,7 +48112,7 @@
  {
   "id": 1740,
   "title": "Master 2017–2026 Q286",
-  "scenario": "Asplenia — prophylaxis\n\nRight isomerism, blood smear 'asplenia' — best prophylaxis:",
+  "scenario": "Right isomerism, blood smear 'asplenia' — best prophylaxis:",
   "choices": {
    "A": "Amoxicillin"
   },
@@ -48143,7 +48143,7 @@
  {
   "id": 1741,
   "title": "Master 2017–2026 Q287",
-  "scenario": "Persistent Candida endocarditis\n\npatient with persistent fever and positive fungemia despite antibiotics and 3 weeks anti fungal, ECHO showed vegetation what to do :",
+  "scenario": "patient with persistent fever and positive fungemia despite antibiotics and 3 weeks anti fungal, ECHO showed vegetation what to do :",
   "choices": {
    "A": "Surgical vegetectomy"
   },
@@ -48193,7 +48193,7 @@
  {
   "id": 1742,
   "title": "Master 2017–2026 Q288",
-  "scenario": "Abdominal compartment syndrome\n\nPatient post Abdominal surgery develop compartment syndrome with AKI , decreased UOP , what to do :",
+  "scenario": "Patient post Abdominal surgery develop compartment syndrome with AKI , decreased UOP , what to do :",
   "choices": {
    "A": "Abdominal decompression",
    "B": "CRRT",
@@ -48293,7 +48293,7 @@
  {
   "id": 1745,
   "title": "Master 2017–2026 Q291",
-  "scenario": "Post-neurosurgical cerebral salt wasting\n\nPatient post craniopharingioma resection developed UOP 6ml/kg/hr, dehydrated Na 130, what the management.?",
+  "scenario": "Patient post craniopharingioma resection developed UOP 6ml/kg/hr, dehydrated Na 130, what the management.?",
   "choices": {
    "A": "Normal saline and supplement Na."
   },
@@ -48335,7 +48335,7 @@
  {
   "id": 1746,
   "title": "Master 2017–2026 Q292",
-  "scenario": "Phenobarbital as a brain death confounder\n\nscenario for Brain death exam , hydrocephalus was intubated , on sedation ( all stopes ) and on phenobarbital every 12 hours ( last dose 6 hours back) , labs done normal including phenobarbital level 52 , no brainstem reflexes what to do:",
+  "scenario": "scenario for Brain death exam , hydrocephalus was intubated , on sedation ( all stopes ) and on phenobarbital every 12 hours ( last dose 6 hours back) , labs done normal including phenobarbital level 52 , no brainstem reflexes what to do:",
   "choices": {
    "A": "processed with brain death",
    "B": "repeat phenobarbital level after 24-48 hours",
@@ -48439,7 +48439,7 @@
  {
   "id": 1749,
   "title": "Master 2017–2026 Q295",
-  "scenario": "Variceal bleeding after Kasai\n\nBiliary atresia post-Kasai with bloody vomiting; scope picture: esophageal varices. Most appropriate treatment:",
+  "scenario": "Biliary atresia post-Kasai with bloody vomiting; scope picture: esophageal varices. Most appropriate treatment:",
   "choices": {
    "A": "Embolization of the bleeding artery",
    "B": "PPI IV infusion",
@@ -48610,7 +48610,7 @@
  {
   "id": 1754,
   "title": "Master 2017–2026 Q300",
-  "scenario": "Carbon-monoxide poisoning\n\nhouse fire came with headache , decrease LOC next",
+  "scenario": "house fire came with headache , decrease LOC next",
   "choices": {
    "A": "100% o2 ( co poisoning )"
   },
@@ -48848,7 +48848,7 @@
  {
   "id": 1761,
   "title": "Master 2017–2026 Q307",
-  "scenario": "Study design — stroke in children with central lines\n\nOutcome of stroke in patients with a central line — study design:",
+  "scenario": "Outcome of stroke in patients with a central line — study design:",
   "choices": {
    "A": "Case–control",
    "B": "Retrospective cohort"
@@ -49044,7 +49044,7 @@
  {
   "id": 1767,
   "title": "Master 2017–2026 Q313",
-  "scenario": "Anterior mediastinal mass — concern\n\nMediastinal mass on CT chest — your concern in management:",
+  "scenario": "Mediastinal mass on CT chest — your concern in management:",
   "choices": {
    "A": "Tracheostomy",
    "B": "Neuromuscular blockers",
@@ -49154,7 +49154,7 @@
  {
   "id": 1770,
   "title": "Master 2017–2026 Q316",
-  "scenario": "Best non-invasive ICP monitoring\n\nBest non-invasive monitoring of ICP:",
+  "scenario": "Best non-invasive monitoring of ICP:",
   "choices": {
    "A": "NIRS",
    "B": "Transcranial Doppler",
@@ -49405,7 +49405,7 @@
  {
   "id": 1778,
   "title": "Master 2017–2026 Q324",
-  "scenario": "Transfusion-transmitted infection in packed RBCs\n\npt receive PRBCS transfusion most likely infection associated with transfusion is:",
+  "scenario": "pt receive PRBCS transfusion most likely infection associated with transfusion is:",
   "choices": {
    "A": "viral",
    "B": "Bacterial",
@@ -49450,7 +49450,7 @@
  {
   "id": 1779,
   "title": "Master 2017–2026 Q325",
-  "scenario": "Refractory desaturation on VV ECMO\n\nscenario; patient on ECMO , desaturated correction measures tried but no improvement of saturation Next step",
+  "scenario": "scenario; patient on ECMO , desaturated correction measures tried but no improvement of saturation Next step",
   "choices": {
    "A": "Increase fio2",
    "B": "Increase flow",
@@ -49488,7 +49488,7 @@
  {
   "id": 1780,
   "title": "Master 2017–2026 Q326",
-  "scenario": "Ebstein anomaly and tachyarrhythmia\n\nECHO picture seems to be Ebstein anomaly, what is common?",
+  "scenario": "ECHO picture seems to be Ebstein anomaly, what is common?",
   "choices": {
    "A": "commonly present with tachyarrhythmia"
   },
@@ -49595,7 +49595,7 @@
  {
   "id": 1783,
   "title": "Master 2017–2026 Q329",
-  "scenario": "Inherited long-QT syndrome evaluation\n\ncase of syncopal attacks, uncle died with ECG of prolonged QT, who to confirm ?",
+  "scenario": "case of syncopal attacks, uncle died with ECG of prolonged QT, who to confirm ?",
   "choices": {
    "A": "24 hour holter",
    "B": "ECG",
@@ -49639,7 +49639,7 @@
  {
   "id": 1784,
   "title": "Master 2017–2026 Q330",
-  "scenario": "Bridge to transplantation in severe myocarditis\n\n10 yrs old female with severe myocarditis, deteriorating further and she booked for heart transplant the best bridging option is:",
+  "scenario": "10 yrs old female with severe myocarditis, deteriorating further and she booked for heart transplant the best bridging option is:",
   "choices": {
    "A": "VA ECMO",
    "B": "LVAD",
@@ -49678,7 +49678,7 @@
  {
   "id": 1785,
   "title": "Master 2017–2026 Q331",
-  "scenario": "VV ECMO recirculation\n\n1 patient on ECMO for respiratory failure , desating to 75% despite increased flow and FIO2 sitting Before             After Arterial cannula saturation                  73              73 Venous cannula saturation                     60              63",
+  "scenario": "1 patient on ECMO for respiratory failure , desating to 75% despite increased flow and FIO2 sitting Before             After Arterial cannula saturation                  73              73 Venous cannula saturation                     60              63",
   "choices": {
    "A": "increase flow",
    "B": "decrease flow",
@@ -49717,7 +49717,7 @@
  {
   "id": 1786,
   "title": "Master 2017–2026 Q332",
-  "scenario": "ECMO circuit thrombosis and hemolysis\n\nScenario patient on ECMO, pre membranous pressure high and post membranous normal, increase free hemoglobin and decrease platelets , more than 50 of free hg circuit clot",
+  "scenario": "Scenario patient on ECMO, pre membranous pressure high and post membranous normal, increase free hemoglobin and decrease platelets , more than 50 of free hg circuit clot",
   "choices": {
    "A": "Albumin bolus and increase flow",
    "B": "Decrease flow",
@@ -49790,7 +49790,7 @@
  {
   "id": 1788,
   "title": "Master 2017–2026 Q334",
-  "scenario": "Coronary involvement in MIS-C\n\nMIS-C picture , Echo finding :",
+  "scenario": "MIS-C picture , Echo finding :",
   "choices": {
    "A": "Rt ventricular diastolic dysfunction",
    "B": "coronary aneurysm",
@@ -49833,7 +49833,7 @@
  {
   "id": 1789,
   "title": "Master 2017–2026 Q335",
-  "scenario": "Inflammatory testing in suspected MIS-C\n\npatient was presented with picture of ? MIS-c , contacted with mother which ? COVID , have high inflammatory markers ( LDH , ferittin )",
+  "scenario": "patient was presented with picture of ? MIS-c , contacted with mother which ? COVID , have high inflammatory markers ( LDH , ferittin )",
   "choices": {
    "A": "ESR",
    "B": "CRP",
@@ -49872,7 +49872,7 @@
  {
   "id": 1790,
   "title": "Master 2017–2026 Q336",
-  "scenario": "Echocardiographic tamponade findings\n\nscenario patient collapsing , RA pressure 16 , RV 28/16 , PAOP 15 , case of tamponade EHCO finding :",
+  "scenario": "scenario patient collapsing , RA pressure 16 , RV 28/16 , PAOP 15 , case of tamponade EHCO finding :",
   "choices": {
    "A": "diastolic RA collapse",
    "B": "diastolic RA and RV collapse",
@@ -49946,7 +49946,7 @@
  {
   "id": 1792,
   "title": "Master 2017–2026 Q338",
-  "scenario": "Torsades de pointes in an unconscious child\n\nUnconscious after being stable; ECG: torsades de pointes. Next step:",
+  "scenario": "Unconscious after being stable; ECG: torsades de pointes. Next step:",
   "choices": {
    "A": "Mg",
    "B": "NaHCO₃",
@@ -49989,7 +49989,7 @@
  {
   "id": 1793,
   "title": "Master 2017–2026 Q339",
-  "scenario": "Sodium bicarbonate in TCA cardiotoxicity\n\npt with TCA toxicity , roll of medication that you will give :",
+  "scenario": "pt with TCA toxicity , roll of medication that you will give :",
   "choices": {
    "A": "Alkalinization to increase protein binding and decrease toxicity"
   },
@@ -50126,7 +50126,7 @@
  {
   "id": 1797,
   "title": "Master 2017–2026 Q343",
-  "scenario": "Second-line therapy after benzodiazepines\n\nPatient with status epileptics , given 2 doses of lorazepam , what next :",
+  "scenario": "Patient with status epileptics , given 2 doses of lorazepam , what next :",
   "choices": {
    "A": "fosphenytoin",
    "B": "Phenobarbital"
@@ -50163,7 +50163,7 @@
  {
   "id": 1798,
   "title": "Master 2017–2026 Q344",
-  "scenario": "First disease-directed treatment for GBS\n\nScenario of GBS , management:",
+  "scenario": "Scenario of GBS , management:",
   "choices": {
    "A": "IVIG"
   },
@@ -50199,7 +50199,7 @@
  {
   "id": 1799,
   "title": "Master 2017–2026 Q345",
-  "scenario": "ADEM\n\nPatient presented with lower leg weakness, reflexes loss , Sensation impaired , with encephalopathy ( decreased LOC) , EEG slowing background , MRI multifocal demyelination, LP high protein , Ab negative what to do:",
+  "scenario": "Patient presented with lower leg weakness, reflexes loss , Sensation impaired , with encephalopathy ( decreased LOC) , EEG slowing background , MRI multifocal demyelination, LP high protein , Ab negative what to do:",
   "choices": {
    "A": "Pulse steroid",
    "B": "plasmaphresis",
@@ -50232,7 +50232,7 @@
  {
   "id": 1800,
   "title": "Master 2017–2026 Q346",
-  "scenario": "PRES after stem cell transplant\n\ncase of post BMT on immunosuppressive presented with seizure MRI picture showed PRES: what is the diagnosis?",
+  "scenario": "case of post BMT on immunosuppressive presented with seizure MRI picture showed PRES: what is the diagnosis?",
   "choices": {
    "A": "PRES"
   },
@@ -50279,7 +50279,7 @@
  {
   "id": 1801,
   "title": "Master 2017–2026 Q347",
-  "scenario": "Abusive head trauma and subdural hemorrhage\n\n9 months old fall down, CT brain and fundoscopy go with child abuse , what is true:",
+  "scenario": "9 months old fall down, CT brain and fundoscopy go with child abuse , what is true:",
   "choices": {
    "A": "Bridging vein rupture"
   },
@@ -50320,7 +50320,7 @@
  {
   "id": 1802,
   "title": "Master 2017–2026 Q348",
-  "scenario": "Acute stroke in sickle cell disease\n\nSCD with hemiplegia, HGB 8.5 what do",
+  "scenario": "SCD with hemiplegia, HGB 8.5 what do",
   "choices": {
    "A": "Exchange transfusion",
    "B": "Simple transfusion",
@@ -50366,7 +50366,7 @@
  {
   "id": 1803,
   "title": "Master 2017–2026 Q349",
-  "scenario": "LV thrombus with embolic ischemic stroke\n\ncardiomyopathy EF 10% , hemiparesis , MRI showed MMA territory stroke , pic of ECHO showed LV thrombus , treatment :",
+  "scenario": "cardiomyopathy EF 10% , hemiparesis , MRI showed MMA territory stroke , pic of ECHO showed LV thrombus , treatment :",
   "choices": {
    "A": "anticoagulation"
   },
@@ -50407,7 +50407,7 @@
  {
   "id": 1804,
   "title": "Master 2017–2026 Q350",
-  "scenario": "Cerebral autoregulation and CPP\n\nThis curve for CPP with what? Graph showed red dotted line represent what :",
+  "scenario": "This curve for CPP with what? Graph showed red dotted line represent what :",
   "choices": {
    "A": "CPP",
    "B": "CBF",
@@ -50454,7 +50454,7 @@
  {
   "id": 1805,
   "title": "Master 2017–2026 Q351",
-  "scenario": "Improved lusitropy on a pressure-volume loop\n\nThe left ventricle pressure/volume curve at times A and B is shown below. The increase in stroke volume shown at time B is due to which of the following factors?",
+  "scenario": "The left ventricle pressure/volume curve at times A and B is shown below. The increase in stroke volume shown at time B is due to which of the following factors?",
   "choices": {
    "A": "Increased contractility",
    "B": "Increased preload",
@@ -50494,7 +50494,7 @@
  {
   "id": 1806,
   "title": "Master 2017–2026 Q352",
-  "scenario": "Pressure–volume loop: mitral valve opening\n\nCardiac cycle loop — point of mitral valve opening:",
+  "scenario": "Cardiac cycle loop — point of mitral valve opening:",
   "choices": {
    "A": "D"
   },
@@ -50597,7 +50597,7 @@
  {
   "id": 1809,
   "title": "Master 2017–2026 Q355",
-  "scenario": "Traumatic diaphragmatic rupture\n\npatient presented after blunt trauma to the abdomen with respiratory failure Most likely cause:",
+  "scenario": "patient presented after blunt trauma to the abdomen with respiratory failure Most likely cause:",
   "choices": {
    "A": "Diaphragmatic rupture"
   },
@@ -50706,7 +50706,7 @@
  {
   "id": 1812,
   "title": "Master 2017–2026 Q358",
-  "scenario": "Abdominal compartment syndrome\n\npost abdominal surgery with abdominal distention , foley catheter inserted and abdominal pressure measurement set picture ,, shen to call the surgeon ?",
+  "scenario": "post abdominal surgery with abdominal distention , foley catheter inserted and abdominal pressure measurement set picture ,, shen to call the surgeon ?",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "IAP 20 + increase PIP",
@@ -50770,7 +50770,7 @@
  {
   "id": 1814,
   "title": "Master 2017–2026 Q360",
-  "scenario": "Burn-associated airway edema\n\nPatient had burn with oil on his face , trunk and chest , crying vigorously, RR 30 , spo2 97% , mother noticed changed on his voice and the doctor noticed strider with/ without crying , what to do next:",
+  "scenario": "Patient had burn with oil on his face , trunk and chest , crying vigorously, RR 30 , spo2 97% , mother noticed changed on his voice and the doctor noticed strider with/ without crying , what to do next:",
   "choices": {
    "A": "Send to burn center",
    "B": "Non- rebreather face mask",
@@ -50808,7 +50808,7 @@
  {
   "id": 1815,
   "title": "Master 2017–2026 Q361",
-  "scenario": "HLHS after stage 1 with SpO₂ 95% on FiO₂ 0.5\n\nHLHS post first-stage palliation; saturation 95% on ventilator, FiO₂ 0.5. Next:",
+  "scenario": "HLHS post first-stage palliation; saturation 95% on ventilator, FiO₂ 0.5. Next:",
   "choices": {
    "A": "↓ FiO₂ to 0.21"
   },
@@ -50856,7 +50856,7 @@
  {
   "id": 1816,
   "title": "Master 2017–2026 Q362",
-  "scenario": "IL-6 in septic shock\n\nPt with cold refractory septic shock what is the expected to be high :",
+  "scenario": "Pt with cold refractory septic shock what is the expected to be high :",
   "choices": {
    "A": "IL -2",
    "B": "IL-6",
@@ -50993,7 +50993,7 @@
  {
   "id": 1820,
   "title": "Master 2017–2026 Q366",
-  "scenario": "Critical pertussis\n\nCase of 2 month with pneumonia , pulmonary HTN , wbc 75 on erythromycin , cefriaoxne & vancomycin What to do :",
+  "scenario": "Case of 2 month with pneumonia , pulmonary HTN , wbc 75 on erythromycin , cefriaoxne & vancomycin What to do :",
   "choices": {
    "A": "upgrade Abx",
    "B": "exchange transfusion",
@@ -51097,7 +51097,7 @@
  {
   "id": 1823,
   "title": "Master 2017–2026 Q369",
-  "scenario": "Sinusoidal obstruction syndrome after transplant\n\nPost BMT , developed ascites and lower limb edema , what you think you will find in labs ( Pic of Veno-occlusive disease):",
+  "scenario": "Post BMT , developed ascites and lower limb edema , what you think you will find in labs ( Pic of Veno-occlusive disease):",
   "choices": {
    "A": "High bilirubin"
   },
@@ -51133,7 +51133,7 @@
  {
   "id": 1824,
   "title": "Master 2017–2026 Q370",
-  "scenario": "Pencil injury to the palate\n\nBoy with pencil injury inside the mouth; lateral X-ray shows:",
+  "scenario": "Boy with pencil injury inside the mouth; lateral X-ray shows:",
   "choices": {
    "A": "Retropharyngeal air"
   },
@@ -51219,7 +51219,7 @@
  {
   "id": 1826,
   "title": "Master 2017–2026 Q372",
-  "scenario": "Preparation for a predicted difficult pediatric airway\n\nPicture of Mallampati score 3 , what is the most important in airway management :",
+  "scenario": "Picture of Mallampati score 3 , what is the most important in airway management :",
   "choices": {
    "A": "LMA different sizes",
    "B": "ability to seal the mask",
@@ -51258,7 +51258,7 @@
  {
   "id": 1827,
   "title": "Master 2017–2026 Q373",
-  "scenario": "Edema with effective intravascular depletion\n\npatient with septic shock , recovery phase , edematous, pleural effusion and low UOP despite lasix , what you think the cause :",
+  "scenario": "patient with septic shock , recovery phase , edematous, pleural effusion and low UOP despite lasix , what you think the cause :",
   "choices": {
    "A": "intravascular depletion",
    "B": "sudden increase GFR",
@@ -51423,7 +51423,7 @@
  {
   "id": 1832,
   "title": "Master 2017–2026 Q378",
-  "scenario": "Warfarin-associated intracranial hemorrhage\n\npatient on warfarin , INR 8 , PT 40 , PTT 40 Ct brain showed hemorrhage , Next :",
+  "scenario": "patient on warfarin , INR 8 , PT 40 , PTT 40 Ct brain showed hemorrhage , Next :",
   "choices": {
    "A": "FFP ( the only indication in case patient on warfarin is hemorrhage )"
   },
@@ -51459,7 +51459,7 @@
  {
   "id": 1833,
   "title": "Master 2017–2026 Q379",
-  "scenario": "Pulmonary edema after scorpion envenomation\n\npatient came after scorpion sting with respiratory distress and CXR showed pulmonary edema , what is true :",
+  "scenario": "patient came after scorpion sting with respiratory distress and CXR showed pulmonary edema , what is true :",
   "choices": {
    "A": "no direct Cardiotoxicity had been reported",
    "B": "Catecholamine release causing increase vascular resistant",
@@ -51502,7 +51502,7 @@
  {
   "id": 1834,
   "title": "Master 2017–2026 Q380",
-  "scenario": "Extracorporeal clearance in maple syrup urine disease\n\ninfant diagnosed with MSUD , labs showed metabolic acidosis , ammonia level not provided m normal renal function , Leucine level 1300 , indication for dialysis :",
+  "scenario": "infant diagnosed with MSUD , labs showed metabolic acidosis , ammonia level not provided m normal renal function , Leucine level 1300 , indication for dialysis :",
   "choices": {
    "A": "leucine > 1300 ( as its crossing BBB )",
    "B": "acidosis not improved after Hco3 bolus"
@@ -51539,7 +51539,7 @@
  {
   "id": 1835,
   "title": "Master 2017–2026 Q381",
-  "scenario": "Hyperkalemia with ECG changes\n\nchild with HUS develops oliguria and serum potassium of 6.8 with peaked T waves on ECG. next step in management?",
+  "scenario": "child with HUS develops oliguria and serum potassium of 6.8 with peaked T waves on ECG. next step in management?",
   "choices": {
    "A": "Lasix",
    "B": "Calcium gluconate",
@@ -51630,7 +51630,7 @@
  {
   "id": 1837,
   "title": "Master 2017–2026 Q383",
-  "scenario": "Beta-agonist-associated lactate\n\nAsthma patient given bolus salbutamol and start on salbutamol infusion normal BP fair air entry bil with wheezes, lactate came 10 next :",
+  "scenario": "Asthma patient given bolus salbutamol and start on salbutamol infusion normal BP fair air entry bil with wheezes, lactate came 10 next :",
   "choices": {
    "A": "Intubate",
    "B": "Inotropes",
@@ -51670,7 +51670,7 @@
  {
   "id": 1838,
   "title": "Master 2017–2026 Q384",
-  "scenario": "Unilateral vocal-cord paralysis after cardiac surgery\n\npost cardiac surgery , extubated with respiratory distress ( vedio of vocal cord showing unilateral paralysis ) the reason :",
+  "scenario": "post cardiac surgery , extubated with respiratory distress ( vedio of vocal cord showing unilateral paralysis ) the reason :",
   "choices": {
    "A": "left recurrent laryngeal nerve injury",
    "B": "Rt recurrent laryngeal nerve injury"
@@ -51707,7 +51707,7 @@
  {
   "id": 1839,
   "title": "Master 2017–2026 Q385",
-  "scenario": "Polyuria unresponsive to vasopressin\n\nInfant with seizure diagnosed before as holoprosencephaly, presented with hypernatremia, UOP 5 ml/kg/hr, the team tried Vasopressin infusion, no response, the reason is:",
+  "scenario": "Infant with seizure diagnosed before as holoprosencephaly, presented with hypernatremia, UOP 5 ml/kg/hr, the team tried Vasopressin infusion, no response, the reason is:",
   "choices": {
    "A": "Central DI.",
    "B": "Nephrogenic DI.",
@@ -51782,7 +51782,7 @@
  {
   "id": 1841,
   "title": "Master 2017–2026 Q387",
-  "scenario": "HFOV ventilation failure despite high amplitude\n\n12y old , pneumonia with ARDS required HFOV , still with ventilation failure , although maintain oxygen, HFOV setting MAP 30 , P 90 , H 7 ABG PH 7.1 , Paco2 80 , Pao2. 75 Hco3 22 Next step :",
+  "scenario": "12y old, pneumonia with ARDS required HFOV, still with ventilation failure, although maintain oxygen, HFOV setting MAP 30, ΔP 90, Hz 7, ABG pH 7.1, PaCO2 80, PaO2 75, HCO3 22. Next step:",
   "choices": {
    "A": "decrease H to 6",
    "B": "deflate the cuff"
@@ -51819,7 +51819,7 @@
  {
   "id": 1842,
   "title": "Master 2017–2026 Q388",
-  "scenario": "Early extubation in Fontan physiology\n\npost fontan procedure , prought to PICU ventilated , PEEP 4 , rate 25 , ABG Ph 7.3 Paco2 35",
+  "scenario": "post fontan procedure , prought to PICU ventilated , PEEP 4 , rate 25 , ABG Ph 7.3 Paco2 35",
   "choices": {
    "A": "decrease rate to 20 ( for extubation )"
   },
@@ -51855,7 +51855,7 @@
  {
   "id": 1843,
   "title": "Master 2017–2026 Q389",
-  "scenario": "Breakthrough pain with epidural\n\nPost-op patient with an epidural, transferred to PICU, starts screaming in pain. What to do?",
+  "scenario": "Post-op patient with an epidural, transferred to PICU, starts screaming in pain. What to do?",
   "choices": {
    "A": "Check the dermatome",
    "B": "↑ Bupivacaine",
@@ -51926,7 +51926,7 @@
  {
   "id": 1845,
   "title": "Master 2017–2026 Q391",
-  "scenario": "Typical Shiga-toxin-associated HUS\n\nscenario od typical HUS , the best option to improve the outcome :",
+  "scenario": "scenario od typical HUS , the best option to improve the outcome :",
   "choices": {
    "A": "starting ecluzimab",
    "B": "Early initiation of dialysis",
@@ -52026,7 +52026,7 @@
  {
   "id": 1848,
   "title": "Master 2017–2026 Q394",
-  "scenario": "CPR during airborne infection\n\nPatient with +ve COVID and arrested what to do :",
+  "scenario": "Patient with +ve COVID and arrested what to do :",
   "choices": {
    "A": "Chest compression without wearing PPE",
    "B": "PPE, then continue chest compression with BVM without filter",
@@ -52219,7 +52219,7 @@
  {
   "id": 1854,
   "title": "Master 2017–2026 Q400",
-  "scenario": "Displaced VP shunt with raised ICP symptoms\n\nKnown hydrocephalus on VP shunt with lethargy and vomiting; CT: shunt displaced into brain parenchyma. Next step:",
+  "scenario": "Known hydrocephalus on VP shunt with lethargy and vomiting; CT: shunt displaced into brain parenchyma. Next step:",
   "choices": {
    "A": "VP shunt tapping",
    "B": "Revision of VP shunt",
@@ -52336,7 +52336,7 @@
  {
   "id": 1857,
   "title": "Master 2017–2026 Q403",
-  "scenario": "Interpreting a ventilator waveform in a 4 kg infant\n\nInfant with wt:4 kg , intubated due to respiratory distress and connected to VC mode , TV :25 ml ( pictures of ventilator graph), what is the cause :",
+  "scenario": "Infant with wt:4 kg , intubated due to respiratory distress and connected to VC mode , TV :25 ml ( pictures of ventilator graph), what is the cause :",
   "choices": {
    "A": "Obstructive lung disease",
    "B": "Restrictive lung disease",
@@ -52385,7 +52385,7 @@
  {
   "id": 1858,
   "title": "Master 2017–2026 Q404",
-  "scenario": "Pressure-support cycling and readiness\n\npt shifted to pressure support in trial for extubation has increase work of breathing and asynchrony with vent , not comfortable ps 12 , peep 5 , inspiratory time Next step",
+  "scenario": "pt shifted to pressure support in trial for extubation has increase work of breathing and asynchrony with vent , not comfortable ps 12 , peep 5 , inspiratory time Next step",
   "choices": {
    "A": "Give Sedation and analgesia",
    "B": "Change mode to PRVC",
@@ -52450,7 +52450,7 @@
  {
   "id": 1860,
   "title": "Master 2017–2026 Q406",
-  "scenario": "Airway resistance after halving radius\n\nA child's airway radius is normally 3 cm. When sick with bronchiolitis, she has inflamed airways filled with mucus and the radius is 1.5 cm. The airway resistance during the illness will be :",
+  "scenario": "A child's airway radius is normally 3 cm. When sick with bronchiolitis, she has inflamed airways filled with mucus and the radius is 1.5 cm. The airway resistance during the illness will be :",
   "choices": {
    "A": "decreased by a factor of 8",
    "B": "decreased by a factor of 16",
@@ -52490,7 +52490,7 @@
  {
   "id": 1861,
   "title": "Master 2017–2026 Q407",
-  "scenario": "Normal A–a gradient\n\nA–a gradient is abnormal in all these conditions except:",
+  "scenario": "A–a gradient is abnormal in all these conditions except:",
   "choices": {
    "A": "Central hypoventilation"
   },
@@ -52532,7 +52532,7 @@
  {
   "id": 1862,
   "title": "Master 2017–2026 Q408",
-  "scenario": "Potassium supplementation during DKA recovery\n\nScenario of DKA patient lab improved, potassium borderline",
+  "scenario": "Scenario of DKA patient lab improved, potassium borderline",
   "choices": {
    "A": "Decrease fluid rate",
    "B": "Add potassium in IV fluid"
@@ -52569,7 +52569,7 @@
  {
   "id": 1863,
   "title": "Master 2017–2026 Q409",
-  "scenario": "Delirium in the PICU\n\nDelirium picture — next step:",
+  "scenario": "Delirium picture — next step:",
   "choices": {
    "A": "Calculate a delirium score"
   },
@@ -52605,7 +52605,7 @@
  {
   "id": 1864,
   "title": "Master 2017–2026 Q410",
-  "scenario": "Refeeding syndrome prevention\n\nRefeeding syndrome , best action",
+  "scenario": "Refeeding syndrome , best action",
   "choices": {
    "A": "Prevention"
   },
@@ -52641,7 +52641,7 @@
  {
   "id": 1865,
   "title": "Master 2017–2026 Q411",
-  "scenario": "Complete heart block after congenital cardiac surgery\n\n6 months old had TOF repair earlier today and is now hypotensive with the rhythm strip shown. What is the most appropriate therapy:",
+  "scenario": "6 months old had TOF repair earlier today and is now hypotensive with the rhythm strip shown. What is the most appropriate therapy:",
   "choices": {
    "A": "Epinephrine 0.05 mcg/kg/min",
    "B": "NorEpinephrine 0.05 mcg/kg/min",
@@ -52702,7 +52702,7 @@
  {
   "id": 1866,
   "title": "Master 2017–2026 Q412",
-  "scenario": "Fontan in septic shock — increase DO₂\n\nFontan circulation 6 months back with shock and respiratory failure, started on dobutamine:",
+  "scenario": "Fontan circulation 6 months back with shock and respiratory failure, started on dobutamine:",
   "choices": {
    "A": "Give normal saline bolus to increase cardiac index to 3",
    "B": "Increase dobutamine to increase cardiac index to 3",
@@ -52741,7 +52741,7 @@
  {
   "id": 1867,
   "title": "Master 2017–2026 Q413",
-  "scenario": "Glenn with respiratory alkalosis\n\nGlenn, respiratory alkalosis pH 7.46, CO2 25, to improve oxygenation:",
+  "scenario": "Glenn, respiratory alkalosis pH 7.46, CO2 25, to improve oxygenation:",
   "choices": {
    "A": "Decrease rate"
   },
@@ -52778,7 +52778,7 @@
  {
   "id": 1868,
   "title": "Master 2017–2026 Q414",
-  "scenario": "Hypertensive emergency in CKD\n\nHTN with CKD, hypertension SBP 199, headache on PD missed 3 session of dialysis , what medication to be start?",
+  "scenario": "HTN with CKD, hypertension SBP 199, headache on PD missed 3 session of dialysis , what medication to be start?",
   "choices": {
    "A": "Labetalol",
    "B": "Hydrochlorothiazide"
@@ -52822,7 +52822,7 @@
  {
   "id": 1869,
   "title": "Master 2017–2026 Q415",
-  "scenario": "Hypertension with pulmonary edema after renal transplant\n\nA 15 y.o. s/p renal transplant is chronically hypertensive. He presents to the PICU with acute shortness of breath, hypoxia, pulmonary edema and heart rate 127 and blood pressure 189/102. In addition to loop diuretics what drug would you would treat with?",
+  "scenario": "A 15 y.o. s/p renal transplant is chronically hypertensive. He presents to the PICU with acute shortness of breath, hypoxia, pulmonary edema and heart rate 127 and blood pressure 189/102. In addition to loop diuretics what drug would you would treat with?",
   "choices": {
    "A": "Esmolol to decrease myocardial work",
    "B": "Esmolol to decrease heart rate and increase diastolic filling",
@@ -52868,7 +52868,7 @@
  {
   "id": 1870,
   "title": "Master 2017–2026 Q416",
-  "scenario": "Exertional recurrent syncope\n\n7 years old male Syncope episode during exercise, with recurrent syncope within last 10 days:",
+  "scenario": "7 years old male Syncope episode during exercise, with recurrent syncope within last 10 days:",
   "choices": {
    "A": "Coronary perfusion due to LV Out flow obstruction",
    "B": "Cardiac Arrhythmia"
@@ -52906,7 +52906,7 @@
  {
   "id": 1871,
   "title": "Master 2017–2026 Q417",
-  "scenario": "Alveolar gas equation\n\nAlveolar partial pressure of oxygen calculation (data not recalled)",
+  "scenario": "Alveolar partial pressure of oxygen calculation (data not recalled)",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
@@ -52941,7 +52941,7 @@
  {
   "id": 1872,
   "title": "Master 2017–2026 Q418",
-  "scenario": "Delayed chylothorax after trauma\n\nTrauma, two weeks later came with shortness of breath, chest x ray complete opacity on left side:",
+  "scenario": "Trauma, two weeks later came with shortness of breath, chest x ray complete opacity on left side:",
   "choices": {
    "A": "Elimination of enteral feeding",
    "B": "Medium-chain triglycerides",
@@ -52994,7 +52994,7 @@
  {
   "id": 1873,
   "title": "Master 2017–2026 Q419",
-  "scenario": "SMA I with atelectasis on NIV\n\nSMA I, NIV PEEP 5, improved clinically, SpO2 92% … has basal lung atelectasis:",
+  "scenario": "SMA I, NIV PEEP 5, improved clinically, SpO2 92% … has basal lung atelectasis:",
   "choices": {
    "A": "Increase PEEP to 10",
    "B": "Chest physiotherapy",
@@ -53040,7 +53040,7 @@
  {
   "id": 1874,
   "title": "Master 2017–2026 Q420",
-  "scenario": "Anterior mediastinal mass — imaging\n\nMediastinal mass, investigation for further assessment :",
+  "scenario": "Mediastinal mass, investigation for further assessment :",
   "choices": {
    "A": "CT chest cross sectional",
    "B": "Lying comfortable when supine",
@@ -53087,7 +53087,7 @@
  {
   "id": 1875,
   "title": "Master 2017–2026 Q421",
-  "scenario": "Fluid before intubation in asthma\n\nAsthma, for intubation:",
+  "scenario": "Asthma, for intubation:",
   "choices": {
    "A": "Fluid bolus + ketamine"
   },
@@ -53124,7 +53124,7 @@
  {
   "id": 1876,
   "title": "Master 2017–2026 Q422",
-  "scenario": "Failing maximal asthma therapy with hypotension\n\nAsthma on maximum medical management, hypotension and desaturation 88%:",
+  "scenario": "Asthma on maximum medical management, hypotension and desaturation 88%:",
   "choices": {
    "A": "Non rebreathing mask ventilation",
    "B": "NIV",
@@ -53168,7 +53168,7 @@
  {
   "id": 1877,
   "title": "Master 2017–2026 Q423",
-  "scenario": "Large effusion — where to drain\n\nLeft lung opacity and pleural effusion, intervention:",
+  "scenario": "Left lung opacity and pleural effusion, intervention:",
   "choices": {
    "A": "Local sedation chest tube insertion",
    "B": "Intubation and insert in controlled settings",
@@ -53243,7 +53243,7 @@
  {
   "id": 1879,
   "title": "Master 2017–2026 Q425",
-  "scenario": "External ventricular drain\n\nHead trauma, correct statement:",
+  "scenario": "Head trauma, correct statement:",
   "choices": {
    "A": "EVD for CSF and ICP"
   },
@@ -53279,7 +53279,7 @@
  {
   "id": 1880,
   "title": "Master 2017–2026 Q426",
-  "scenario": "Cerebral salt wasting vs tubulopathy\n\nCerebral salt wasting / tubulopathy: diagnosis (data not recalled)",
+  "scenario": "Cerebral salt wasting / tubulopathy: diagnosis (data not recalled)",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
@@ -53313,7 +53313,7 @@
  {
   "id": 1881,
   "title": "Master 2017–2026 Q427",
-  "scenario": "Post-op hyponatraemic seizure\n\nPost-surgical appendectomy, NPO for 3 days on D5 ½ NS, developed convulsion, Na 112:",
+  "scenario": "Post-surgical appendectomy, NPO for 3 days on D5 ½ NS, developed convulsion, Na 112:",
   "choices": {
    "A": "Low sodium intake",
    "B": "Cerebral Salt Wasting",
@@ -53370,7 +53370,7 @@
  {
   "id": 1882,
   "title": "Master 2017–2026 Q428",
-  "scenario": "Dusky cold digits on epinephrine\n\n4-month-old in septic shock, stable after 80 ml/kg crystalloid + epinephrine 0.3: lactate ↓, UOP ↓ 0.5, dusky cold digits. Most likely cause?",
+  "scenario": "4-month-old in septic shock, stable after 80 ml/kg crystalloid + epinephrine 0.3: lactate ↓, UOP ↓ 0.5, dusky cold digits. Most likely cause?",
   "choices": {
    "A": "Septic emboli",
    "B": "Humoral immune dysfunction",
@@ -53416,7 +53416,7 @@
  {
   "id": 1883,
   "title": "Master 2017–2026 Q429",
-  "scenario": "Neonatal renal failure — goals of care\n\nNeonate with absent right kidney, left kidney with PCKD, plan of care:",
+  "scenario": "Neonate with absent right kidney, left kidney with PCKD, plan of care:",
   "choices": {
    "A": "Family counseling and DNR",
    "B": "Start RRT"
@@ -53454,7 +53454,7 @@
  {
   "id": 1884,
   "title": "Master 2017–2026 Q430",
-  "scenario": "Pertussis — risk of death\n\nPersistent cough scenarios, to assess risk of mortality: “Pertussis like”",
+  "scenario": "Persistent cough scenarios, to assess risk of mortality: “Pertussis like”",
   "choices": {
    "A": "Results of Respiratory PCR",
    "B": "WBC 25,000",
@@ -53494,7 +53494,7 @@
  {
   "id": 1885,
   "title": "Master 2017–2026 Q431",
-  "scenario": "Depth of propofol sedation\n\nA 3 y.o. girl is scheduled for an MRI brain with and without contrast in follow-up of treatment for a juvenile pilocytic astrocytoma. Since she needs an IV anyway you decide to use propofol for sedation. She breathes spontaneously, but does not respond to voice. She exhibits slight non-purposeful movements to jaw thrust. Her level of sedation is:",
+  "scenario": "A 3 y.o. girl is scheduled for an MRI brain with and without contrast in follow-up of treatment for a juvenile pilocytic astrocytoma. Since she needs an IV anyway you decide to use propofol for sedation. She breathes spontaneously, but does not respond to voice. She exhibits slight non-purposeful movements to jaw thrust. Her level of sedation is:",
   "choices": {
    "A": "Mild",
    "B": "Moderate",
@@ -53542,7 +53542,7 @@
  {
   "id": 1886,
   "title": "Master 2017–2026 Q432",
-  "scenario": "Guillain–Barré syndrome\n\nGBS, correct statement:",
+  "scenario": "GBS, correct statement:",
   "choices": {
    "A": "Improve 2-4 weeks",
    "B": "Both IVIG and plasmapheresis can be highly improve outcome",
@@ -53581,7 +53581,7 @@
  {
   "id": 1887,
   "title": "Master 2017–2026 Q433",
-  "scenario": "Progressive post-URTI weakness\n\nProgressive weakness after URTI, nasal tone and absent soft palate movement. Next management?",
+  "scenario": "Progressive weakness after URTI, nasal tone and absent soft palate movement. Next management?",
   "choices": {
    "A": "Chest physiotherapy",
    "B": "Elective tracheal intubation",
@@ -53628,7 +53628,7 @@
  {
   "id": 1888,
   "title": "Master 2017–2026 Q434",
-  "scenario": "Succinylcholine arrest in a weak toddler\n\nA 3 y.o. boy was scheduled for eye muscle surgery for strabismus correction. During pre-op evaluation, parents told the anesthesiologist that he didn't walk until a few months ago, and he has trouble getting up from the floor. Anesthesia induction included sevoflurane and succinylcholine, after which the patient developed ventricular tachycardia, then ventricular fibrillation. Potassium was found to be 9 mEq/L and urine was rust-colored. These responses were most llikely caused by",
+  "scenario": "A 3 y.o. boy was scheduled for eye muscle surgery for strabismus correction. During pre-op evaluation, parents told the anesthesiologist that he didn't walk until a few months ago, and he has trouble getting up from the floor. Anesthesia induction included sevoflurane and succinylcholine, after which the patient developed ventricular tachycardia, then ventricular fibrillation. Potassium was found to be 9 mEq/L and urine was rust-colored. These responses were most llikely caused by",
   "choices": {
    "A": "Malignant hyperthermia susceptibility",
    "B": "Unrecognized kidney failure",
@@ -53675,7 +53675,7 @@
  {
   "id": 1889,
   "title": "Master 2017–2026 Q435",
-  "scenario": "Botulism toxin\n\nBotulism, correct statement:",
+  "scenario": "Botulism, correct statement:",
   "choices": {
    "A": "Irreversible inhibition of acetylcholine release at the presynaptic nerve"
   },
@@ -53712,7 +53712,7 @@
  {
   "id": 1890,
   "title": "Master 2017–2026 Q436",
-  "scenario": "Neonatal acute abdomen\n\n2-day-old, acute abdomen, not passing stool:",
+  "scenario": "2-day-old, acute abdomen, not passing stool:",
   "choices": {
    "A": "Volvulus and malrotation",
    "B": "Hirschsprung disease"
@@ -53750,7 +53750,7 @@
  {
   "id": 1891,
   "title": "Master 2017–2026 Q437",
-  "scenario": "TCA ingestion\n\nIngested TCA, best action:",
+  "scenario": "Ingested TCA, best action:",
   "choices": {
    "A": "Reassure and discharge",
    "B": "Check TCA level and discharge",
@@ -53796,7 +53796,7 @@
  {
   "id": 1892,
   "title": "Master 2017–2026 Q438",
-  "scenario": "Scald burn with stridor\n\n2-year-old, boiling water (face + neck + shoulder), in ER: stridor + harsh breathing, burn 2nd–3rd degree 25%. Next?",
+  "scenario": "2-year-old, boiling water (face + neck + shoulder), in ER: stridor + harsh breathing, burn 2nd–3rd degree 25%. Next?",
   "choices": {
    "A": "Endotracheal intubation",
    "B": "Nebulised epinephrine",
@@ -53846,7 +53846,7 @@
  {
   "id": 1893,
   "title": "Master 2017–2026 Q439",
-  "scenario": "NAC timing\n\nAcetaminophen and NAC:",
+  "scenario": "Acetaminophen and NAC:",
   "choices": {
    "A": "Early start within 8 hours reduce mortality from hepatotoxicity",
    "B": "NAC IV more effective than oral"
@@ -53890,7 +53890,7 @@
  {
   "id": 1894,
   "title": "Master 2017–2026 Q440",
-  "scenario": "CRRT and abnormal movements\n\nCRRT, abnormal movements right arm:",
+  "scenario": "CRRT, abnormal movements right arm:",
   "choices": {
    "A": "Hypocalcemia",
    "B": "CT Brain",
@@ -53929,7 +53929,7 @@
  {
   "id": 1895,
   "title": "Master 2017–2026 Q441",
-  "scenario": "Aneurysm work-up\n\nBrain hemorrhage, for assessment aneurysm:",
+  "scenario": "Brain hemorrhage, for assessment aneurysm:",
   "choices": {
    "A": "MRA Brain",
    "B": "MRI Brain",
@@ -53968,7 +53968,7 @@
  {
   "id": 1896,
   "title": "Master 2017–2026 Q442",
-  "scenario": "Unstable blunt abdominal trauma\n\nblunt Abdominal trauma, unstable hemodynamics not responding to fluid (abdominal drain)",
+  "scenario": "blunt Abdominal trauma, unstable hemodynamics not responding to fluid (abdominal drain)",
   "choices": {
    "A": "To give un-crossmatched O negative blood",
    "B": "Exploratory laparotomy",
@@ -54007,7 +54007,7 @@
  {
   "id": 1897,
   "title": "Master 2017–2026 Q443",
-  "scenario": "Analgesia in end-of-life care\n\nBrain astrocytoma late stage DNR, analgesia of choice:",
+  "scenario": "Brain astrocytoma late stage DNR, analgesia of choice:",
   "choices": {
    "A": "Hydromorphone",
    "B": "Propofol",
@@ -54051,7 +54051,7 @@
  {
   "id": 1898,
   "title": "Master 2017–2026 Q444",
-  "scenario": "Fluid bolus lowers heart rate\n\nA 2-year-old with 2 days of fever, diarrhea and vomiting: HR 172, BP 90/55. A 20 mL/kg fluid bolus drops the HR by 30 beats — through what means?",
+  "scenario": "A 2-year-old with 2 days of fever, diarrhea and vomiting: HR 172, BP 90/55. A 20 mL/kg fluid bolus drops the HR by 30 beats — through what means?",
   "choices": {
    "A": "The plasma volume expands, resulting in more oxygen delivery, so less output is needed",
    "B": "Volume restores cardiomyocyte hydration",
@@ -54168,7 +54168,7 @@
  {
   "id": 1901,
   "title": "Master 2017–2026 Q447",
-  "scenario": "QI project leadership\n\nLeadership of a quality project (options not recalled)",
+  "scenario": "Leadership of a quality project (options not recalled)",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": null,
@@ -54203,7 +54203,7 @@
  {
   "id": 1902,
   "title": "Master 2017–2026 Q448",
-  "scenario": "RSV exposure before a cardiac procedure\n\nCardiac patient, pre-procedure, had contact with (a patient with) RSV respiratory failure:",
+  "scenario": "Cardiac patient, pre-procedure, had contact with (a patient with) RSV respiratory failure:",
   "choices": {
    "A": "Reassure, let the mother wear gloves and gown, hand washing, and proceed with the procedure"
   },
@@ -54240,7 +54240,7 @@
  {
   "id": 1903,
   "title": "Master 2017–2026 Q449",
-  "scenario": "Nonketotic hyperglycinemia\n\nEmbedded Q28. A 3-day-old baby boy is admitted to the PICU with refractory status epilepticus. He is exclusive breastfeeding. An inborn error of metabolism workup was sent, including blood gas, electrolytes, ammonia, lactate, glucose, and urinalysis; all results are within normal ranges. Sodium benzoate is administered, and the seizures stop. What is the most likely diagnosis?",
+  "scenario": "Embedded Q28. A 3-day-old baby boy is admitted to the PICU with refractory status epilepticus. He is exclusive breastfeeding. An inborn error of metabolism workup was sent, including blood gas, electrolytes, ammonia, lactate, glucose, and urinalysis; all results are within normal ranges. Sodium benzoate is administered, and the seizures stop. What is the most likely diagnosis?",
   "choices": {
    "A": "Phenylketonuria",
    "B": "Nonketotic hyperglycinemia",
@@ -54299,7 +54299,7 @@
  {
   "id": 1905,
   "title": "Master 2017–2026 Q451",
-  "scenario": "Neuromuscular blockade in multiorgan failure\n\nScenario of septic patient with Multiorgan system failure, which is the preferred muscle relaxant agent:",
+  "scenario": "Scenario of septic patient with Multiorgan system failure, which is the preferred muscle relaxant agent:",
   "choices": {
    "A": "Rocuronium",
    "B": "Pancuronium",
@@ -54361,7 +54361,7 @@
  {
   "id": 1907,
   "title": "Master 2017–2026 Q453",
-  "scenario": "Fentanyl-induced chest-wall rigidity\n\nPatient post OR intubated had severe abdominal pain , given 1 mcg/kg fentanyl then another dose of 3mcg/kg for pain the developed high PIP 32, what next step",
+  "scenario": "Patient post OR intubated had severe abdominal pain , given 1 mcg/kg fentanyl then another dose of 3mcg/kg for pain the developed high PIP 32, what next step",
   "choices": {
    "A": "Muscle relaxant",
    "B": "Naloxone",
@@ -54395,7 +54395,7 @@
  {
   "id": 1908,
   "title": "Master 2017–2026 Q454",
-  "scenario": "Permeability edema in sepsis-associated PARDS\n\nCase had urosepsis developed shock and ARDS resuscitated with fluids and given inotropes what is cause of hypoxia:",
+  "scenario": "Case had urosepsis developed shock and ARDS resuscitated with fluids and given inotropes what is cause of hypoxia:",
   "choices": {
    "A": "Pulmonary edema",
    "B": "Hypoperfusion"
@@ -54433,7 +54433,7 @@
  {
   "id": 1909,
   "title": "Master 2017–2026 Q455",
-  "scenario": "Negative-pressure pulmonary edema\n\nPost adenotonsilectmy had hypoxia immediately post extubation, what is the cause",
+  "scenario": "Post adenotonsilectmy had hypoxia immediately post extubation, what is the cause",
   "choices": {
    "A": "Negative pressure pulmonary edema.",
    "B": "Aspiration"
@@ -54466,7 +54466,7 @@
  {
   "id": 1910,
   "title": "Master 2017–2026 Q456",
-  "scenario": "ECMO referral in severe PARDS\n\nCovid with high oxygen requirements and respiratory acidosis IO was 53, what the next step",
+  "scenario": "Covid with high oxygen requirements and respiratory acidosis IO was 53, what the next step",
   "choices": {
    "A": "Intubation",
    "B": "BiPAP",
@@ -54531,7 +54531,7 @@
  {
   "id": 1912,
   "title": "Master 2017–2026 Q458",
-  "scenario": "Anomalous systemic supply to right lung\n\nCase of recurrent pneumonia CT angiography showed large artery from aorta to right middle and lower lobes What is the management: (?scimitar syndrome) (CXR exact, CT similar to what we got in exam)",
+  "scenario": "Case of recurrent pneumonia CT angiography showed large artery from aorta to right middle and lower lobes What is the management: (?scimitar syndrome) (CXR exact, CT similar to what we got in exam)",
   "choices": {
    "A": "Coil occlusion of aberrant artery",
    "B": "Right middle and lower lobectomy",
@@ -54574,7 +54574,7 @@
  {
   "id": 1913,
   "title": "Master 2017–2026 Q459",
-  "scenario": "Vascular airway compression and tracheomalacia\n\nCase of recurrent aspiration , ct chest and bronchoscopy show tracheal bulging, RX",
+  "scenario": "Case of recurrent aspiration , ct chest and bronchoscopy show tracheal bulging, RX",
   "choices": {
    "A": "Aortopexy ( surgical vessel proxy ?)",
    "B": "Tracheostomy",
@@ -54631,7 +54631,7 @@
  {
   "id": 1915,
   "title": "Master 2017–2026 Q461",
-  "scenario": "Suspected inhalation injury\n\nFire in house mother said child had change in his voice, on exam had soot on his nose, lethargic",
+  "scenario": "Fire in house mother said child had change in his voice, on exam had soot on his nose, lethargic",
   "choices": {
    "A": "Endotracheal intubation"
   },
@@ -54662,7 +54662,7 @@
  {
   "id": 1916,
   "title": "Master 2017–2026 Q462",
-  "scenario": "24-hour burn fluid (10 kg, 30% TBSA)\n\nBurn patient 3 years old? 10 kg 30% degree burn what is total 24 hours fluid :",
+  "scenario": "Burn patient 3 years old? 10 kg 30% degree burn what is total 24 hours fluid :",
   "choices": {
    "A": "2200",
    "B": "1200",
@@ -54695,7 +54695,7 @@
  {
   "id": 1917,
   "title": "Master 2017–2026 Q463",
-  "scenario": "Fire-related altered mental status with normal pulse oximetry\n\nFire in building had decreased LOC with sat 97% , there is no other issue except soot on face what is the cause",
+  "scenario": "Fire in building had decreased LOC with sat 97% , there is no other issue except soot on face what is the cause",
   "choices": {
    "A": "Cyanide poisoning",
    "B": "Methemoglobinemia",
@@ -54751,7 +54751,7 @@
  {
   "id": 1919,
   "title": "Master 2017–2026 Q465",
-  "scenario": "Bradycardia, hypotension, hypoglycaemia after pills\n\nchild came to ED after ingesting unknown number of small white pills for her grandfather. Was bradycardia , hypotensive and hypoglycemia , pupil normal and no salivation , what he most ingested ?",
+  "scenario": "child came to ED after ingesting unknown number of small white pills for her grandfather. Was bradycardia , hypotensive and hypoglycemia , pupil normal and no salivation , what he most ingested ?",
   "choices": {
    "A": "Beta blocker",
    "B": "Calcium channel blocker",
@@ -54813,7 +54813,7 @@
  {
   "id": 1921,
   "title": "Master 2017–2026 Q467",
-  "scenario": "Obstructive hydrocephalus and declining consciousness\n\nCase with hx of unsteady gait and recurrent vomiting last 3 weeks came to ER with GCS of 10? CT showed hydrocephalus and crowded posterior fossa what is next step :",
+  "scenario": "Case with hx of unsteady gait and recurrent vomiting last 3 weeks came to ER with GCS of 10? CT showed hydrocephalus and crowded posterior fossa what is next step :",
   "choices": {
    "A": "Admit to PICU and arrange for MRI",
    "B": "Urgent EVD",
@@ -54851,7 +54851,7 @@
  {
   "id": 1922,
   "title": "Master 2017–2026 Q468",
-  "scenario": "Posterior reversible encephalopathy syndrome\n\nCase of ESRD had hypertensive emergency admitted to PICU given labtalol and amlodipine developed seizure after 12 hours MRI picture showed PRES: what is the diagnosis?",
+  "scenario": "Case of ESRD had hypertensive emergency admitted to PICU given labtalol and amlodipine developed seizure after 12 hours MRI picture showed PRES: what is the diagnosis?",
   "choices": {
    "A": "PRES"
   },
@@ -54899,7 +54899,7 @@
  {
   "id": 1923,
   "title": "Master 2017–2026 Q469",
-  "scenario": "Focal seizure in hypernatremic dehydration\n\nCase of GE with hypernatremic dehydration developed focal seizure sodium 165 after 24 hour 155. What is the cause of seizure",
+  "scenario": "Case of GE with hypernatremic dehydration developed focal seizure sodium 165 after 24 hour 155. What is the cause of seizure",
   "choices": {
    "A": "Sagittal sinus thrombosis",
    "B": "Hemorrhage"
@@ -54955,7 +54955,7 @@
  {
   "id": 1925,
   "title": "Master 2017–2026 Q471",
-  "scenario": "Toxic shock syndrome and necrotizing infection\n\nCase of toxic shock syndrome, picuture , what most feared complication",
+  "scenario": "Case of toxic shock syndrome, picuture , what most feared complication",
   "choices": {
    "A": "Necrotizing fasciitis",
    "B": "Severe myalgia",
@@ -55010,7 +55010,7 @@
  {
   "id": 1927,
   "title": "Master 2017–2026 Q473",
-  "scenario": "Primary immunodeficiency clues\n\nPatient with recurrent infection BMA non caseating granuloma",
+  "scenario": "Patient with recurrent infection BMA non caseating granuloma",
   "choices": {
    "A": "CGD",
    "B": "SCID",
@@ -55050,7 +55050,7 @@
  {
   "id": 1928,
   "title": "Master 2017–2026 Q474",
-  "scenario": "Terminal complement deficiency\n\n10 yrs old case of infection with gram negative diplococci had previous history of meningococcal infection, what is the pathophysiology of this disease",
+  "scenario": "10 yrs old case of infection with gram negative diplococci had previous history of meningococcal infection, what is the pathophysiology of this disease",
   "choices": {
    "A": "Complement deficiency"
   },
@@ -55081,7 +55081,7 @@
  {
   "id": 1929,
   "title": "Master 2017–2026 Q475",
-  "scenario": "MIS-C with coronary involvement\n\nCase of diarrhea and fever high ferritin COIVD PCR positive came in shock. Investigations showed leukopenia, thrombocytopenia, high D-dimer and ferritin. Image of aneurysm. What is the diagnosis:",
+  "scenario": "Case of diarrhea and fever high ferritin COIVD PCR positive came in shock. Investigations showed leukopenia, thrombocytopenia, high D-dimer and ferritin. Image of aneurysm. What is the diagnosis:",
   "choices": {
    "A": "MIS-C",
    "B": "Kawasaki"
@@ -55113,7 +55113,7 @@
  {
   "id": 1930,
   "title": "Master 2017–2026 Q476",
-  "scenario": "Cardiac assessment in suspected MIS-C\n\nCase of fever , diarrhea, ferritin high, CRP pending, what next step to diagnose",
+  "scenario": "Case of fever , diarrhea, ferritin high, CRP pending, what next step to diagnose",
   "choices": {
    "A": "BNP",
    "B": "ECHO",
@@ -55152,7 +55152,7 @@
  {
   "id": 1931,
   "title": "Master 2017–2026 Q477",
-  "scenario": "Kawasaki disease initial therapy\n\nCase of fever look sick had conjunctivitis thrombocytosis high inflammatory marker COVID serology negative what is Rx",
+  "scenario": "Case of fever look sick had conjunctivitis thrombocytosis high inflammatory marker COVID serology negative what is Rx",
   "choices": {
    "A": "Azithromycin",
    "B": "IVIG"
@@ -55184,7 +55184,7 @@
  {
   "id": 1932,
   "title": "Master 2017–2026 Q478",
-  "scenario": "MIS-C with shock and coronary involvement\n\nScenario of Covid , Echo showed coronary aneurysm, CXR pneumonia",
+  "scenario": "Scenario of Covid , Echo showed coronary aneurysm, CXR pneumonia",
   "choices": {
    "A": "Immunomodulating agent (anakinra)"
   },
@@ -55215,7 +55215,7 @@
  {
   "id": 1933,
   "title": "Master 2017–2026 Q479",
-  "scenario": "Macrophage activation syndrome mechanism\n\nCase of rheumatoid arthritis, picture of MAS what is the pathophysiology. Picture of histiocyte :",
+  "scenario": "Case of rheumatoid arthritis, picture of MAS what is the pathophysiology. Picture of histiocyte :",
   "choices": {
    "A": "Increase NK activity",
    "B": "CD24",
@@ -55271,7 +55271,7 @@
  {
   "id": 1935,
   "title": "Master 2017–2026 Q481",
-  "scenario": "Severe hypoxemia after Glenn circulation\n\nPost Glenn had hypoxia , saturation 45% what is the cause",
+  "scenario": "Post Glenn had hypoxia , saturation 45% what is the cause",
   "choices": {
    "A": "Pulmonary arteriovenous malformation",
    "B": "Decompressing venous collateral",
@@ -55305,7 +55305,7 @@
  {
   "id": 1936,
   "title": "Master 2017–2026 Q482",
-  "scenario": "Chylothorax after Fontan\n\nPost Fontan had chylothorax with output (when you calculate, it's >10 ml/kg/day) what is management :",
+  "scenario": "Post Fontan had chylothorax with output (when you calculate, it's >10 ml/kg/day) what is management :",
   "choices": {
    "A": "Low- fat formula and MCT",
    "B": "Surgery",
@@ -55362,7 +55362,7 @@
  {
   "id": 1938,
   "title": "Master 2017–2026 Q484",
-  "scenario": "Pulmonary overcirculation in single-ventricle physiology\n\nSingle ventricle had poor perfusion and Spo2 of 90, on PEEP 4 and Fio2 70, what to do",
+  "scenario": "Single ventricle had poor perfusion and Spo2 of 90, on PEEP 4 and Fio2 70, what to do",
   "choices": {
    "A": "give NS bolus",
    "B": "Start inotropic support",
@@ -55396,7 +55396,7 @@
  {
   "id": 1939,
   "title": "Master 2017–2026 Q485",
-  "scenario": "Life-threatening digoxin toxicity\n\nDigoxin toxicity K 5.8, ECG picture which of the following is indication of digoxin antidote.?",
+  "scenario": "Digoxin toxicity K 5.8, ECG picture which of the following is indication of digoxin antidote.?",
   "choices": {
    "A": "Potassium level",
    "B": "Digoxin level more than 5 ng/ml",
@@ -55440,7 +55440,7 @@
  {
   "id": 1940,
   "title": "Master 2017–2026 Q486",
-  "scenario": "Arterial-line site in suspected coarctation\n\nPatient had different reading of BP upper limb is higher than lower limbs, want to insert Arterial line what is the best side",
+  "scenario": "Patient had different reading of BP upper limb is higher than lower limbs, want to insert Arterial line what is the best side",
   "choices": {
    "A": "RT radial",
    "B": "LT radial",
@@ -55502,7 +55502,7 @@
  {
   "id": 1942,
   "title": "Master 2017–2026 Q488",
-  "scenario": "Pacing strategy in postoperative JET\n\nPost cardiac with JET rate is 185 what to do next on:",
+  "scenario": "Post cardiac with JET rate is 185 what to do next on:",
   "choices": {
    "A": "Atrial pacing 190",
    "B": "Epinephrine",
@@ -55619,7 +55619,7 @@
  {
   "id": 1946,
   "title": "Master 2017–2026 Q492",
-  "scenario": "Traumatic tricuspid valve disruption\n\nPost severe MVA, with severe chest injury had respiratory distress and left side chest pain , Imaged shown left sided chest abrasions, CXR left lower lobe haziness and Echo showed severe tricuspid regurgitation :",
+  "scenario": "Post severe MVA, with severe chest injury had respiratory distress and left side chest pain , Imaged shown left sided chest abrasions, CXR left lower lobe haziness and Echo showed severe tricuspid regurgitation :",
   "choices": {
    "A": "TV rupture",
    "B": "LPA partial thrombosis",
@@ -55687,7 +55687,7 @@
  {
   "id": 1948,
   "title": "Master 2017–2026 Q494",
-  "scenario": "Beat-to-beat variability in myocarditis\n\ncase of myocarditis , with beat to beat variability HR on a graph what is next to do :",
+  "scenario": "case of myocarditis , with beat to beat variability HR on a graph what is next to do :",
   "choices": {
    "A": "ECG",
    "B": "Urgent Echo",
@@ -55749,7 +55749,7 @@
  {
   "id": 1950,
   "title": "Master 2017–2026 Q496",
-  "scenario": "Myocarditis and iron overload\n\nA 10 year old male with known β thalassemia on frequent transfusion and chelation therapy. He presents with a 3-day history of flu symptoms. Patient was admitted to Pediatric intensive care. He was ill looking with respiratory distress and hepatomegaly . Heart rate 140 beat/min Temperature 38.5°C Respiratory rate 60 breath/min Blood pressure 85/50 mmHg What is the most likely diagnosis ?",
+  "scenario": "A 10 year old male with known β thalassemia on frequent transfusion and chelation therapy. He presents with a 3-day history of flu symptoms. Patient was admitted to Pediatric intensive care. He was ill looking with respiratory distress and hepatomegaly . Heart rate 140 beat/min Temperature 38.5°C Respiratory rate 60 breath/min Blood pressure 85/50 mmHg What is the most likely diagnosis ?",
   "choices": {
    "A": "Anemia",
    "B": "Pneumonia",
@@ -55785,7 +55785,7 @@
  {
   "id": 1951,
   "title": "Master 2017–2026 Q497",
-  "scenario": "Heparin-associated intracranial hemorrhage\n\nPatient post cardiac Surgery on milirenone , heparin and aspirin , developed shock and stroke , Lab showed PTT 140, Axial ct brain 3 levels with extensive hyper dense area, what do next:",
+  "scenario": "Patient post cardiac Surgery on milirenone , heparin and aspirin , developed shock and stroke , Lab showed PTT 140, Axial ct brain 3 levels with extensive hyper dense area, what do next:",
   "choices": {
    "A": "Stop heparin",
    "B": "Start tpa"
@@ -55849,7 +55849,7 @@
  {
   "id": 1953,
   "title": "Master 2017–2026 Q499",
-  "scenario": "Kidney replacement therapy in shock with fluid overload and hyperkalemia\n\nCase of shock multi organ failure , volume overload and hyperkalemia, what next:",
+  "scenario": "Case of shock multi organ failure , volume overload and hyperkalemia, what next:",
   "choices": {
    "A": "Lasix infusion",
    "B": "CRRT",
@@ -55884,7 +55884,7 @@
  {
   "id": 1954,
   "title": "Master 2017–2026 Q500",
-  "scenario": "Neonate with complete heart block and pneumoperitoneum\n\nNeonate with complete heart block, developed sepsis and hypoperfusion abdominal distention, AXR showed significant pneumoperitoneum with air under diaphragm with ECG complete heart block, HR 70. What do next",
+  "scenario": "Neonate with complete heart block, developed sepsis and hypoperfusion abdominal distention, AXR showed significant pneumoperitoneum with air under diaphragm with ECG complete heart block, HR 70. What do next",
   "choices": {
    "A": "Stabilize and call surgeon",
    "B": "Transcutaneous permanent pacing"
@@ -55921,7 +55921,7 @@
  {
   "id": 1955,
   "title": "Master 2017–2026 Q501",
-  "scenario": "Neonatal tetanus\n\n3 days old, delivered at home , had infected umbilical stump. Jitteriness with attacks arching whenever touched or voice around him what is diagnosis",
+  "scenario": "3 days old, delivered at home , had infected umbilical stump. Jitteriness with attacks arching whenever touched or voice around him what is diagnosis",
   "choices": {
    "A": "Tetanus neonatorum"
   },
@@ -55952,7 +55952,7 @@
  {
   "id": 1956,
   "title": "Master 2017–2026 Q502",
-  "scenario": "Fatty-acid oxidation disorder\n\n2 years old had recurrent vomiting lethargy hepatosplenomegaly high lactate hypoglycemia and acidosis what is the diagnosis?",
+  "scenario": "2 years old had recurrent vomiting lethargy hepatosplenomegaly high lactate hypoglycemia and acidosis what is the diagnosis?",
   "choices": {
    "A": "UCD",
    "B": "MSUD",
@@ -55992,7 +55992,7 @@
  {
   "id": 1957,
   "title": "Master 2017–2026 Q503",
-  "scenario": "Severe neonatal hyperammonemia\n\nCase of metabolic disease in ammonia 980 what to do next",
+  "scenario": "Case of metabolic disease in ammonia 980 what to do next",
   "choices": {
    "A": "hemodialysis",
    "B": "CVVHD",
@@ -56025,7 +56025,7 @@
  {
   "id": 1958,
   "title": "Master 2017–2026 Q504",
-  "scenario": "Acute surgical abdomen with stress hyperglycemia and acidosis\n\nCase with acute abdomen severe lower abdominal pain with guarding, Lab RBS high, HCO3 10, PH 7.1, What to do next",
+  "scenario": "Case with acute abdomen severe lower abdominal pain with guarding, Lab RBS high, HCO3 10, PH 7.1, What to do next",
   "choices": {
    "A": "Do US and consult pediatric surgeon",
    "B": "DKA protocol"
@@ -56080,7 +56080,7 @@
  {
   "id": 1960,
   "title": "Master 2017–2026 Q506",
-  "scenario": "Class IV hemorrhagic shock after trauma\n\n10-year-old post RTA had hypotension SBP 70 with weak pulses and cold extremities, not responding to 20 ml/kg IVF lethargic. What is the expected blood loss?",
+  "scenario": "10-year-old post RTA had hypotension SBP 70 with weak pulses and cold extremities, not responding to 20 ml/kg IVF lethargic. What is the expected blood loss?",
   "choices": {
    "A": "Less than 15 %",
    "B": "15- 30 %",
@@ -56120,7 +56120,7 @@
  {
   "id": 1961,
   "title": "Master 2017–2026 Q507",
-  "scenario": "EVD pressure verification\n\nPatient post brain surgery had EVD surgeon instruct to keep it at 25 mm Hg, last check of ICP was 15. Nurse called you after she open EVD at 25, it was draining and picture of telemetry monitor showed ICP reading 28 and shape of ICP waves (normal shape) and art line waves what to do next :",
+  "scenario": "Patient post brain surgery had EVD surgeon instruct to keep it at 25 mm Hg, last check of ICP was 15. Nurse called you after she open EVD at 25, it was draining and picture of telemetry monitor showed ICP reading 28 and shape of ICP waves (normal shape) and art line waves what to do next :",
   "choices": {
    "A": "Do calibration",
    "B": "Call surgeon to assess and fluid EVD",
@@ -56153,7 +56153,7 @@
  {
   "id": 1962,
   "title": "Master 2017–2026 Q508",
-  "scenario": "High-flux dialysis for vancomycin overdose\n\nNurse gave high dose vancomycin by mistake level came 180. What is the best modality to remove toxicity :",
+  "scenario": "Nurse gave high dose vancomycin by mistake level came 180. What is the best modality to remove toxicity :",
   "choices": {
    "A": "Standard dialysis",
    "B": "Peritoneal dialysis",
@@ -56371,7 +56371,7 @@
  {
   "id": 1970,
   "title": "Master 2017–2026 Q516",
-  "scenario": "Postoperative surgical-site infection\n\nPatient post left thoracotomy had wound issue picture showed infected wound lab showed leukocytosis what to do next:",
+  "scenario": "Patient post left thoracotomy had wound issue picture showed infected wound lab showed leukocytosis what to do next:",
   "choices": {
    "A": "Continue cefazolin for 7 days.",
    "B": "Open wound and culture and start IV antibiotics",
@@ -56427,7 +56427,7 @@
  {
   "id": 1972,
   "title": "Master 2017–2026 Q518",
-  "scenario": "Diarrhea, thrombocytopenia and antibiotic reassessment\n\n8-year-old girl, with diarrhea and fever 38.5, cultures showed no growth. Started on abx empirically. Investigations showed thrombocytopenia:",
+  "scenario": "8-year-old girl, with diarrhea and fever 38.5, cultures showed no growth. Started on abx empirically. Investigations showed thrombocytopenia:",
   "choices": {
    "A": "Discontinue antibiotics",
    "B": "Add azithromycin",
@@ -56483,7 +56483,7 @@
  {
   "id": 1974,
   "title": "Master 2017–2026 Q520",
-  "scenario": "Preoxygenation before urgent intubation\n\nPatient was at a party then he was brought to the hospital with decrease LOC what to do before intubation :",
+  "scenario": "Patient was at a party then he was brought to the hospital with decrease LOC what to do before intubation :",
   "choices": {
    "A": "Cricoid pressure",
    "B": "Pre-oxygenate with 100% FIO2"
@@ -56591,7 +56591,7 @@
  {
   "id": 1978,
   "title": "Master 2017–2026 Q524",
-  "scenario": "Ultrasound probe for IJ cannulation\n\nUltrasound of IJ with line in situ. Whats the frequency of probe used",
+  "scenario": "Ultrasound of IJ with line in situ. Whats the frequency of probe used",
   "choices": {
    "A": "1-3 Hz",
    "B": "3-5",
@@ -56688,7 +56688,7 @@
  {
   "id": 1981,
   "title": "Master 2017–2026 Q527",
-  "scenario": "Apparent breaths during an apnea test\n\nPt intubated and you want do brain death exam. You placed him on CPAP (did not disconnect), while doing apnea test, ventilator sensed breathing. What to do next?",
+  "scenario": "Pt intubated and you want do brain death exam. You placed him on CPAP (did not disconnect), while doing apnea test, ventilator sensed breathing. What to do next?",
   "choices": {
    "A": "Do ancillary test without apnea test",
    "B": "Repeat apnea after 24 hours",
@@ -56764,7 +56764,7 @@
  {
   "id": 1984,
   "title": "Master 2017–2026 Q530",
-  "scenario": "Oliguric AKI after illness\n\nPt with periorbital edema, low UOP, Cr 200 mcmol. For diagnosis :",
+  "scenario": "Pt with periorbital edema, low UOP, Cr 200 mcmol. For diagnosis :",
   "choices": {
    "A": "Complement level",
    "B": "Blood smear",
@@ -56820,7 +56820,7 @@
  {
   "id": 1986,
   "title": "Master 2017–2026 Q532",
-  "scenario": "Pyridoxine-dependent neonatal epilepsy\n\nNeonate with refractory status epilepticus to midazolam and phenytoin with family history of his csf was normal what to start next:",
+  "scenario": "Neonate with refractory status epilepticus to midazolam and phenytoin with family history of his csf was normal what to start next:",
   "choices": {
    "A": "Pyridoxin",
    "B": "Acyclovir",
@@ -56870,7 +56870,7 @@
  {
   "id": 1988,
   "title": "Master 2017–2026 Q534",
-  "scenario": "Low output after Fontan with high LAP\n\nPatient post Fontan procedure, with low cardiac output syndrome, with normal trans pulmonary gradient and high left atrial pressure;",
+  "scenario": "Patient post Fontan procedure, with low cardiac output syndrome, with normal trans pulmonary gradient and high left atrial pressure;",
   "choices": {
    "A": "Cardiac Cath",
    "B": "Volume replacement",
@@ -56949,7 +56949,7 @@
  {
   "id": 1990,
   "title": "Master 2017–2026 Q536",
-  "scenario": "Octreotide adverse effects\n\nPatient with liver cirrhosis, has upper GI bleeding, on multiple medications, octreotide , Abx , started 3 then titrated up due to bleeding , fentanyl 1 mcg/kg/hr initaited , after 1 hr, HR dropped from 100 to 60 what the cause :",
+  "scenario": "Patient with liver cirrhosis, has upper GI bleeding, on multiple medications, octreotide , Abx , started 3 then titrated up due to bleeding , fentanyl 1 mcg/kg/hr initaited , after 1 hr, HR dropped from 100 to 60 what the cause :",
   "choices": {
    "A": "octreotide",
    "B": "Fentanyl",
@@ -56989,7 +56989,7 @@
  {
   "id": 1991,
   "title": "Master 2017–2026 Q537",
-  "scenario": "Dynamic hyperinflation and obstructive shock in status asthma\n\nStatus Asthmaticus on IV Salbutamol, IV MgSO4, IV Aminophylline, CXR SHOWS hyperinflated lungs and small heart. Developed hypotension and tachypnea;",
+  "scenario": "Status Asthmaticus on IV Salbutamol, IV MgSO4, IV Aminophylline, CXR SHOWS hyperinflated lungs and small heart. Developed hypotension and tachypnea;",
   "choices": {
    "A": "Lung over-distension led to decrease venous return"
   },
@@ -57027,7 +57027,7 @@
  {
   "id": 1992,
   "title": "Master 2017–2026 Q538",
-  "scenario": "Alkali ingestion with stridor\n\nAlkali ingestion with severe stridor , what best next management ?",
+  "scenario": "Alkali ingestion with severe stridor , what best next management ?",
   "choices": {
    "A": "Intubate with emergent tracheostomy",
    "B": "Observe",
@@ -57235,7 +57235,7 @@
  {
   "id": 1998,
   "title": "Master 2017–2026 Q544",
-  "scenario": "Primary adrenal crisis\n\npt present with abdominal pain, vomiting, hypotention, hyponatremia, they give ECG with peaked T wave as sigh of hyperkalemia Most likely cause :",
+  "scenario": "pt present with abdominal pain, vomiting, hypotention, hyponatremia, they give ECG with peaked T wave as sigh of hyperkalemia Most likely cause :",
   "choices": {
    "A": "Adrenal insufficiency crisis",
    "B": "Adrenoleukodystropy",
@@ -57302,7 +57302,7 @@
  {
   "id": 2000,
   "title": "Master 2017–2026 Q546",
-  "scenario": "Primary blast lung injury\n\npt admitted post gas explosion to the chest , have chest pain and hypoxia They give Cxr most likely cause:",
+  "scenario": "pt admitted post gas explosion to the chest , have chest pain and hypoxia They give Cxr most likely cause:",
   "choices": {
    "A": "Blast lung injury",
    "B": "ruptured mediastinal mass"
@@ -57344,7 +57344,7 @@
  {
   "id": 2001,
   "title": "Master 2017–2026 Q547",
-  "scenario": "Retropharyngeal abscess versus epiglottitis\n\nPatient present to ER with history of refuse feeding for 1 day, toxic look, febrile, limited neck movement , most likely diagnosis :",
+  "scenario": "Patient present to ER with history of refuse feeding for 1 day, toxic look, febrile, limited neck movement , most likely diagnosis :",
   "choices": {
    "A": "Tracheobronchitis",
    "B": "Epiglottitis",
@@ -57410,7 +57410,7 @@
  {
   "id": 2003,
   "title": "Master 2017–2026 Q549",
-  "scenario": "HFOV-induced overdistension and hypotension\n\nARDS pt with map of 30 , high amplitude develop hypotension not improving with pressers ( they give cxr with hyperinflated lung ) most likely cause of hypotension is:",
+  "scenario": "ARDS pt with map of 30 , high amplitude develop hypotension not improving with pressers ( they give cxr with hyperinflated lung ) most likely cause of hypotension is:",
   "choices": {
    "A": "High MAP"
   },
@@ -57513,7 +57513,7 @@
  {
   "id": 2006,
   "title": "Master 2017–2026 Q552",
-  "scenario": "Trigger sensitivity in pressure support\n\npt on pressure support they give ventilator screen trigger -2",
+  "scenario": "pt on pressure support they give ventilator screen trigger -2",
   "choices": {
    "A": "Call RT to change circuit",
    "B": "Change trigger",
@@ -57648,7 +57648,7 @@
  {
   "id": 2010,
   "title": "Master 2017–2026 Q556",
-  "scenario": "Iron poisoning\n\nPatient presented after ingestion of mother iron pills , with multiple vomiting episodes , CXR showed pills what to do:",
+  "scenario": "Patient presented after ingestion of mother iron pills , with multiple vomiting episodes , CXR showed pills what to do:",
   "choices": {
    "A": "Deferoxamine IV",
    "B": "Whole bowel irrigation",
@@ -57712,7 +57712,7 @@
  {
   "id": 2012,
   "title": "Master 2017–2026 Q558",
-  "scenario": "Junctional ectopic tachycardia with fever\n\nPt post Cardiac surgery Developed tachycardia 190 ECG (lt. looks JET) He is on milrinone ,Epinephrine , dopamine 10mg/kg/hr! Vital: T 39, What is your management:",
+  "scenario": "Pt post Cardiac surgery Developed tachycardia 190 ECG (lt. looks JET) He is on milrinone ,Epinephrine , dopamine 10mg/kg/hr! Vital: T 39, What is your management:",
   "choices": {
    "A": "Bolus of amiodarone",
    "B": "Atrial Pacing",
@@ -57755,7 +57755,7 @@
  {
   "id": 2013,
   "title": "Master 2017–2026 Q559",
-  "scenario": "Airway recovery after vascular ring surgery\n\nNeonate with severe hypoxia intubated post delivery and symptoms improved , Ct-showing ( vascular ring with airway compression ) What do you think for the management",
+  "scenario": "Neonate with severe hypoxia intubated post delivery and symptoms improved , Ct-showing ( vascular ring with airway compression ) What do you think for the management",
   "choices": {
    "A": "Tracheostomy maybe required later",
    "B": "respiratory failure will resolved after OR quickly",
@@ -57836,7 +57836,7 @@
  {
   "id": 2015,
   "title": "Master 2017–2026 Q561",
-  "scenario": "Hyperkalemia during parenteral nutrition\n\npatient known of short bowel syndrome admitted and started on TPN , clinically stable , Labs : Glucose : 5.5 , K:6 , Na : 140 what you will do next :",
+  "scenario": "patient known of short bowel syndrome admitted and started on TPN , clinically stable , Labs : Glucose : 5.5 , K:6 , Na : 140 what you will do next :",
   "choices": {
    "A": "Stop TPN",
    "B": "Start calcium chloride"
@@ -57973,7 +57973,7 @@
  {
   "id": 2019,
   "title": "Master 2017–2026 Q565",
-  "scenario": "Iliac thrombus after femoral central line removal\n\nPatient with iliac thrombosis post removal of Femoral CVL due to no back flow , clinically stable what to do :",
+  "scenario": "Patient with iliac thrombosis post removal of Femoral CVL due to no back flow , clinically stable what to do :",
   "choices": {
    "A": "Systemic anti coagulate with enoxaparin",
    "B": "Systemic anti-coagulate with streptokinase",
@@ -58075,7 +58075,7 @@
  {
   "id": 2022,
   "title": "Master 2017–2026 Q568",
-  "scenario": "Acute Norwood shunt obstruction\n\nA 1-month-old with hypoplastic left heart syndrome status post Norwood stage I procedure is brought to the emergency department by the parents. Medical history includes 2 days of poor oral intake and irritability. Examination in the emergenc department reveals mottled skin, cyanosis, and moderate respiratory distress. Temperature is 38.6°C (101.4°F), HR is 170/min, RR is 80/min, BP is 55/35 mm Hg, and oxygen saturation is 57%. An arterial blood gas study reveals pH of 7.33, PaCO2 of 68 mm Hg, PaO2 of 24 mm Hg, and base excess of –2 mEq/L. After he is given a 10-mL/kg bolus of 0.9% normal saline and intubated, his condition still does not improve. You are called from this community emergency department. Which of the following is the most appropriate advice?",
+  "scenario": "A 1-month-old with hypoplastic left heart syndrome status post Norwood stage I procedure is brought to the emergency department by the parents. Medical history includes 2 days of poor oral intake and irritability. Examination in the emergenc department reveals mottled skin, cyanosis, and moderate respiratory distress. Temperature is 38.6°C (101.4°F), HR is 170/min, RR is 80/min, BP is 55/35 mm Hg, and oxygen saturation is 57%. An arterial blood gas study reveals pH of 7.33, PaCO2 of 68 mm Hg, PaO2 of 24 mm Hg, and base excess of –2 mEq/L. After he is given a 10-mL/kg bolus of 0.9% normal saline and intubated, his condition still does not improve. You are called from this community emergency department. Which of the following is the most appropriate advice?",
   "choices": {
    "A": "Administer a 100-U/kg bolus of heparin.",
    "B": "Give cefotaxime.",
@@ -58147,7 +58147,7 @@
  {
   "id": 2024,
   "title": "Master 2017–2026 Q570",
-  "scenario": "Potassium replacement during DKA\n\npatient with severe DKA on insulin 0.05 , improving acidosis , passing urine 1.5 ml/kg/hr , K:4 , Glucose 18 what to do:",
+  "scenario": "patient with severe DKA on insulin 0.05 , improving acidosis , passing urine 1.5 ml/kg/hr , K:4 , Glucose 18 what to do:",
   "choices": {
    "A": "Add dextrose to fluid",
    "B": "Add potassium to fluid",
@@ -58287,7 +58287,7 @@
  {
   "id": 2028,
   "title": "Master 2017–2026 Q574",
-  "scenario": "Streptococcal illness and the missing renal context\n\nPatient with respiratory distress , cultures : Streptococcus A , what is the complication you will afraid of:",
+  "scenario": "Patient with respiratory distress , cultures : Streptococcus A , what is the complication you will afraid of:",
   "choices": {
    "A": "Hypertension",
    "B": "Pericardial effusion",
@@ -58355,7 +58355,7 @@
  {
   "id": 2030,
   "title": "Master 2017–2026 Q576",
-  "scenario": "Baclofen-associated postoperative depression\n\nCP patient presented with worsening spasticity, given diazepam and increase dose with no improvement , baclofen added intrathecally 6 hourly , patient started to have hypotension and lethargy , what to do :",
+  "scenario": "CP patient presented with worsening spasticity, given diazepam and increase dose with no improvement , baclofen added intrathecally 6 hourly , patient started to have hypotension and lethargy , what to do :",
   "choices": {
    "A": "Iv fluminazol",
    "B": "Stop baclofen",
@@ -58531,7 +58531,7 @@
  {
   "id": 2037,
   "title": "Master 2017–2026 Q583",
-  "scenario": "Glucose infusion rate calculation\n\nCalculation of GIR",
+  "scenario": "Calculation of GIR",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Formula question",
@@ -59116,7 +59116,7 @@
  {
   "id": 2057,
   "title": "Master 2017–2026 Q603",
-  "scenario": "Antibiotics for neonatal meningitis\n\n12days old with meningitis gram stain ( blue diplococci ) what antibiotic :",
+  "scenario": "12days old with meningitis gram stain ( blue diplococci ) what antibiotic :",
   "choices": {
    "A": "ampicillin",
    "B": "vancomycin",
@@ -59500,7 +59500,7 @@
  {
   "id": 2069,
   "title": "Master 2017–2026 Q615",
-  "scenario": "Anticholinergic tricyclic antidepressant toxidrome\n\nChild with his grandmother found playing with tricyclic antidepressant presented with decrease of LOC and dry skin, expected eye finding ?",
+  "scenario": "Child with his grandmother found playing with tricyclic antidepressant presented with decrease of LOC and dry skin, expected eye finding ?",
   "choices": {
    "A": "miosis",
    "B": "mydriasis",
@@ -59644,7 +59644,7 @@
  {
   "id": 2073,
   "title": "Master 2017–2026 Q619",
-  "scenario": "Dynamic extrathoracic airway collapse\n\n18 months presented with hypoxia after notice playing with the toys, ( picture of laryngoscope showing collapse airway during inspiration) what is correct:",
+  "scenario": "18 months presented with hypoxia after notice playing with the toys, ( picture of laryngoscope showing collapse airway during inspiration) what is correct:",
   "choices": {
    "A": "extrathoracic obstruction",
    "B": "intrathoracic obstruction",
@@ -59683,7 +59683,7 @@
  {
   "id": 2074,
   "title": "Master 2017–2026 Q620",
-  "scenario": "Complicated community-acquired pneumonia\n\nPatient Presented with CAP CXR showed consolidation with effusion what Abx choice:",
+  "scenario": "Patient Presented with CAP CXR showed consolidation with effusion what Abx choice:",
   "choices": {
    "A": "ceftriaxone & vancomycin",
    "B": "Gentamycin",
@@ -60432,7 +60432,7 @@
  {
   "id": 2101,
   "title": "Master 2017–2026 Q647",
-  "scenario": "Hyperleukocytosis and leukostasis\n\nPatient with PIC of AML WBC 220 and in distress next step :",
+  "scenario": "Patient with PIC of AML WBC 220 and in distress next step :",
   "choices": {
    "A": "Plasma exchange",
    "B": "Leukoreduction",
@@ -60942,7 +60942,7 @@
  {
   "id": 2119,
   "title": "Master 2017–2026 Q665",
-  "scenario": "FiO₂ from Abha to Jeddah\n\nA 4-week-old neonate with acute respiratory failure on mechanical ventilation with FiO2 of 0.80 is being transported from Abha where the barometric pressure is 500 mmHg to Jeddah where the barometric pressure is 747 mmHg. The PaO2 on the blood gas and the SpO2 have been reported to be satisfactory. What would be the appropriate FiO2 in order to maintain the same PaO2 and SpO2 after the baby arrives at the new location if the PaCO2 is 40?",
+  "scenario": "A 4-week-old neonate with acute respiratory failure on mechanical ventilation with FiO2 of 0.80 is being transported from Abha where the barometric pressure is 500 mmHg to Jeddah where the barometric pressure is 747 mmHg. The PaO2 on the blood gas and the SpO2 have been reported to be satisfactory. What would be the appropriate FiO2 in order to maintain the same PaO2 and SpO2 after the baby arrives at the new location if the PaCO2 is 40?",
   "choices": {
    "A": "0.27",
    "B": "0.37",
@@ -61117,7 +61117,7 @@
  {
   "id": 2124,
   "title": "Master 2017–2026 Q670",
-  "scenario": "Pericardial effusion with tamponade physiology\n\n13 years came with vomitingg , abdominal pain Dyspnea , Echo shows anterior moderate to severe pericardial effusion , blood pressure 95/60 , HR 144 , what is next step of management ?",
+  "scenario": "13 years came with vomitingg , abdominal pain Dyspnea , Echo shows anterior moderate to severe pericardial effusion , blood pressure 95/60 , HR 144 , what is next step of management ?",
   "choices": {
    "A": "Colchicine",
    "B": "Lasix",
@@ -61423,7 +61423,7 @@
  {
   "id": 2133,
   "title": "Master 2017–2026 Q679",
-  "scenario": "Renal graft dysfunction: diagnosis\n\n12-year-old, 7 months post renal transplant: tenderness over graft, ↑Cr, ↑BP; UA protein. Next best to diagnose underlying cause?",
+  "scenario": "12-year-old, 7 months post renal transplant: tenderness over graft, ↑Cr, ↑BP; UA protein. Next best to diagnose underlying cause?",
   "choices": {
    "A": "Renal biopsy",
    "B": "Doppler",
@@ -61462,7 +61462,7 @@
  {
   "id": 2134,
   "title": "Master 2017–2026 Q680",
-  "scenario": "CRRT circuit clotting\n\ncase of septic shock with multiorgan failure on CRRT due AKI The dialysis circuit get clots within few hours despitee proper flow rates. How to prevent further circuit clotting?",
+  "scenario": "case of septic shock with multiorgan failure on CRRT due AKI The dialysis circuit get clots within few hours despitee proper flow rates. How to prevent further circuit clotting?",
   "choices": {
    "A": "Increase blood flow rate",
    "B": "Initiate citrate anticoagulation",
@@ -61529,7 +61529,7 @@
  {
   "id": 2136,
   "title": "Master 2017–2026 Q682",
-  "scenario": "Look-alike drug error\n\na medication error occurred when a nurse administered the wrong drug because two drugs had very similar appearance and labeling. best action to prevent recurrence?",
+  "scenario": "a medication error occurred when a nurse administered the wrong drug because two drugs had very similar appearance and labeling. best action to prevent recurrence?",
   "choices": {
    "A": "Label high-alert medications with tall-man",
    "B": "Increase staff supervision"
@@ -61598,7 +61598,7 @@
  {
   "id": 2138,
   "title": "Master 2017–2026 Q684",
-  "scenario": "Desaturation after subclavian line\n\nchild after CVL in right subclavian vein sudden dyspnea ,tachycardia and cyanosis, o2 decrease to 82 despite 100 % fio2 what is the next immediate step?",
+  "scenario": "child after CVL in right subclavian vein sudden dyspnea ,tachycardia and cyanosis, o2 decrease to 82 despite 100 % fio2 what is the next immediate step?",
   "choices": {
    "A": "Chest xray to confirm position",
    "B": "Needle decompression in right side"
@@ -61636,7 +61636,7 @@
  {
   "id": 2139,
   "title": "Master 2017–2026 Q685",
-  "scenario": "Dopamine with tachycardia and hypertension\n\nchild with septic shock started on dopamine 10 mcg/kg/min. Then after that had tachycardia and hypertension , perfusion ok next step in management?",
+  "scenario": "child with septic shock started on dopamine 10 mcg/kg/min. Then after that had tachycardia and hypertension , perfusion ok next step in management?",
   "choices": {
    "A": "Increase dopamine dose to improve cardiac output",
    "B": "Stop dopamine immediately",
@@ -61808,7 +61808,7 @@
  {
   "id": 2144,
   "title": "Master 2017–2026 Q690",
-  "scenario": "Intubated TBI — first measures\n\n6-year-old fell down the stairs, intubated for low GCS; HR 70, BP 125, pupils 3 mm, airway maintained — next step?",
+  "scenario": "6-year-old fell down the stairs, intubated for low GCS; HR 70, BP 125, pupils 3 mm, airway maintained — next step?",
   "choices": {
    "A": "High-dose 3% NaCl",
    "B": "Induced hypothermia",
@@ -61847,7 +61847,7 @@
  {
   "id": 2145,
   "title": "Master 2017–2026 Q691",
-  "scenario": "Fever after liver transplant\n\n5-year-old, 10 days post liver transplant: fever, abdominal tenderness, ↑AST/ALT, ↑bilirubin; no biliary obstruction, patent on Doppler. Most likely?",
+  "scenario": "5-year-old, 10 days post liver transplant: fever, abdominal tenderness, ↑AST/ALT, ↑bilirubin; no biliary obstruction, patent on Doppler. Most likely?",
   "choices": {
    "A": "Acute rejection",
    "B": "Biliary leak",
@@ -61886,7 +61886,7 @@
  {
   "id": 2146,
   "title": "Master 2017–2026 Q692",
-  "scenario": "Antibiotics for empyema\n\nChild with pleural effusion and empyema — best antibiotics?",
+  "scenario": "Child with pleural effusion and empyema — best antibiotics?",
   "choices": {
    "A": "Vancomycin, ceftazidime and metronidazole"
   },
@@ -61954,7 +61954,7 @@
  {
   "id": 2148,
   "title": "Master 2017–2026 Q694",
-  "scenario": "DKA with K⁺ 2.7\n\nchild presents with severe DKA , vitally stable, lab shows low K 2.7 , you are plan to start insulin infusion, next step in management?",
+  "scenario": "child presents with severe DKA , vitally stable, lab shows low K 2.7 , you are plan to start insulin infusion, next step in management?",
   "choices": {
    "A": "Start insulin immediately at 0.1 U/kg/hr",
    "B": "Give 20 mL/kg NS bolus then start insulin",
@@ -61992,7 +61992,7 @@
  {
   "id": 2149,
   "title": "Master 2017–2026 Q695",
-  "scenario": "Hypoglycemic seizure\n\nChild came with convulsion. RBS was 2, mottled, delayed CRT 4 sec, received loading dose of phenytoin but not improvement. ABC stable , next immediate management step?",
+  "scenario": "Child came with convulsion. RBS was 2, mottled, delayed CRT 4 sec, received loading dose of phenytoin but not improvement. ABC stable , next immediate management step?",
   "choices": {
    "A": "dextrose D5% 5 mL/kg",
    "B": "dextrose 10% 2 mL/kg bolus",
@@ -62032,7 +62032,7 @@
  {
   "id": 2150,
   "title": "Master 2017–2026 Q696",
-  "scenario": "Meningococcal shock\n\nchild with meningococcemia, hypotension, cold extremities and generalized purpura. Best next step?",
+  "scenario": "child with meningococcemia, hypotension, cold extremities and generalized purpura. Best next step?",
   "choices": {
    "A": "Large fluids",
    "B": "Steroids",
@@ -62070,7 +62070,7 @@
  {
   "id": 2151,
   "title": "Master 2017–2026 Q697",
-  "scenario": "Febrile neutropenia with shock\n\npost SCT for acute leukemia, presents with high fever hypotensive and tachycardia , severe neutropenia ANC 150 , given bolus fluides still hypotensive , what is best emprical abx?",
+  "scenario": "post SCT for acute leukemia, presents with high fever hypotensive and tachycardia , severe neutropenia ANC 150 , given bolus fluides still hypotensive , what is best emprical abx?",
   "choices": {
    "A": "Ceftriaxone",
    "B": "Piperacillin–tazobactam + vancomycin",
@@ -62204,7 +62204,7 @@
  {
   "id": 2155,
   "title": "Master 2017–2026 Q701",
-  "scenario": "Low output after VSD repair\n\n6-month-old post VSD repair: ↓UOP, ↑lactate. Next step?",
+  "scenario": "6-month-old post VSD repair: ↓UOP, ↑lactate. Next step?",
   "choices": {
    "A": "Hold sedation",
    "B": "Start milrinone",
@@ -62243,7 +62243,7 @@
  {
   "id": 2156,
   "title": "Master 2017–2026 Q702",
-  "scenario": "Cold septic shock — first vasoactive\n\ncase of pneumonia with septic shock capillary refill time 4 sec , hypotensive and tachycardic . first-line vasoactive agent?",
+  "scenario": "case of pneumonia with septic shock capillary refill time 4 sec , hypotensive and tachycardic . first-line vasoactive agent?",
   "choices": {
    "A": "Norepinephrine",
    "B": "Epinephrine",
@@ -62282,7 +62282,7 @@
  {
   "id": 2157,
   "title": "Master 2017–2026 Q703",
-  "scenario": "Myasthenic crisis\n\ncase of myasthenia gravis patient had viral illness before then came with severe distress and cyanosis next step?",
+  "scenario": "case of myasthenia gravis patient had viral illness before then came with severe distress and cyanosis next step?",
   "choices": {
    "A": "Increase pyridostigmine",
    "B": "Intubate and start IVIG"
@@ -62319,7 +62319,7 @@
  {
   "id": 2158,
   "title": "Master 2017–2026 Q704",
-  "scenario": "Shunt failure with Cushing signs\n\nchild had hydrocephalus on VP shunt inserted since 1 year presents with pic of high ICP vomitingg and bradycardia with papilledema. Next step?",
+  "scenario": "child had hydrocephalus on VP shunt inserted since 1 year presents with pic of high ICP vomitingg and bradycardia with papilledema. Next step?",
   "choices": {
    "A": "Lumbar puncture",
    "B": "RSI, Hyperventilate, IV Mannitol and do brain CT",
@@ -62530,7 +62530,7 @@
  {
   "id": 2164,
   "title": "Master 2017–2026 Q710",
-  "scenario": "Cerebral edema in DKA\n\n10-year-old in DKA, drowsy after 1st hour: involuntary incontinence, GCS 9, no focal deficits, BP 99/64, HR 105. Most appropriate?",
+  "scenario": "10-year-old in DKA, drowsy after 1st hour: involuntary incontinence, GCS 9, no focal deficits, BP 99/64, HR 105. Most appropriate?",
   "choices": {
    "A": "Intubation",
    "B": "IV mannitol",
@@ -62633,7 +62633,7 @@
  {
   "id": 2167,
   "title": "Master 2017–2026 Q713",
-  "scenario": "Low SvO₂ in septic shock\n\n6-year-old in septic shock after abdominal surgery: ↓BP, ↑HR despite fluids + inotropes; mixed venous saturation 55%. Best next step?",
+  "scenario": "6-year-old in septic shock after abdominal surgery: ↓BP, ↑HR despite fluids + inotropes; mixed venous saturation 55%. Best next step?",
   "choices": {
    "A": "Blood ≥ 10 g",
    "B": "Additional bolus 20 ml/kg",
@@ -62762,7 +62762,7 @@
  {
   "id": 2171,
   "title": "Master 2017–2026 Q717",
-  "scenario": "Duct-dependent systemic circulation\n\n3 days old with cyanosis, tachypnea weak femoral pulse started on PGE, 9 hrs developed , on 4 l/min NC High lactate and labored breathing: Blood gas showed Co2 from 40>> 20 , CT brain constricted ventricles:",
+  "scenario": "3 days old with cyanosis, tachypnea weak femoral pulse started on PGE, 9 hrs developed , on 4 l/min NC High lactate and labored breathing: Blood gas showed Co2 from 40>> 20 , CT brain constricted ventricles:",
   "choices": {
    "A": "Proceed with intubation",
    "B": "Stop PGE",
