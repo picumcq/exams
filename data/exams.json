@@ -30129,9 +30129,9 @@
    "C": "Daily granulocyte transfusion until neutrophils rise",
    "D": "Extend to 4 weeks"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Resend cultures",
-  "explanation": "Re-evaluate for occult infection: repeat cultures, CT chest/sinuses/abdomen, fungal biomarkers, and review lines",
+  "correctAnswer": "C",
+  "correctAnswerText": "Daily granulocyte transfusion until neutrophils rise",
+  "explanation": "In prolonged post-transplant febrile neutropenia, fever persists because there are no neutrophils to clear infection, even when antibiotics, antifungal, and antiviral cover is already maximal and cultures remain negative. The missing element is the neutrophils themselves: daily granulocyte transfusion supplies functional neutrophils as a bridge until engraftment and count recovery. Repeating cultures has already been done without yield, contamination does not explain persistent fever in a neutropenic patient, and simply extending the same antibiotics adds toxicity without addressing the absent immune defense.\n\nKey point: When febrile neutropenia persists despite full antimicrobial coverage, support the missing effector cells — granulocyte transfusion until neutrophil recovery.",
   "references": [
    "IDSA febrile neutropenia guideline 2010; Lehrnbecher pediatric febrile neutropenia guideline 2023"
   ],
@@ -52162,9 +52162,9 @@
    "C": "Daily granulocyte transfusion until neutrophils rise",
    "D": "Extend to 4 weeks"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Resend cultures",
-  "explanation": "Exam answer: A. Resend cultures\n\nRe-evaluate for occult infection: repeat cultures, CT chest/sinuses/abdomen, fungal biomarkers, and review lines\n\nKey point: Prolonged febrile neutropenia with negative cultures is most often invasive fungal infection or a non-infectious cause; granulocyte transfusions are not routine.",
+  "correctAnswer": "C",
+  "correctAnswerText": "Daily granulocyte transfusion until neutrophils rise",
+  "explanation": "In prolonged post-transplant febrile neutropenia, fever persists because there are no neutrophils to clear infection, even when antibiotics, antifungal, and antiviral cover is already maximal and cultures remain negative. The missing element is the neutrophils themselves: daily granulocyte transfusion supplies functional neutrophils as a bridge until engraftment and count recovery. Repeating cultures has already been done without yield, contamination does not explain persistent fever in a neutropenic patient, and simply extending the same antibiotics adds toxicity without addressing the absent immune defense.\n\nKey point: When febrile neutropenia persists despite full antimicrobial coverage, support the missing effector cells — granulocyte transfusion until neutrophil recovery.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 1897  ·  IDSA febrile neutropenia guideline 2010; Lehrnbecher pediatric febrile neutropenia guideline 2023"
   ],
