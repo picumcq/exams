@@ -52,7 +52,11 @@ const asset = (src: string) => src.replace(/^\/?PICUMCQBANK\//, "").replace(/^\/
 const pct = (n: number, d: number) => (d ? Math.round((n / d) * 100) : 0);
 
 function loadSessions(): Session[] {
-  try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; }
+  try {
+    const list = JSON.parse(localStorage.getItem(KEY) || "[]") as Session[];
+    // Legacy cleanup: search used to create flagged pseudo-sessions; they are not real sessions.
+    return Array.isArray(list) ? list.filter((s) => !s.fromSearch) : [];
+  } catch { return []; }
 }
 
 /* ---------- source identity: gradient + icon per source ---------- */
@@ -125,6 +129,7 @@ export default function App() {
   const [dataLoaded, setDataLoaded] = useState(questionsIsLoaded());
   useEffect(() => { loadAllQuestions().then(() => { byIdCache = null; searchCache = null; setDataLoaded(true); }); }, []);
   const [activeId, setActiveId] = useState<string | null>(null);
+  const [searchView, setSearchView] = useState<Session | null>(null);
   const [setup, setSetup] = useState<ExamGroup | null>(null);
   const [query, setQuery] = useState("");
   const [installOpen, setInstallOpen] = useState(false);
@@ -164,26 +169,27 @@ export default function App() {
     setSessions((prev) => [s, ...prev]); setActiveId(s.id); setSetup(null);
   };
   const patch = (id: string, p: Partial<Session>) =>
-    setSessions((prev) => prev.map((s) => {
-      if (s.id !== id) return s;
-      const next: Session = { ...s, ...p, updatedAt: new Date().toISOString() };
-      if (p.progress && Object.keys(p.progress).length) delete next.fromSearch;
-      return next;
-    }));
+    setSessions((prev) => prev.map((s) => (s.id === id ? { ...s, ...p, updatedAt: new Date().toISOString() } : s)));
+  const patchSearchView = (p: Partial<Session>) =>
+    setSearchView((prev) => (prev ? { ...prev, ...p } : prev));
   const openSearchResult = (group: ExamGroup, questionId: number) => {
     const qs = getAllQuestions().filter(group.match);
     const idx = Math.max(qs.findIndex((q) => q.id === questionId), 0);
+    // Search is look-up only: a transient in-memory viewer, never a session.
+    // It is not added to the sessions store, so it never appears in the session
+    // list, the Continue card, or any session-derived counts.
     const s: Session = {
-      id: `s-${Date.now()}`, examId: group.id, examLabel: group.label, subCat: "all", mode: "study", random: false,
+      id: "search-view", examId: group.id, examLabel: group.label, subCat: "all", mode: "study", random: false,
       questionIds: qs.map((q) => q.id), currentIndex: idx, progress: {}, marked: [],
-      status: "active", updatedAt: new Date().toISOString(), fromSearch: true,
+      status: "active", updatedAt: new Date().toISOString(),
     };
-    setSessions((prev) => [s, ...prev]); setSearchOpen(false); setActiveId(s.id);
+    setSearchOpen(false); setSearchView(s);
   };
 
   if (statsOpen) return <StatsView close={() => setStatsOpen(false)} />;
   if (!dataLoaded)
     return <div className="app"><main className="screen"><div className="empty">Loading exams…</div></main></div>;
+  if (searchView) return <Quiz session={searchView} patch={patchSearchView} close={() => setSearchView(null)} />;
   if (active) return <Quiz session={active} patch={(p) => patch(active.id, p)} close={() => setActiveId(null)} />;
 
   const sections = [...new Set(examGroups.map((g) => g.section))];
@@ -194,7 +200,7 @@ export default function App() {
     .map((id) => examGroups.find((x) => x.id === id)!).filter(Boolean);
   const continueSessions = [...sessions].filter((s) => s.status === "active")
     .sort((a, b) => (b.updatedAt || "").localeCompare(a.updatedAt || ""));
-  const lastSession = continueSessions.find((s) => !s.fromSearch) || continueSessions[0] || null;
+  const lastSession = continueSessions[0] || null;
   const lastDone = lastSession ? answeredCount(lastSession.progress) : 0;
   const lastTotal = lastSession ? lastSession.questionIds.length : 0;
   const lastPos = lastSession ? Math.min(lastSession.currentIndex + 1, Math.max(lastTotal, 1)) : 0;
