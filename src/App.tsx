@@ -134,6 +134,12 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [installOpen, setInstallOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  // Search UI state lives here (not inside GlobalSearch) so it survives the
+  // search screen unmounting while a result is open in the transient viewer:
+  // Back from a search result returns to the same query, results and scroll.
+  const [searchState, setSearchState] = useState<SearchState>({ input: "", filter: "all", limit: 100, scroll: 0 });
+  const patchSearchState = (p: Partial<SearchState>) =>
+    setSearchState((prev) => ({ ...prev, ...p }));
   const appearance = useAppearance("picu_exams");
   useEffect(() => { localStorage.setItem(KEY, JSON.stringify(sessions)); }, [sessions]);
   useEffect(() => {
@@ -189,7 +195,7 @@ export default function App() {
   if (statsOpen) return <StatsView close={() => setStatsOpen(false)} />;
   if (!dataLoaded)
     return <div className="app"><main className="screen"><div className="empty">Loading exams…</div></main></div>;
-  if (searchView) return <Quiz session={searchView} patch={patchSearchView} close={() => setSearchView(null)} />;
+  if (searchView) return <Quiz session={searchView} patch={patchSearchView} close={() => { setSearchView(null); setSearchOpen(true); }} />;
   if (active) return <Quiz session={active} patch={(p) => patch(active.id, p)} close={() => setActiveId(null)} />;
 
   const sections = [...new Set(examGroups.map((g) => g.section))];
@@ -371,7 +377,7 @@ export default function App() {
       </main>
 
       {statsOpen && <StatsView close={() => setStatsOpen(false)} />}
-      {searchOpen && <GlobalSearch close={() => setSearchOpen(false)} open={openSearchResult} />}
+      {searchOpen && <GlobalSearch close={() => setSearchOpen(false)} open={openSearchResult} state={searchState} onState={patchSearchState} />}
 
       <nav className="tabbar" aria-label="Main">
         <span className="tab-pill" style={{ transform: `translateX(${tabIndex * 100}%)` }} />
@@ -464,12 +470,30 @@ function snippetFor(q: Question, terms: string[]) {
   return (fields[0] || "").replace(/\s+/g, " ").slice(0, 180);
 }
 
-function GlobalSearch({ close, open }: { close: () => void; open: (g: ExamGroup, id: number) => void }) {
-  const [input, setInput] = useState("");
-  const [term, setTerm] = useState("");
-  const [filter, setFilter] = useState("all");
+type SearchState = { input: string; filter: string; limit: number; scroll: number };
+
+function GlobalSearch({ close, open, state, onState }: { close: () => void; open: (g: ExamGroup, id: number) => void; state: SearchState; onState: (p: Partial<SearchState>) => void }) {
+  const input = state.input;
+  const setInput = (v: string) => onState({ input: v });
+  const filter = state.filter;
+  const setFilter = (v: string) => onState({ filter: v });
+  const limit = state.limit;
+  const setLimit = (v: number | ((n: number) => number)) =>
+    onState({ limit: typeof v === "function" ? (v as (n: number) => number)(state.limit) : v });
+  const [term, setTerm] = useState(() => state.input.trim().toLowerCase());
   const inputRef = useRef<HTMLInputElement>(null);
-  useEffect(() => { inputRef.current?.focus(); }, []);
+  const screenRef = useRef<HTMLDivElement>(null);
+  useEffect(() => { if (!state.input) inputRef.current?.focus(); }, []);
+  // Restore the results scroll position when returning from an opened result.
+  useEffect(() => {
+    if (state.scroll <= 0) return;
+    const el = screenRef.current;
+    if (!el) return;
+    const raf = requestAnimationFrame(() => { el.scrollTop = state.scroll; });
+    const t = setTimeout(() => { el.scrollTop = state.scroll; }, 180);
+    return () => { cancelAnimationFrame(raf); clearTimeout(t); };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   useEffect(() => {
     const t = setTimeout(() => setTerm(input.trim().toLowerCase()), 150);
     return () => clearTimeout(t);
@@ -519,12 +543,16 @@ function GlobalSearch({ close, open }: { close: () => void; open: (g: ExamGroup,
     return out.sort((a, b) => rank(a) - rank(b));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [term, filter]);
-  const [limit, setLimit] = useState(100);
-  useEffect(() => { setLimit(100); }, [term, filter]);
+  const prevTermFilter = useRef(`${term}|${filter}`);
+  useEffect(() => {
+    const k = `${term}|${filter}`;
+    if (prevTermFilter.current !== k) { prevTermFilter.current = k; setLimit(100); }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [term, filter]);
   const shown = results.slice(0, limit);
 
   return (
-    <div className="search-screen">
+    <div className="search-screen" ref={screenRef}>
       <div className="aurora" aria-hidden><i className="blob b1" /><i className="blob b2" /><i className="blob b3" /></div>
       <div className="search-inner">
         <header className="search-head">
@@ -567,7 +595,7 @@ function GlobalSearch({ close, open }: { close: () => void; open: (g: ExamGroup,
               {shown.map(({ q, home }) => {
                 const m = sourceMeta(home!.group.id);
                 return (
-                  <button key={q.id} className="search-result glass" onClick={() => open(home!.group, q.id)}>
+                  <button key={q.id} className="search-result glass" onClick={() => { onState({ scroll: screenRef.current?.scrollTop ?? 0 }); open(home!.group, q.id); }}>
                     <span className="row-icon" style={{ background: m.grad }}><m.Icon size={17} /></span>
                     <span className="search-result-main">
                       <span className="search-result-meta">{home!.group.label} · Question {home!.num}</span>
