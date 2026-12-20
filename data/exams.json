@@ -30157,9 +30157,9 @@
    "A": "Affected by sample size",
    "B": "Affected by population representation"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Affected by population representation",
-  "explanation": "Exam answer: B. Affected by population representation",
+  "correctAnswer": "A",
+  "correctAnswerText": "Affected by sample size",
+  "explanation": "Population representation is about external validity — how well the study sample represents the wider population determines whether results can be generalized. Internal validity is about whether the study's own result is true and free of error within the study itself, and it is affected by sample size: a larger sample reduces random error and chance findings, strengthening internal validity, while a small sample leaves the result vulnerable to chance.\n\nKey point: Representation → external validity (generalizability). Sample size → internal validity (precision, less random error).",
   "references": [
    "Gordis Epidemiology, 6e"
   ],
@@ -52193,9 +52193,9 @@
    "A": "Affected by sample size",
    "B": "Affected by population representation"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Affected by population representation",
-  "explanation": "Exam answer: B. Affected by population representation\n\nKey point: Sample size affects precision (random error), not validity.",
+  "correctAnswer": "A",
+  "correctAnswerText": "Affected by sample size",
+  "explanation": "Population representation is about external validity — how well the study sample represents the wider population determines whether results can be generalized. Internal validity is about whether the study's own result is true and free of error within the study itself, and it is affected by sample size: a larger sample reduces random error and chance findings, strengthening internal validity, while a small sample leaves the result vulnerable to chance.\n\nKey point: Representation → external validity (generalizability). Sample size → internal validity (precision, less random error).",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 154  ·  Gordis Epidemiology, 6e\n“Validity: Internal validity refers to results that are real and not due to bias, chance, or confounding.”"
   ],
