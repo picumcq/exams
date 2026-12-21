@@ -641,7 +641,7 @@ function SessionRow({ s, onOpen, onDelete }: { s: Session; onOpen: () => void; o
         </span>
         <span className="row-main">
           <strong>{s.examLabel}</strong>
-          <small>{s.mode === "study" ? "Practice" : "Test"} · {done}/{s.questionIds.length} answered{revealedN ? ` · ${revealedN} revealed` : ""}{s.status === "completed" ? " · Completed" : ""}</small>
+          <small>{s.mode === "study" ? "Practice" : "Test"} · {done}/{s.questionIds.length} answered{revealedN ? ` · ${revealedN} revealed` : ""}{s.status === "completed" ? " · Completed · tap to review" : ""}</small>
           <span className="mini-bar"><i style={{ width: `${pct(done, s.questionIds.length)}%` }} /></span>
         </span>
         <ChevronRight size={17} className="chev" />
@@ -758,6 +758,9 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
   const [selected, setSelected] = useState<string | null>(null);
   const [revealed, setRevealed] = useState(false);
   const [summary, setSummary] = useState(session.status === "completed");
+  const [review, setReview] = useState<null | "incorrect" | "marked" | "all">(null);
+  const [rPos, setRPos] = useState(0);
+  const [rListOpen, setRListOpen] = useState(false);
   const [showList, setShowList] = useState(false);
   const [listQuery, setListQuery] = useState("");
   const [listFilters, setListFilters] = useState<ListFilter[]>([]);
@@ -790,6 +793,10 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index]);
 
+  useEffect(() => {
+    if (review) window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [rPos, review]);
+
   if (!q) return <div className="app"><main className="screen"><div className="empty">No questions in this session.</div></main></div>;
 
   const done = answeredCount(session.progress);
@@ -821,6 +828,15 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
       return String(i + 1) === listQ || stem.toLowerCase().includes(listQ) || (qq.title || "").toLowerCase().includes(listQ);
     });
 
+  // Review mode: a read-only, filtered view of a completed session. It never
+  // calls patch — the stored session record is read exactly as it was saved.
+  const rItems = review
+    ? questions.map((qq, i) => ({ qq, i })).filter(({ qq }) =>
+        review === "all" ? true
+        : review === "incorrect" ? session.progress[qq.id]?.state === "incorrect"
+        : session.marked.includes(qq.id))
+    : [];
+
   const record = (sel: string, state: AnswerState) =>
     patch({ progress: { ...session.progress, [q.id]: { selected: sel, state } } });
   const submit = () => {
@@ -846,6 +862,14 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
       if (showList || summary || e.metaKey || e.ctrlKey || e.altKey) return;
       const letters = Object.keys(q.choices);
       const k = e.key.toLowerCase();
+      if (review) {
+        if (noteOpen) { if (e.key === "Escape") setNoteOpen(false); return; }
+        if (rListOpen) { if (e.key === "Escape") setRListOpen(false); return; }
+        if (e.key === "ArrowRight") setRPos((p) => Math.min(p + 1, Math.max(rItems.length - 1, 0)));
+        else if (e.key === "ArrowLeft") setRPos((p) => Math.max(p - 1, 0));
+        else if (e.key === "Escape") { setReview(null); setSummary(true); }
+        return;
+      }
       if (!revealed && letters.includes(k.toUpperCase())) setSelected(k.toUpperCase());
       else if (!revealed && /^[1-9]$/.test(k) && letters[+k - 1]) setSelected(letters[+k - 1]);
       else if (e.key === "Enter") { e.preventDefault(); revealed ? next() : submit(); }
@@ -859,7 +883,9 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
 
   if (summary) {
     const wrong = Object.values(session.progress).filter((p) => p.state === "incorrect").length;
+    const flagged = session.marked.filter((id) => session.questionIds.includes(id)).length;
     const score = pct(correct, correct + wrong);
+    const startReview = (f: "incorrect" | "marked" | "all") => { setReview(f); setRPos(0); setRListOpen(false); setSummary(false); };
     return (
       <div className="app">
         <div className="aurora" aria-hidden><i className="blob b1" /><i className="blob b2" /><i className="blob b3" /></div>
@@ -884,11 +910,169 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
               </div>
             ))}
           </div>
-          <button className="primary rise" style={stagger(7)} onClick={() => { patch({ progress: {}, currentIndex: 0, status: "active" }); setSummary(false); setIndex(0); }}>
+          {wrong > 0 && (
+            <button className="secondary glass rise" style={stagger(7)} onClick={() => startReview("incorrect")}>
+              <X size={17} /> Review incorrect · {wrong}
+            </button>
+          )}
+          {flagged > 0 && (
+            <button className="secondary glass rise" style={stagger(8)} onClick={() => startReview("marked")}>
+              <Bookmark size={17} /> Review flagged · {flagged}
+            </button>
+          )}
+          <button className="secondary glass rise" style={stagger(9)} onClick={() => startReview("all")}>
+            <List size={17} /> Review all questions · {questions.length}
+          </button>
+          <button className="primary rise" style={stagger(10)} onClick={() => { patch({ progress: {}, currentIndex: 0, status: "active" }); setSummary(false); setIndex(0); }}>
             <RotateCcw size={17} /> Restart session
           </button>
-          <button className="ghost rise" style={stagger(8)} onClick={close}>Done</button>
+          <button className="ghost rise" style={stagger(11)} onClick={close}>Done</button>
         </main>
+      </div>
+    );
+  }
+
+  if (review) {
+    const exitReview = () => { setReview(null); setRListOpen(false); setNoteOpen(false); setSummary(true); };
+    if (!rItems.length) {
+      return (
+        <div className="app"><main className="screen"><div className="empty">
+          <p>Nothing to review in this category.</p>
+          <button className="primary" onClick={exitReview}>Back to results</button>
+        </div></main></div>
+      );
+    }
+    const pos = Math.min(rPos, rItems.length - 1);
+    const { qq: rq, i: rIndex } = rItems[pos];
+    const rp = session.progress[rq.id];
+    const rSelected = rp?.selected || null;
+    const rWasCorrect = !!rq.correctAnswer && rSelected === rq.correctAnswer;
+    const rFigures: QuestionFigure[] = [
+      ...(rq.visuals?.question || []),
+      ...(rq.images || []).map((src, i) => ({ src, label: `Figure ${i + 1}`, caption: "" })),
+    ];
+    const rExpFigures = rq.visuals?.explanation || [];
+    const rClinical = rq.clinicalData?.length ? rq.clinicalData : (inlineClinicalData as any)[rq.id] || [];
+    const rNoChoices = !Object.keys(rq.choices).length;
+    const rMarked = session.marked.includes(rq.id);
+    const rLabel = review === "incorrect" ? "Incorrect answers" : review === "marked" ? "Flagged questions" : "All questions";
+    const rStateChip = !rp ? "Not answered"
+      : rp.state === "correct" ? "You got it right"
+      : rp.state === "incorrect" ? "You got it wrong"
+      : rp.state === "revealed" ? "Answer revealed" : "No keyed answer";
+    return (
+      <div className="app quiz">
+        <header className="quiz-nav glass-bar">
+          <button className="icon-btn" onClick={exitReview} aria-label="Back to results"><X size={19} /></button>
+          <button className="quiz-title" onClick={() => setRListOpen(true)}>
+            <strong>Review · {rLabel}</strong><small>{pos + 1} of {rItems.length} · {session.examLabel}</small>
+          </button>
+          <button className="icon-btn" onClick={() => setRListOpen(true)} aria-label="Review list"><List size={20} /></button>
+          <span className={`icon-btn ${rMarked ? "marked" : ""}`} aria-label={rMarked ? "Flagged question" : "Not flagged"}>
+            <Bookmark size={19} fill={rMarked ? "currentColor" : "none"} />
+          </span>
+        </header>
+        <div className="progress"><i style={{ width: `${pct(pos + 1, rItems.length)}%` }} /></div>
+
+        <main className="screen quiz-screen">
+          <div key={rq.id} className="q-enter">
+            <div className="q-head"><AppearanceButton prefix="picu_exams" className="aa-in-qhead" />
+              <span className="q-chip">Question {(rq.title.match(/\bQ\s?(\d+)\b/i)?.[1]) || rIndex + 1}</span>
+              <span className="q-chip">{rStateChip}</span>
+            </div>
+            <p className="scenario">{cleanScenario(rq.displayScenario || rq.scenario)}</p>
+            {rClinical.map((b: ClinicalDataBlock, i: number) => <DataTable key={i} block={b} />)}
+            <Figures figures={rFigures} />
+            {rNoChoices && <p className="hint">As recalled — options were not fully recorded for this item.</p>}
+
+            <div className="choices">
+              {Object.entries(rq.choices).map(([letter, text]) => {
+                const isCorrect = rq.correctAnswer === letter;
+                const isWrong = rSelected === letter && !!rq.correctAnswer && rq.correctAnswer !== letter;
+                return (
+                  <button key={letter} disabled
+                    className={`choice glass ${rSelected === letter ? "selected" : ""} ${isCorrect ? "correct" : ""} ${isWrong ? "wrong" : ""} ${!isCorrect && !isWrong ? "dim" : ""}`}>
+                    <span className="letter">{isCorrect ? <Check size={16} strokeWidth={3} /> : isWrong ? <X size={16} strokeWidth={3} /> : letter}</span>
+                    <span className="choice-text">{text}</span>
+                  </button>
+                );
+              })}
+            </div>
+
+            <section className={`explanation glass ${rWasCorrect ? "good" : ""}`}>
+              <div className="exp-head">
+                <span className="exp-badge">{rWasCorrect ? <Check size={18} strokeWidth={3} /> : <Sparkles size={18} />}</span>
+                <h3>{rq.correctAnswerText ? `${rq.correctAnswer ? `Answer ${rq.correctAnswer} — ` : "Exam answer: "}${rq.correctAnswerText}` : "No answer marked in the recall"}</h3>
+              </div>
+              <p className="appeared-in">{rp
+                ? <>Your answer: <strong>{rp.selected || "—"}</strong>{rp.state === "correct" ? " · Correct" : rp.state === "incorrect" ? " · Incorrect" : rp.state === "revealed" ? " · Revealed without answering" : ""}</>
+                : "You didn't answer this question."}</p>
+              {rq.explanation && <p>{rq.explanation}</p>}
+              {(rq.explanationData || []).map((b, i) => <DataTable key={i} block={b} />)}
+              <Figures figures={rExpFigures} />
+              {!!rq.references?.length && <><h4>References</h4><ul>{rq.references.map((r, i) => <li key={i}>{r}</li>)}</ul></>}
+              {!!rq.appearedIn?.length && <p className="appeared-in">Appeared in: {rq.appearedIn.join(" · ")}</p>}
+            </section>
+          </div>
+        </main>
+
+        {!noteOpen && (
+          <button className="note-fab" onClick={() => setNoteOpen(true)}
+            aria-label={hasNote(notes[rq.id + 100000]) ? "Open my note for this question" : "Add a note to this question"}>
+            <StickyNote size={24} />
+            {hasNote(notes[rq.id + 100000]) && <i className="note-fab-dot" />}
+          </button>
+        )}
+        {noteOpen && (
+          <NotePanel
+            key={rq.id}
+            qid={rq.id + 100000}
+            qLabel={`Question ${(rq.title.match(/\bQ\s?(\d+)\b/i)?.[1]) || rIndex + 1}`}
+            initial={notes[rq.id + 100000]}
+            onSave={saveNote}
+            close={() => setNoteOpen(false)}
+          />
+        )}
+
+        <footer className="quiz-footer">
+          <span className="kbd-hint">← → navigate · Esc back to results</span>
+          <button className="icon-btn glass" disabled={pos === 0} onClick={() => setRPos(pos - 1)} aria-label="Previous"><ChevronLeft size={22} /></button>
+          {pos + 1 < rItems.length ? (
+            <button className="primary grow pop" onClick={() => setRPos(pos + 1)}>Next <ChevronRight size={18} /></button>
+          ) : (
+            <button className="primary grow pop" onClick={exitReview}>Back to results</button>
+          )}
+        </footer>
+
+        {rListOpen && (
+          <div className="drawer-backdrop" onClick={() => setRListOpen(false)}>
+            <aside className="q-drawer" onClick={(e) => e.stopPropagation()} aria-label="Review questions">
+              <div className="drawer-head">
+                <div>
+                  <h2>{rLabel}</h2>
+                  <p className="subtitle">{rItems.length} question{rItems.length === 1 ? "" : "s"} · {session.examLabel}</p>
+                </div>
+                <button className="icon-btn" onClick={() => setRListOpen(false)} aria-label="Close list"><X size={19} /></button>
+              </div>
+              <div className="drawer-list">
+                {rItems.map(({ qq, i }, p) => {
+                  const st = session.progress[qq.id]?.state || "";
+                  const stem = (cleanScenario(qq.displayScenario || qq.scenario) || qq.title || "").replace(/\s+/g, " ").trim();
+                  return (
+                    <button key={qq.id} className={`drawer-item ${p === pos ? "current" : ""} ${st}`}
+                      onClick={() => { setRPos(p); setRListOpen(false); }}>
+                      <span className="drawer-num">{i + 1}</span>
+                      <span className="drawer-stem">{stem || qq.title || "Question"}</span>
+                      {hasNote(notes[qq.id + 100000]) && <StickyNote size={15} className="drawer-note" aria-label="Has a note" />}
+                      {session.marked.includes(qq.id) && <Bookmark size={15} fill="currentColor" className="drawer-flag" />}
+                      <i className={`dot ${p === pos ? "current" : st || "todo"}`} />
+                    </button>
+                  );
+                })}
+              </div>
+            </aside>
+          </div>
+        )}
       </div>
     );
   }

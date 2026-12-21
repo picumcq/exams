@@ -318,6 +318,7 @@ a{color:var(--blue);text-decoration:none}
 @keyframes trophyIn{0%{opacity:0;transform:translateY(34px) scale(.7) rotate(-7deg)}100%{opacity:1;transform:none}}
 .summary-ring{display:grid;place-items:center;margin:30px 0 6px}
 .summary .stat-grid{margin-bottom:8px}
+.summary .secondary{width:min(440px,100%);margin:10px auto 0;display:flex;align-items:center;justify-content:center;gap:9px}
 
 @media (max-width:520px){
   .hero h1,.large-title h1{font-size:44px}
