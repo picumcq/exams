@@ -27555,8 +27555,8 @@
   "scenario": "Hypotensive what should you avoid: Epinephrine, milrinone",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Avoid epinephrine, milrinone",
-  "explanation": "Exam answer: Avoid epinephrine, milrinone",
+  "correctAnswerText": "Avoid milrinone",
+  "explanation": "Exam answer: Avoid milrinone\n\nKey point: Milrinone vasodilates (PDE3 inhibition) and worsens hypotension; epinephrine is used to treat hypotension, not avoided.",
   "references": [
    "ISHLT pediatric heart failure guideline 2025; Surviving Sepsis Campaign in children 2026; Fuhrman & Zimmerman, 6e, ch. 28"
   ],
@@ -58610,8 +58610,8 @@
   "scenario": "Hypotensive what should you avoid: Epinephrine, milrinone",
   "choices": {},
   "correctAnswer": null,
-  "correctAnswerText": "Avoid epinephrine, milrinone",
-  "explanation": "Exam answer: Avoid epinephrine, milrinone\n\nKey point: PDE3 inhibition can improve inotropy and lusitropy while reducing afterload. This may be useful when the circulation can tolerate vasodilation.",
+  "correctAnswerText": "Avoid milrinone",
+  "explanation": "Exam answer: Avoid milrinone\n\nKey point: Milrinone (PDE3 inhibition) improves inotropy and lusitropy but vasodilates and reduces afterload — useful only when the circulation can tolerate vasodilation. In a hypotensive patient it drops the blood pressure further, so milrinone is the drug to avoid. Epinephrine is not avoided in hypotension; it is one of the drugs used to treat it. (The recall recorded both names together; only milrinone is the one to avoid.)",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 480  ·  ISHLT pediatric heart failure guideline 2025; Surviving Sepsis Campaign in children 2026; Fuhrman & Zimmerman, 6e, ch. 28\n“However, in patients with hypotension, the improvement in global perfusion produces an increase in urine output. The acute hemodynamic effects of norepinephrine are compared with those of epinephrine and isoproterenol in Fig. 31.9.”"
   ],
