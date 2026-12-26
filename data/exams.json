@@ -16551,15 +16551,17 @@
   "id": 636,
   "title": "PICU Final 2026 Q89",
   "scenario": "Case of mastoditis with CT imaging , High fever what to do :",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": null,
-  "explanation": "A. Surgical drainage and antibiotics",
+  "choices": {
+   "A": "Surgical drainage and antibiotics"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Surgical drainage and antibiotics",
+  "explanation": "Exam answer: A. Surgical drainage and antibiotics\n\nKey point: Give IV antibiotics and obtain urgent ENT review.",
   "references": [
    "PREP ICU 2024, PDF p. 97."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2026",
   "category": "PICU Final 2026"
  },
@@ -64197,12 +64199,12 @@
  {
   "id": 2224,
   "title": "Master 2017–2026 Q770",
-  "scenario": "Case of mastoditis with CT imaging , High fever what to do :\nA.surgical drain & Abx",
+  "scenario": "Case of mastoditis with CT imaging, High fever what to do:",
   "choices": {
-   "A": "Aspiration and antibiotics"
+   "A": "Surgical drainage and antibiotics"
   },
-  "correctAnswer": null,
-  "correctAnswerText": null,
+  "correctAnswer": "A",
+  "correctAnswerText": "Surgical drainage and antibiotics",
   "explanation": "A. Surgical drainage and antibiotics\n\nKey point: Give IV antibiotics and obtain urgent ENT review.",
   "references": [
    "PREP ICU 2024, PDF p. 97."
