@@ -15412,9 +15412,9 @@
    "B": "Whole bowel irrigation",
    "C": "Activated charcoal"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Deferoxamine IV",
-  "explanation": null,
+  "correctAnswer": "B",
+  "correctAnswerText": "Whole bowel irrigation",
+  "explanation": "Exam answer: B. Whole bowel irrigation\n\nKey point: Tablets are still visible in the GI tract and there is no shock or systemic toxicity — remove them with whole bowel irrigation. Deferoxamine IV is reserved for systemic iron toxicity (shock, altered consciousness, severe metabolic acidosis, very high serum iron). Activated charcoal does not bind iron.",
   "references": [
    "PICU Handbook 2026, PDF p. 580; PREP ICU 2024, PDF p. 138."
   ],
@@ -57719,9 +57719,9 @@
    "B": "Whole bowel irrigation",
    "C": "Activated charcoal"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Deferoxamine IV",
-  "explanation": "Exam answer: A. Deferoxamine IV\n\nKey point: Activated charcoal does not bind iron.",
+  "correctAnswer": "B",
+  "correctAnswerText": "Whole bowel irrigation",
+  "explanation": "Exam answer: B. Whole bowel irrigation\n\nKey point: Tablets are still visible in the GI tract and there is no shock or systemic toxicity — remove them with whole bowel irrigation. Deferoxamine IV is reserved for systemic iron toxicity (shock, altered consciousness, severe metabolic acidosis, very high serum iron). Activated charcoal does not bind iron.",
   "references": [
    "PICU Handbook 2026, PDF p. 580; PREP ICU 2024, PDF p. 138."
   ],
