@@ -15051,9 +15051,9 @@
    "C": "BiPAP",
    "D": "Surgery"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "BiPAP",
-  "explanation": null,
+  "correctAnswer": "A",
+  "correctAnswerText": "analgesia and o2",
+  "explanation": "Exam answer: A. analgesia and o2\n\nKey point: Flail chest is managed first with excellent analgesia and oxygen (with pulmonary toilet). Positive-pressure support — BiPAP or intubation — is reserved for respiratory failure despite analgesia, and surgical fixation is selective.",
   "references": [
    "PICU Handbook 2026, PDF p. 446; PREP ICU 2024, PDF p. 78."
   ],
@@ -63211,9 +63211,9 @@
    "C": "BiPAP",
    "D": "Surgery"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "BiPAP",
-  "explanation": "Exam answer: C. BiPAP\n\nKey point: Flail chest and pulmonary contusion are treated with excellent analgesia, oxygen, pulmonary toilet, and selective positive-pressure support.",
+  "correctAnswer": "A",
+  "correctAnswerText": "analgesia and o2",
+  "explanation": "Exam answer: A. analgesia and o2\n\nKey point: Flail chest is managed first with excellent analgesia and oxygen (with pulmonary toilet). Positive-pressure support — BiPAP or intubation — is reserved for respiratory failure despite analgesia, and surgical fixation is selective.",
   "references": [
    "PICU Handbook 2026, PDF p. 446; PREP ICU 2024, PDF p. 78."
   ],
