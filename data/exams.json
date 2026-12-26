@@ -26372,9 +26372,9 @@
    "C": "Immediate Epinephrine infusion",
    "D": "Immediate Norepinephrine infusion"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Aggressive fluid management",
-  "explanation": "Abrupt catecholamine withdrawal, residual alpha blockade and relative hypovolemia can cause shock",
+  "correctAnswer": "D",
+  "correctAnswerText": "Immediate Norepinephrine infusion",
+  "explanation": "Exam answer: D. Immediate Norepinephrine infusion\n\nAbrupt catecholamine withdrawal, residual alpha blockade and relative hypovolemia can cause vasodilatory shock; severe hypotension needs immediate norepinephrine infusion (fluids alongside).",
   "references": [
    "Endocrine Society pheochromocytoma guideline; Fuhrman & Zimmerman, 6e, ch. 84"
   ],
@@ -26756,7 +26756,7 @@
  {
   "id": 1028,
   "title": "PICU Final 2023 Q98",
-  "scenario": "Patient with picture of irregular breathing ….etc “ herniation” , what type of herniation : 1- Tonsillar herniation",
+  "scenario": "Patient with picture of irregular breathing ….etc “ herniation” , what type of herniation",
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "Tonsillar herniation.",
@@ -58052,9 +58052,9 @@
    "C": "Immediate Epinephrine infusion",
    "D": "Immediate Norepinephrine infusion"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Aggressive fluid management",
-  "explanation": "Exam answer: B- Aggressive fluid management\n\nAbrupt catecholamine withdrawal, residual alpha blockade and relative hypovolemia can cause shock\n\nKey point: Exclude surgical bleeding, myocardial dysfunction and other causes.",
+  "correctAnswer": "D",
+  "correctAnswerText": "Immediate Norepinephrine infusion",
+  "explanation": "Exam answer: D. Immediate Norepinephrine infusion\n\nAbrupt catecholamine withdrawal after tumour removal, residual alpha blockade and relative hypovolaemia cause vasodilatory shock. Fluids are given alongside, but severe hypotension needs an immediate norepinephrine infusion to restore vascular tone.\n\nKey point: Exclude surgical bleeding, myocardial dysfunction and other causes.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 1386  ·  Endocrine Society pheochromocytoma guideline; Fuhrman & Zimmerman, 6e, ch. 84\n“However, other drugs—including esmolol and nicardipine—have been safely used. Pheochromocytoma Although rare as a cause of HTN in childhood,123 pheochromocytomas present a unique set of management challenges to the intensivist.”"
   ],
@@ -58212,7 +58212,7 @@
  {
   "id": 2027,
   "title": "Master 2017–2026 Q573",
-  "scenario": "Patient with picture of irregular breathing ….etc “ herniation” , what type of herniation : 1- Tonsillar herniation",
+  "scenario": "Patient with picture of irregular breathing ….etc “ herniation” , what type of herniation",
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "Tonsillar herniation",
