@@ -16432,9 +16432,9 @@
    "C": "Abdominal US",
    "D": "Granulocyte infusion"
   },
-  "correctAnswer": "D",
-  "correctAnswerText": "Granulocyte infusion",
-  "explanation": null,
+  "correctAnswer": "A",
+  "correctAnswerText": "C diff assay",
+  "explanation": "Exam answer: A. C diff assay\n\nKey point: The picture is neutropenic enterocolitis (typhlitis) — neutropenia, abdominal pain and full-thickness bowel-wall involvement after induction chemotherapy. The recorded next step is a C. difficile assay: C. diff colitis is the key mimic to exclude in this setting.",
   "references": [
    "PREP ICU 2024, PDF p. 27."
   ],
@@ -64132,9 +64132,9 @@
    "C": "Abdominal US",
    "D": "Granulocyte infusion"
   },
-  "correctAnswer": "D",
-  "correctAnswerText": "Granulocyte infusion",
-  "explanation": "Exam answer: D. Granulocyte infusion\n\nKey point: Neutropenia, fever, abdominal pain, and bowel-wall thickening suggest neutropenic enterocolitis.",
+  "correctAnswer": "A",
+  "correctAnswerText": "C diff assay",
+  "explanation": "Exam answer: A. C diff assay\n\nKey point: The picture is neutropenic enterocolitis (typhlitis) — neutropenia, abdominal pain and full-thickness bowel-wall involvement after induction chemotherapy. The recorded next step is a C. difficile assay: C. diff colitis is the key mimic to exclude in this setting.",
   "references": [
    "PREP ICU 2024, PDF p. 27."
   ],
