@@ -16960,16 +16960,20 @@
  {
   "id": 656,
   "title": "PICU Final 2026 Q109",
-  "scenario": "Down syndrome with TOF repair developed tachycardia and low BP what is treatment. Cardioversion Adenosine Amiodarone, cooling and sedation",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Down syndrome with TOF repair developed tachycardia and low BP what is treatment.",
+  "choices": {
+   "A": "Cardioversion",
+   "B": "Adenosine",
+   "C": "Amiodarone, cooling and sedation"
+  },
+  "correctAnswer": "C",
   "correctAnswerText": "Amiodarone, cooling and sedation",
-  "explanation": "Exam answer: Amiodarone, cooling and sedation",
+  "explanation": "Exam answer: C. Amiodarone, cooling and sedation\n\nKey point: Post-TOF tachycardia with low BP is junctional ectopic tachycardia until proven otherwise: amiodarone, cooling and sedation — and correct fever, catecholamine excess, pain, electrolytes, and low preload.",
   "references": [
    "PREP ICU 2024, PDF p. 147."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2026",
   "category": "PICU Final 2026"
  },
@@ -64499,16 +64503,20 @@
  {
   "id": 2237,
   "title": "Master 2017–2026 Q783",
-  "scenario": "Down syndrome with TOF repair developed tachycardia and low BP what is treatment.\nCardioversion\nAdenosine\nAmiodarone, cooling and sedation",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Down syndrome with TOF repair developed tachycardia and low BP what is treatment.",
+  "choices": {
+   "A": "Cardioversion",
+   "B": "Adenosine",
+   "C": "Amiodarone, cooling and sedation"
+  },
+  "correctAnswer": "C",
   "correctAnswerText": "Amiodarone, cooling and sedation",
-  "explanation": "Exam answer: Amiodarone, cooling and sedation\n\nKey point: First correct fever, catecholamine excess, pain, electrolytes, and low preload; cool and deepen appropriate sedation.",
+  "explanation": "Exam answer: C. Amiodarone, cooling and sedation\n\nKey point: Post-TOF tachycardia with low BP is junctional ectopic tachycardia until proven otherwise: amiodarone, cooling and sedation — and correct fever, catecholamine excess, pain, electrolytes, and low preload.",
   "references": [
    "PREP ICU 2024, PDF p. 147."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "appearedIn": [
