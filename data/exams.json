@@ -11623,7 +11623,7 @@
  {
   "id": 416,
   "title": "PICU Final 2024 Q108",
-  "scenario": "Embedded Q54. The nurse calls you to review the arterial tracing of a 4-year-old with ARDS. What is the most likely cause for this tracing?",
+  "scenario": "The nurse calls you to review the arterial tracing of a 4-year-old with ARDS. What is the most likely cause for this tracing?",
   "choices": {
    "A": "Air in the system",
    "B": "Arrythmias",
@@ -11639,12 +11639,21 @@
   "sourceNotes": [],
   "answerOnly": false,
   "source": "PICU Final 2024",
-  "category": "PICU Final 2024"
+  "category": "PICU Final 2024",
+  "visuals": {
+   "question": [
+    {
+     "src": "images/exams/master-q605-figure.jpg",
+     "label": "",
+     "caption": ""
+    }
+   ]
+  }
  },
  {
   "id": 417,
   "title": "PICU Final 2024 Q109",
-  "scenario": "Embedded Q31. An 11-year-old boy with hemophilia A sustains significant chest wall trauma in a motor vehicle collision. After thoracostomy for a right pneumothorax, he has bloody output from the chest tube. He has received transfusions multiple times in the past and is known to have inhibitors to factor VIII. Which of the following treatments should be administered?",
+  "scenario": "An 11-year-old boy with hemophilia A sustains significant chest wall trauma in a motor vehicle collision. After thoracostomy for a right pneumothorax, he has bloody output from the chest tube. He has received transfusions multiple times in the past and is known to have inhibitors to factor VIII. Which of the following treatments should be administered?",
   "choices": {},
   "correctAnswer": "A",
   "correctAnswerText": "recombinant factor VIIa",
@@ -11669,7 +11678,7 @@
  {
   "id": 418,
   "title": "PICU Final 2024 Q110",
-  "scenario": "Embedded Q28. A 3-day-old baby boy is admitted to the PICU with refractory status epilepticus. He is exclusive breastfeeding. An inborn error of metabolism workup was sent, including blood gas, electrolytes, ammonia, lactate, glucose, and urinalysis; all results are within normal ranges. Sodium benzoate is administered, and the seizures stop. What is the most likely diagnosis?",
+  "scenario": "A 3-day-old baby boy is admitted to the PICU with refractory status epilepticus. He is exclusive breastfeeding. An inborn error of metabolism workup was sent, including blood gas, electrolytes, ammonia, lactate, glucose, and urinalysis; all results are within normal ranges. Sodium benzoate is administered, and the seizures stop. What is the most likely diagnosis?",
   "choices": {
    "A": "Phenylketonuria",
    "B": "Nonketotic hyperglycinemia",
@@ -59188,7 +59197,7 @@
  {
   "id": 2059,
   "title": "Master 2017–2026 Q605",
-  "scenario": "Embedded Q54. The nurse calls you to review the arterial tracing of a 4-year-old with ARDS. What is the most likely cause for this tracing?",
+  "scenario": "The nurse calls you to review the arterial tracing of a 4-year-old with ARDS. What is the most likely cause for this tracing?",
   "choices": {
    "A": "Air in the system",
    "B": "Arrythmias",
@@ -59218,7 +59227,13 @@
      "caption": ""
     }
    ],
-   "question": []
+   "question": [
+    {
+     "src": "images/exams/master-q605-figure.jpg",
+     "label": "",
+     "caption": ""
+    }
+   ]
   },
   "appearedIn": [
    "Promotion 2023",
