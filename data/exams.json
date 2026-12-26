@@ -11785,8 +11785,13 @@
  {
   "id": 422,
   "title": "PICU Final 2024 Q114",
-  "scenario": "patient with JET you want to sedate what is the best sedation ? Precedex (dexmedetomidine)",
-  "choices": {},
+  "scenario": "patient with JET you want to sedate what is the best sedation ?",
+  "choices": {
+   "A": "Propofol",
+   "B": "Midazolam",
+   "C": "Cis-atracurium",
+   "D": "Dexmedetomidine"
+  },
   "correctAnswer": "D",
   "correctAnswerText": "Dexmedetomidine",
   "explanation": "Exam answer: D. Dexmedetomidine",
@@ -11794,7 +11799,7 @@
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2348.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 531."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -11815,16 +11820,18 @@
  {
   "id": 423,
   "title": "PICU Final 2024 Q115",
-  "scenario": "action of Precedex (dexmedetomidine) : central 2 agonist",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Central alpha-2 agonist.",
+  "scenario": "action of Precedex (dexmedetomidine) :",
+  "choices": {
+   "A": "Central alpha-2 agonist"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Central alpha-2 agonist",
   "explanation": "Exam answer: Central alpha-2 agonist.",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 2603.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1304."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -59371,11 +59378,14 @@
   "title": "Master 2017–2026 Q610",
   "scenario": "patient with JET you want to sedate what is the best sedation ?",
   "choices": {
-   "A": "Precedex (dexmedetomidine)"
+   "A": "Propofol",
+   "B": "Midazolam",
+   "C": "Cis-atracurium",
+   "D": "Dexmedetomidine"
   },
-  "correctAnswer": "A",
+  "correctAnswer": "D",
   "correctAnswerText": "Dexmedetomidine",
-  "explanation": "Exam answer: A. Dexmedetomidine\n\nKey point: Postoperative arrhythmias are often driven by temperature, catecholamines, electrolytes and conduction injury.",
+  "explanation": "Exam answer: D. Dexmedetomidine\n\nKey point: Dexmedetomidine is the best sedative in JET — it reduces central sympathetic outflow and the catecholamine drive that triggers postoperative JET, and it sedates without respiratory depression. Cis-atracurium is a muscle relaxant, not a sedative.",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2348.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 531."
   ],
@@ -59406,7 +59416,7 @@
   "title": "Master 2017–2026 Q611",
   "scenario": "action of Precedex (dexmedetomidine) :",
   "choices": {
-   "A": "central 2 agonist"
+   "A": "Central alpha-2 agonist"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Central alpha-2 agonist",
