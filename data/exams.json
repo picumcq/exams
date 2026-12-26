@@ -9165,11 +9165,13 @@
   "scenario": "8 month boy with ARDS picture show oral thrush, Lab wbc 11, neut 1.5, Lymph 0.5",
   "choices": {
    "A": "SCID",
-   "B": "Agamaglubenemia"
+   "B": "Agammaglobulinemia",
+   "C": "Hyper IgM syndrome",
+   "D": "IAD"
   },
   "correctAnswer": "A",
   "correctAnswerText": "SCID",
-  "explanation": "Exam answer: A. SCID",
+  "explanation": "Exam answer: A. SCID\n\nKey point: Severe lymphopenia with oral thrush (fungal/opportunistic infection) at 8 months = T-cell defect (SCID); agammaglobulinemia causes bacterial infections, not fungal, with normal lymphocyte counts.",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 2558.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2600."
   ],
@@ -58881,11 +58883,13 @@
   "scenario": "8 month boy with ARDS picture show oral thrush, Lab wbc 11, neut 1.5, Lymph 0.5",
   "choices": {
    "A": "SCID",
-   "B": "Agamaglubenemia"
+   "B": "Agammaglobulinemia",
+   "C": "Hyper IgM syndrome",
+   "D": "IAD"
   },
   "correctAnswer": "A",
   "correctAnswerText": "SCID",
-  "explanation": "Exam answer: A. SCID\n\nKey point: The infection pattern, organism and blood-count phenotype localize the immune defect.",
+  "explanation": "Exam answer: A. SCID\n\nKey point: Severe lymphopenia (Lymph 0.5) with oral thrush — an opportunistic fungal infection — at 8 months localizes the defect to T cells: SCID. Agammaglobulinemia gives recurrent bacterial infections with a normal lymphocyte count and does not cause fungal infections.",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 2558.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2600."
   ],
