@@ -15739,8 +15739,13 @@
  {
   "id": 598,
   "title": "PICU Final 2026 Q51",
-  "scenario": "PICU Final 2026 — Question 51",
-  "choices": {},
+  "scenario": "A ten-month old underwent dilatation of an esophageal stricture. Few hours later, he develops high grade fever with respiratory distress. BP is 68/30 mmHg, HR 158/min, RR 67/min, and SpO2 90%. Pulses are bounding. Capillary refill time is 5 sec. CXR shows pneumomediastinum. What is the most likely diagnosis?",
+  "choices": {
+   "A": "Mastoiditis",
+   "B": "Mediastinitis",
+   "C": "Bacterial pneumonia",
+   "D": "Urinary tract infection"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "Mediastinitis",
   "explanation": "Exam answer: B. Mediastinitis",
@@ -15748,7 +15753,7 @@
    "PREP ICU 2024, PDF p. 90."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2026",
   "category": "PICU Final 2026",
   "visuals": {
@@ -15764,8 +15769,13 @@
  {
   "id": 599,
   "title": "PICU Final 2026 Q52",
-  "scenario": "PICU Final 2026 — Question 52",
-  "choices": {},
+  "scenario": "A ten-month old with hyperparathyroidism is admitted to PICU with hypercalcemia. What is the optimal modality of treatment?",
+  "choices": {
+   "A": "Isotonic saline hydration with diuresis",
+   "B": "Glucorticoids",
+   "C": "Indomethacin",
+   "D": "Aspirin"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Isotonic saline hydration with diuresis",
   "explanation": "Exam answer: A. Isotonic saline hydration with diuresis",
@@ -15773,7 +15783,7 @@
    "PREP ICU 2024, PDF p. 145."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2026",
   "category": "PICU Final 2026",
   "visuals": {
@@ -63734,8 +63744,13 @@
  {
   "id": 2204,
   "title": "Master 2017–2026 Q750",
-  "scenario": "Question text missing in the recall (Final 2026 · Q51).",
-  "choices": {},
+  "scenario": "A ten-month old underwent dilatation of an esophageal stricture. Few hours later, he develops high grade fever with respiratory distress. BP is 68/30 mmHg, HR 158/min, RR 67/min, and SpO2 90%. Pulses are bounding. Capillary refill time is 5 sec. CXR shows pneumomediastinum. What is the most likely diagnosis?",
+  "choices": {
+   "A": "Mastoiditis",
+   "B": "Mediastinitis",
+   "C": "Bacterial pneumonia",
+   "D": "Urinary tract infection"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "Mediastinitis",
   "explanation": "Exam answer: B. Mediastinitis\n\nKey point: Fever, shock, respiratory distress, and pneumomediastinum after dilation strongly suggest perforation with mediastinal contamination.",
@@ -63743,7 +63758,7 @@
    "PREP ICU 2024, PDF p. 90."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -63762,8 +63777,13 @@
  {
   "id": 2205,
   "title": "Master 2017–2026 Q751",
-  "scenario": "Question text missing in the recall (Final 2026 · Q52).",
-  "choices": {},
+  "scenario": "A ten-month old with hyperparathyroidism is admitted to PICU with hypercalcemia. What is the optimal modality of treatment?",
+  "choices": {
+   "A": "Isotonic saline hydration with diuresis",
+   "B": "Glucorticoids",
+   "C": "Indomethacin",
+   "D": "Aspirin"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Isotonic saline hydration with diuresis",
   "explanation": "Exam answer: A. Isotonic saline hydration with diuresis\n\nKey point: Restore intravascular volume with isotonic saline first; loop diuretics are not routine unless needed for fluid overload.",
@@ -63771,7 +63791,7 @@
    "PREP ICU 2024, PDF p. 145."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
