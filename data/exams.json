@@ -452,15 +452,20 @@
   "id": 18,
   "title": "PICU Final 2025 Q18",
   "scenario": "Sagittal MRI",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "tonsillar herniation",
-  "explanation": "Exam answer: tonsillar herniation",
+  "choices": {
+   "A": "Subfalcine herniation",
+   "B": "Central herniation",
+   "C": "Uncal herniation",
+   "D": "Tonsillar herniation"
+  },
+  "correctAnswer": "D",
+  "correctAnswerText": "Tonsillar herniation",
+  "explanation": "Exam answer: D. Tonsillar herniation",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1869.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 394."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -26759,15 +26764,20 @@
   "id": 1028,
   "title": "PICU Final 2023 Q98",
   "scenario": "Patient with picture of irregular breathing ….etc “ herniation” , what type of herniation",
-  "choices": {},
-  "correctAnswer": "A",
-  "correctAnswerText": "Tonsillar herniation.",
-  "explanation": "Exam answer: A – Tonsillar herniation.",
+  "choices": {
+   "A": "Subfalcine herniation",
+   "B": "Central herniation",
+   "C": "Uncal herniation",
+   "D": "Tonsillar herniation"
+  },
+  "correctAnswer": "D",
+  "correctAnswerText": "Tonsillar herniation",
+  "explanation": "Exam answer: D. Tonsillar herniation",
   "references": [
    "Brain Trauma Foundation pediatric severe TBI; Fuhrman & Zimmerman, 6e, ch. 63"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -27554,16 +27564,19 @@
  {
   "id": 1065,
   "title": "PICU Final 2023 Q135",
-  "scenario": "Hypotensive — what should you avoid: epinephrine or milrinone?",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Avoid milrinone",
-  "explanation": "Exam answer: Avoid milrinone\n\nKey point: Milrinone vasodilates (PDE3 inhibition) and worsens hypotension; epinephrine is used to treat hypotension, not avoided.",
+  "scenario": "Hypotensive — what should you avoid?",
+  "choices": {
+   "A": "Epinephrine",
+   "B": "Milrinone"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Milrinone",
+  "explanation": "Exam answer: B. Milrinone\n\nKey point: Milrinone vasodilates (PDE3 inhibition) and worsens hypotension; epinephrine is used to treat hypotension, not avoided.",
   "references": [
    "ISHLT pediatric heart failure guideline 2025; Surviving Sepsis Campaign in children 2026; Fuhrman & Zimmerman, 6e, ch. 28"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023"
  },
@@ -27587,15 +27600,18 @@
   "id": 1067,
   "title": "PICU Final 2023 Q137",
   "scenario": "Norwood BT hypoxic on iNO: what to do?",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Decrease ventilator rate",
+   "B": "Decrease vascular resistance (VR)"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Decrease ventilator rate",
-  "explanation": "Exam answer: Decrease ventilator rate\n\nEvaluate shunt patency, pulmonary and systemic flow, gas exchange, cardiac function and intrathoracic pressure before changing rate",
+  "explanation": "Exam answer: A. Decrease ventilator rate\n\nEvaluate shunt patency, pulmonary and systemic flow, gas exchange, cardiac function and intrathoracic pressure before changing rate",
   "references": [
    "AHA/AAP PALS guideline 2025; AHA Fontan circulation scientific statement; Fuhrman & Zimmerman, 6e, ch. 36"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023"
  },
@@ -58215,15 +58231,20 @@
   "id": 2027,
   "title": "Master 2017–2026 Q573",
   "scenario": "Patient with picture of irregular breathing ….etc “ herniation” , what type of herniation",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Subfalcine herniation",
+   "B": "Central herniation",
+   "C": "Uncal herniation",
+   "D": "Tonsillar herniation"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "Tonsillar herniation",
-  "explanation": "Exam answer: A – Tonsillar herniation\n\nKey point: Abnormal breathing alone does not localize herniation. Correlate level of consciousness, pupils, motor response and imaging.",
+  "explanation": "Exam answer: D. Tonsillar herniation\n\nKey point: Abnormal breathing alone does not localize herniation. Correlate level of consciousness, pupils, motor response and imaging.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1869.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 394."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -58609,16 +58630,19 @@
  {
   "id": 2042,
   "title": "Master 2017–2026 Q588",
-  "scenario": "Hypotensive — what should you avoid: epinephrine or milrinone?",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Avoid milrinone",
-  "explanation": "Exam answer: Avoid milrinone\n\nKey point: Milrinone (PDE3 inhibition) improves inotropy and lusitropy but vasodilates and reduces afterload — useful only when the circulation can tolerate vasodilation. In a hypotensive patient it drops the blood pressure further, so milrinone is the drug to avoid. Epinephrine is not avoided in hypotension; it is one of the drugs used to treat it. (The recall recorded both names together; only milrinone is the one to avoid.)",
+  "scenario": "Hypotensive — what should you avoid?",
+  "choices": {
+   "A": "Epinephrine",
+   "B": "Milrinone"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Milrinone",
+  "explanation": "Exam answer: B. Milrinone\n\nKey point: Milrinone (PDE3 inhibition) improves inotropy and lusitropy but vasodilates and reduces afterload — useful only when the circulation can tolerate vasodilation. In a hypotensive patient it drops the blood pressure further, so milrinone is the drug to avoid. Epinephrine is not avoided in hypotension; it is one of the drugs used to treat it.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 480  ·  ISHLT pediatric heart failure guideline 2025; Surviving Sepsis Campaign in children 2026; Fuhrman & Zimmerman, 6e, ch. 28\n“However, in patients with hypotension, the improvement in global perfusion produces an increase in urine output. The acute hemodynamic effects of norepinephrine are compared with those of epinephrine and isoproterenol in Fig. 31.9.”"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "appearedIn": [
@@ -58648,15 +58672,18 @@
   "id": 2044,
   "title": "Master 2017–2026 Q590",
   "scenario": "Norwood BT hypoxic on iNO: what to do?",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Decrease ventilator rate",
+   "B": "Decrease vascular resistance (VR)"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Decrease ventilator rate",
-  "explanation": "Exam answer: Decrease ventilator rate\n\nEvaluate shunt patency, pulmonary and systemic flow, gas exchange, cardiac function and intrathoracic pressure before changing rate",
+  "explanation": "Exam answer: A. Decrease ventilator rate\n\nEvaluate shunt patency, pulmonary and systemic flow, gas exchange, cardiac function and intrathoracic pressure before changing rate",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 601  ·  AHA/AAP PALS guideline 2025; AHA Fontan circulation scientific statement; Fuhrman & Zimmerman, 6e, ch. 36\n“However, manipulations of Fio2 in the face of a restrictive 3.5-mm shunt may have less impact on pulmonary blood flow than systemic vasodilation. Leaving the sternum open after a Norwood operation may facilitate lower …”"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "appearedIn": [
