@@ -3395,7 +3395,7 @@
   },
   "correctAnswer": "C",
   "correctAnswerText": "Correct potassium & 10mls /kg normal saline then start insulin if K > 3.3",
-  "explanation": null,
+  "explanation": "Exam answer: C. Correct potassium & 10mls /kg normal saline then start insulin if K > 3.3\n\nKey point: With K 2.7, insulin would drive potassium further into cells and risk arrhythmia. Correct potassium first and start insulin only once K is above 3.3 (ISPAD DKA guidance).",
   "references": [
    "Glaser N et al. ISPAD 2022 DKA guideline"
   ],
@@ -62135,9 +62135,9 @@
    "B": "Give 20 mL/kg NS bolus then start insulin",
    "C": "Correct potassium & 10mls /kg normal saline then start insulin if K > 3.3"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Give 20 mL/kg NS bolus then start insulin",
-  "explanation": "Exam answer: B. Give 20 mL/kg NS bolus then start insulin\n\nKey point: Insulin drives K⁺ into cells — arrhythmia risk.",
+  "correctAnswer": "C",
+  "correctAnswerText": "Correct potassium & 10mls /kg normal saline then start insulin if K > 3.3",
+  "explanation": "Exam answer: C. Correct potassium & 10mls /kg normal saline then start insulin if K > 3.3\n\nKey point: With K 2.7, insulin would drive potassium further into cells and risk arrhythmia. Correct potassium first and start insulin only once K is above 3.3 (ISPAD DKA guidance).",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, DKA, PDF p. 1478-1479; ISPAD DKA/HHS clinical practice guideline 2022"
   ],
