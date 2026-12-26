@@ -171,16 +171,22 @@
  {
   "id": 7,
   "title": "PICU Final 2025 Q7",
-  "scenario": "Only 3 hours post op, JET",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "received multiple adenosine didn’t respond next",
-  "explanation": "Exam answer: received multiple adenosine didn’t respond next",
+  "scenario": "Only 3 hours post op, JET — received multiple adenosine, didn't respond. Next step?",
+  "choices": {
+   "A": "Amiodarone infusion",
+   "B": "Esmolol infusion",
+   "C": "ECMO support",
+   "D": "Cooling",
+   "E": "Atrial pacing"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Amiodarone infusion",
+  "explanation": "Exam answer: A. Amiodarone infusion",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2348.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 313.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -224,15 +230,18 @@
   "id": 9,
   "title": "PICU Final 2025 Q9",
   "scenario": "Glen to improve oxygenation",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "increase FiO2, decrease ventilator rate",
-  "explanation": "Exam answer: increase FiO2, decrease ventilator rate",
+  "choices": {
+   "A": "Increase FiO2",
+   "B": "Decrease ventilator rate"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Decrease ventilator rate",
+  "explanation": "Exam answer: B. Decrease ventilator rate",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2432.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 506."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -409,16 +418,21 @@
  {
   "id": 16,
   "title": "PICU Final 2025 Q16",
-  "scenario": "Leukemia post chemotherapy with neutropenia, got seizure, what’s the initial step (abx, antifungal, ct, gcsf)",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Antibiotics was marked; handwritten note questioned PRES or medication effect",
-  "explanation": "Exam answer: Antibiotics was marked; handwritten note questioned PRES or medication effect",
+  "scenario": "Leukemia post chemotherapy with neutropenia, got seizure, what's the initial step",
+  "choices": {
+   "A": "Antibiotics",
+   "B": "Antifungal",
+   "C": "CT",
+   "D": "G-CSF"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "CT",
+  "explanation": "Exam answer: C. CT\n\nKey point: A new seizure in a neutropenic post-chemotherapy child needs urgent neuroimaging to exclude hemorrhage, CNS infection or PRES (the recall's own note questioned PRES vs a medication effect).",
   "references": [
    "The Harriet Lane Handbook, 2026, PDF page 519.; ELSO Red Book, 6th ed., PDF page 656."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -499,15 +513,19 @@
   "id": 19,
   "title": "PICU Final 2025 Q19",
   "scenario": "TBI with high ICP 24, Na 150 already on hypertonic saline, osmalirty 232 next intervention",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "hyperventilation, manitol, hypertonic saline",
-  "explanation": "Exam answer: hyperventilation, manitol, hypertonic saline",
+  "choices": {
+   "A": "Hyperventilation",
+   "B": "Mannitol",
+   "C": "Hypertonic saline"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Hyperventilation",
+  "explanation": "Exam answer: A. Hyperventilation",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1897.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2086."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -627,15 +645,19 @@
   "id": 25,
   "title": "PICU Final 2025 Q25",
   "scenario": "Worrisome sign after TCA toxicity",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "seizure, drowsiness, metabolic acidosis",
-  "explanation": "Exam answer: seizure, drowsiness, metabolic acidosis",
+  "choices": {
+   "A": "Seizure",
+   "B": "Drowsiness",
+   "C": "Metabolic acidosis"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Seizure",
+  "explanation": "Exam answer: A. Seizure",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1025.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2229.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -679,15 +701,18 @@
   "id": 27,
   "title": "PICU Final 2025 Q27",
   "scenario": "Unknown amount of Acetaminophen ingestion present to ED (no time was mentioned), initial step",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "N acetyl, activated charcoal",
-  "explanation": "Exam answer: N acetyl, activated charcoal",
+  "choices": {
+   "A": "N-acetylcysteine",
+   "B": "Activated charcoal"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "N-acetylcysteine",
+  "explanation": "Exam answer: A. N-acetylcysteine",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1015.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1006."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -729,15 +754,18 @@
   "id": 29,
   "title": "PICU Final 2025 Q29",
   "scenario": "Seizure received lorazepam still seizing, next",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "phenytoin, phenobarbital",
-  "explanation": "Exam answer: phenytoin, phenobarbital",
+  "choices": {
+   "A": "Phenytoin",
+   "B": "Phenobarbital"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Phenytoin",
+  "explanation": "Exam answer: A. Phenytoin",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1958.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1116.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -892,15 +920,19 @@
   "id": 35,
   "title": "PICU Final 2025 Q35",
   "scenario": "Question about 3 years old is going for the second brain death according to SCOT guidelines",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "12 hours, 24 hours, 6 hours",
-  "explanation": "Exam answer: 12 hours, 24 hours, 6 hours",
+  "choices": {
+   "A": "12 hours",
+   "B": "24 hours",
+   "C": "6 hours"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "12 hours",
+  "explanation": "Exam answer: A. 12 hours",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2057.; Saudi Directory and Procedures for Organ Donation and Transplantation, PDF page 174.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -998,15 +1030,18 @@
   "id": 39,
   "title": "PICU Final 2025 Q39",
   "scenario": "Severe mechanism of abdominal trauma with tyre track on the abdominal, received 40 ml/kg PRBC with cross sectional CT, abdominal guarding, vitals stable, normal BP and heart rate",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "laboratomy, conservative",
-  "explanation": "Exam answer: laboratomy, conservative",
+  "choices": {
+   "A": "Laparotomy",
+   "B": "Conservative"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Conservative",
+  "explanation": "Exam answer: B. Conservative",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1089.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2112.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1133,15 +1168,20 @@
   "id": 44,
   "title": "PICU Final 2025 Q44",
   "scenario": "10 years old Hypothyroidism with hypothermia 35, low BP 80/50s, low HR 50next (labs TSH very high) initial intervention",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "high dose levothyroxine through NGT, warm and continue support, IV levothyroxine and hydrocortisone, IV fluids bolus",
-  "explanation": "Exam answer: high dose levothyroxine through NGT, warm and continue support, IV levothyroxine and hydrocortisone, IV fluids bolus",
+  "choices": {
+   "A": "High-dose levothyroxine through NGT",
+   "B": "Warm and continue support",
+   "C": "IV levothyroxine and hydrocortisone",
+   "D": "IV fluids bolus"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "IV levothyroxine and hydrocortisone",
+  "explanation": "Exam answer: C. IV levothyroxine and hydrocortisone",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3336.; The Harriet Lane Handbook, 2026, PDF page 1322."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1188,15 +1228,20 @@
   "id": 46,
   "title": "PICU Final 2025 Q46",
   "scenario": "Patient with multiple ingestion, history taken from parents for",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "drug-drug interaction, drug side effects, to calculate antidotes, to inform the family",
-  "explanation": "Exam answer: drug-drug interaction, drug side effects, to calculate antidotes, to inform the family",
+  "choices": {
+   "A": "Drug-drug interaction",
+   "B": "Drug side effects",
+   "C": "To calculate antidotes",
+   "D": "To inform the family"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Drug-drug interaction",
+  "explanation": "Exam answer: A. Drug-drug interaction",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1178.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1025."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1263,15 +1308,20 @@
   "id": 49,
   "title": "PICU Final 2025 Q49",
   "scenario": "Cardiac Patient with volume overload is already on lasix infusion respond initially and then got low UOP (with no information about renal function) what you will do to mange overload",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "stop diuretics, shift lasix to boluses, add metolazone,",
-  "explanation": "Exam answer: stop diuretics, shift lasix to boluses, add metolazone,\n\nSequential nephron blockade with a thiazide-type agent is reasonable after confirming adequate perfusion and excluding severe AKI or obstruction",
+  "choices": {
+   "A": "Stop diuretics",
+   "B": "Shift Lasix to boluses",
+   "C": "Add metolazone",
+   "D": "Dialysis"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "Add metolazone",
+  "explanation": "Exam answer: C. Add metolazone\n\nSequential nephron blockade with a thiazide-type agent is reasonable after confirming adequate perfusion and excluding severe AKI or obstruction",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1369.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 718."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1288,15 +1338,20 @@
   "id": 50,
   "title": "PICU Final 2025 Q50",
   "scenario": "PSGN with hyperkalemia didn’t respond to initial medical management K6 (no ecg)",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "ca, dialysis, repeat insulin & glucose, increase frequency of ventolin",
-  "explanation": "Exam answer: ca, dialysis, repeat insulin & glucose, increase frequency of ventolin",
+  "choices": {
+   "A": "Calcium",
+   "B": "Dialysis",
+   "C": "Repeat insulin & glucose",
+   "D": "Increase frequency of Ventolin"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Dialysis",
+  "explanation": "Exam answer: B. Dialysis",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 770.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3473."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1396,15 +1451,20 @@
   "id": 54,
   "title": "PICU Final 2025 Q54",
   "scenario": "BA (20kg) asking about setting of MV",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "PSV mode PS 16 peep 4, SIMV volume control 200 ml rate 16, SIMV pressure control 16 peep 6 rate 16, SIMV pressure control 16 peep zero rate 16",
-  "explanation": "Exam answer: PSV mode PS 16 peep 4, SIMV volume control 200 ml rate 16, SIMV pressure control 16 peep 6 rate 16, SIMV pressure control 16 peep zero rate 16",
+  "choices": {
+   "A": "PSV mode PS 16 PEEP 4",
+   "B": "SIMV volume control 200 ml rate 16",
+   "C": "SIMV pressure control 16 PEEP 6 rate 16",
+   "D": "SIMV pressure control 16 PEEP zero rate 16"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "SIMV pressure control 16 PEEP 6 rate 16",
+  "explanation": "Exam answer: C. SIMV pressure control 16 PEEP 6 rate 16",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1441.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 222.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -59991,16 +60051,22 @@
  {
   "id": 2081,
   "title": "Master 2017–2026 Q627",
-  "scenario": "Only 3 hours post op, JET",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "received multiple adenosine didn’t respond next (amiodarone infusion, ECMO support, no option cooling or atrial pacing)",
-  "explanation": "Exam answer: received multiple adenosine didn’t respond next (amiodarone infusion, ECMO support, no option cooling or atrial pacing)\n\nKey point: Adenosine may reveal atrial activity but does not terminate automatic JET.",
+  "scenario": "Only 3 hours post op, JET — received multiple adenosine, didn't respond. Next step?",
+  "choices": {
+   "A": "Amiodarone infusion",
+   "B": "Esmolol infusion",
+   "C": "ECMO support",
+   "D": "Cooling",
+   "E": "Atrial pacing"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Amiodarone infusion",
+  "explanation": "Exam answer: A. Amiodarone infusion\n\nKey point: Adenosine may reveal atrial activity but does not terminate automatic JET.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2348.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 313.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60164,16 +60230,21 @@
  {
   "id": 2088,
   "title": "Master 2017–2026 Q634",
-  "scenario": "Leukemia post chemotherapy with neutropenia, got seizure, what’s the initial step (abx, antifungal, ct, gcsf)",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Antibiotics was marked; handwritten note questioned PRES or medication effect",
-  "explanation": "Exam answer: Antibiotics was marked; handwritten note questioned PRES or medication effect\n\nKey point: In an immunocompromised child, seizure is a syndrome requiring simultaneous stabilization and etiologic evaluation.",
+  "scenario": "Leukemia post chemotherapy with neutropenia, got seizure, what's the initial step",
+  "choices": {
+   "A": "Antibiotics",
+   "B": "Antifungal",
+   "C": "CT",
+   "D": "G-CSF"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "CT",
+  "explanation": "Exam answer: C. CT\n\nKey point: A new seizure in a neutropenic post-chemotherapy child needs urgent neuroimaging to exclude hemorrhage, CNS infection or PRES (the recall's own note questioned PRES vs a medication effect).",
   "references": [
    "The Harriet Lane Handbook, 2026, PDF page 519.; ELSO Red Book, 6th ed., PDF page 656."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60193,15 +60264,19 @@
   "id": 2089,
   "title": "Master 2017–2026 Q635",
   "scenario": "TBI with high ICP 24, Na 150 already on hypertonic saline, osmalirty 232 next intervention",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "hyperventilation, manitol, hypertonic saline",
-  "explanation": "Exam answer: hyperventilation, manitol, hypertonic saline\n\nKey point: Sustained ICP above treatment threshold requires tiered therapy while maintaining CPP and avoiding secondary injury.",
+  "choices": {
+   "A": "Hyperventilation",
+   "B": "Mannitol",
+   "C": "Hypertonic saline"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Hyperventilation",
+  "explanation": "Exam answer: A. Hyperventilation\n\nKey point: Sustained ICP above treatment threshold requires tiered therapy while maintaining CPP and avoiding secondary injury.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1897.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2086."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60305,15 +60380,19 @@
   "id": 2094,
   "title": "Master 2017–2026 Q640",
   "scenario": "Worrisome sign after TCA toxicity",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "seizure, drowsiness, metabolic acidosis",
-  "explanation": "Exam answer: seizure, drowsiness, metabolic acidosis\n\nKey point: Fast sodium-channel blockade causes QRS widening, hypotension, ventricular dysrhythmia and seizures.",
+  "choices": {
+   "A": "Seizure",
+   "B": "Drowsiness",
+   "C": "Metabolic acidosis"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Seizure",
+  "explanation": "Exam answer: A. Seizure\n\nKey point: Fast sodium-channel blockade causes QRS widening, hypotension, ventricular dysrhythmia and seizures.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1025.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2229.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60333,15 +60412,18 @@
   "id": 2095,
   "title": "Master 2017–2026 Q641",
   "scenario": "Unknown amount of Acetaminophen ingestion present to ED (no time was mentioned), initial step",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "N acetyl, activated charcoal",
-  "explanation": "Exam answer: N acetyl, activated charcoal\n\nKey point: The Rumack-Matthew nomogram cannot be used when ingestion time is unknown or exposure is repeated.",
+  "choices": {
+   "A": "N-acetylcysteine",
+   "B": "Activated charcoal"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "N-acetylcysteine",
+  "explanation": "Exam answer: A. N-acetylcysteine\n\nKey point: The Rumack-Matthew nomogram cannot be used when ingestion time is unknown or exposure is repeated.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1015.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1006."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60389,15 +60471,18 @@
   "id": 2097,
   "title": "Master 2017–2026 Q643",
   "scenario": "Seizure received lorazepam still seizing, next",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "phenytoin, phenobarbital (no benzo)",
-  "explanation": "Exam answer: phenytoin, phenobarbital (no benzo)\n\nKey point: Second-line treatment should follow promptly after adequate benzodiazepine therapy.",
+  "choices": {
+   "A": "Phenytoin",
+   "B": "Phenobarbital"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Phenytoin",
+  "explanation": "Exam answer: A. Phenytoin\n\nKey point: Second-line treatment should follow promptly after adequate benzodiazepine therapy.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1958.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1116.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60417,15 +60502,19 @@
   "id": 2098,
   "title": "Master 2017–2026 Q644",
   "scenario": "Question about 3 years old is going for the second brain death according to SCOT guidelines",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "12 hours, 24 hours, 6 hours",
-  "explanation": "Exam answer: 12 hours, 24 hours, 6 hours\n\nKey point: Brain-death determination requires prerequisites, exclusion of confounders, two examinations at the required interval and apnea testing or accepted ancillary testing when needed.",
+  "choices": {
+   "A": "12 hours",
+   "B": "24 hours",
+   "C": "6 hours"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "12 hours",
+  "explanation": "Exam answer: A. 12 hours\n\nKey point: Brain-death determination requires prerequisites, exclusion of confounders, two examinations at the required interval and apnea testing or accepted ancillary testing when needed.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2057.; Saudi Directory and Procedures for Organ Donation and Transplantation, PDF page 174.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60473,15 +60562,18 @@
   "id": 2100,
   "title": "Master 2017–2026 Q646",
   "scenario": "Severe mechanism of abdominal trauma with tyre track on the abdominal, received 40 ml/kg PRBC with cross sectional CT, abdominal guarding, vitals stable, normal BP and heart rate",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "laboratomy, conservative",
-  "explanation": "Exam answer: laboratomy, conservative\n\nKey point: Normal vital signs after resuscitation do not exclude hollow-viscus injury or ongoing compensated shock.",
+  "choices": {
+   "A": "Laparotomy",
+   "B": "Conservative"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Conservative",
+  "explanation": "Exam answer: B. Conservative\n\nKey point: Normal vital signs after resuscitation do not exclude hollow-viscus injury or ongoing compensated shock.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1089.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2112.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60529,15 +60621,20 @@
   "id": 2103,
   "title": "Master 2017–2026 Q649",
   "scenario": "10 years old Hypothyroidism with hypothermia 35, low BP 80/50s, low HR 50next (labs TSH very high) initial intervention",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "high dose levothyroxine through NGT, warm and continue support, IV levothyroxine and hydrocortisone, IV fluids bolus",
-  "explanation": "Exam answer: high dose levothyroxine through NGT, warm and continue support, IV levothyroxine and hydrocortisone, IV fluids bolus\n\nKey point: Myxedema coma is decompensated severe hypothyroidism with multisystem failure.",
+  "choices": {
+   "A": "High-dose levothyroxine through NGT",
+   "B": "Warm and continue support",
+   "C": "IV levothyroxine and hydrocortisone",
+   "D": "IV fluids bolus"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "IV levothyroxine and hydrocortisone",
+  "explanation": "Exam answer: C. IV levothyroxine and hydrocortisone\n\nKey point: Myxedema coma is decompensated severe hypothyroidism with multisystem failure.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3336.; The Harriet Lane Handbook, 2026, PDF page 1322."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60557,15 +60654,20 @@
   "id": 2104,
   "title": "Master 2017–2026 Q650",
   "scenario": "Patient with multiple ingestion, history taken from parents for",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "drug-drug interaction, drug side effects, to calculate antidotes, to inform the family",
-  "explanation": "Exam answer: drug-drug interaction, drug side effects, to calculate antidotes, to inform the family\n\nKey point: Co-ingestants alter toxidrome, seizure risk, QRS/QT effects and antidote safety.",
+  "choices": {
+   "A": "Drug-drug interaction",
+   "B": "Drug side effects",
+   "C": "To calculate antidotes",
+   "D": "To inform the family"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Drug-drug interaction",
+  "explanation": "Exam answer: A. Drug-drug interaction\n\nKey point: Co-ingestants alter toxidrome, seizure risk, QRS/QT effects and antidote safety.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1178.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1025."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60641,15 +60743,20 @@
   "id": 2107,
   "title": "Master 2017–2026 Q653",
   "scenario": "Cardiac Patient with volume overload is already on lasix infusion respond initially and then got low UOP (with no information about renal function) what you will do to mange overload",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "stop diuretics, shift lasix to boluses, add metolazone, (no dialysis)",
-  "explanation": "Exam answer: stop diuretics, shift lasix to boluses, add metolazone, (no dialysis)\n\nSequential nephron blockade with a thiazide-type agent is reasonable after confirming adequate perfusion and excluding severe AKI or obstruction\n\nKey point: Distal sodium reabsorption contributes to loop-diuretic resistance.",
+  "choices": {
+   "A": "Stop diuretics",
+   "B": "Shift Lasix to boluses",
+   "C": "Add metolazone",
+   "D": "Dialysis"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "Add metolazone",
+  "explanation": "Exam answer: C. Add metolazone\n\nSequential nephron blockade with a thiazide-type agent is reasonable after confirming adequate perfusion and excluding severe AKI or obstruction\n\nKey point: Distal sodium reabsorption contributes to loop-diuretic resistance.",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1369.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 718."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60669,15 +60776,20 @@
   "id": 2108,
   "title": "Master 2017–2026 Q654",
   "scenario": "PSGN with hyperkalemia didn’t respond to initial medical management K6  (no ecg)",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "ca, dialysis, repeat insulin & glucose, increase frequency of ventolin",
-  "explanation": "Exam answer: ca, dialysis, repeat insulin & glucose, increase frequency of ventolin\n\nKey point: Calcium stabilizes the myocardium and insulin/beta-agonist shift potassium, but only renal or extracorporeal clearance removes potassium definitively.",
+  "choices": {
+   "A": "Calcium",
+   "B": "Dialysis",
+   "C": "Repeat insulin & glucose",
+   "D": "Increase frequency of Ventolin"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Dialysis",
+  "explanation": "Exam answer: B. Dialysis\n\nKey point: Calcium stabilizes the myocardium and insulin/beta-agonist shift potassium, but only renal or extracorporeal clearance removes potassium definitively.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 770.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3473."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60725,15 +60837,20 @@
   "id": 2110,
   "title": "Master 2017–2026 Q656",
   "scenario": "BA (20kg) asking about setting of MV",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "PSV mode PS 16 peep 4, SIMV volume control 200 ml rate 16, SIMV pressure control 16 peep 6 rate 16, SIMV pressure control 16 peep zero rate 16",
-  "explanation": "Exam answer: PSV mode PS 16 peep 4, SIMV volume control 200 ml rate 16, SIMV pressure control 16 peep 6 rate 16, SIMV pressure control 16 peep zero rate 16\n\nKey point: The exact mode matters less than achieving low minute ventilation and complete exhalation.",
+  "choices": {
+   "A": "PSV mode PS 16 PEEP 4",
+   "B": "SIMV volume control 200 ml rate 16",
+   "C": "SIMV pressure control 16 PEEP 6 rate 16",
+   "D": "SIMV pressure control 16 PEEP zero rate 16"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "SIMV pressure control 16 PEEP 6 rate 16",
+  "explanation": "Exam answer: C. SIMV pressure control 16 PEEP 6 rate 16\n\nKey point: The exact mode matters less than achieving low minute ventilation and complete exhalation.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1441.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 222.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
