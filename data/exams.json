@@ -3,15 +3,18 @@
   "id": 1,
   "title": "PICU Final 2025 Q1",
   "scenario": "Hypoparathyroidism (received 2 iv Ca gluconate), labs: (low iCa, high PO4 4+, low Mg 0.5) next step",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "mg correction, IV calcium",
-  "explanation": "Exam answer: mg correction, IV calcium",
+  "choices": {
+   "A": "Mg correction",
+   "B": "IV calcium"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Mg correction",
+  "explanation": "Exam answer: A. Mg correction",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3308.; The Harriet Lane Handbook, 2026, PDF page 431."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1143,15 +1146,18 @@
   "id": 43,
   "title": "PICU Final 2025 Q43",
   "scenario": "Pertussis on ECMO with high lactate",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "look for bowel ischemia",
-  "explanation": "Exam answer: look for bowel ischemia\n\nAssess global ECMO oxygen delivery and circuit function while urgently searching for occult regional ischemia, including mesenteric ischemia",
+  "choices": {
+   "A": "Look for bowel ischemia",
+   "B": "Increase ECMO flow"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Look for bowel ischemia",
+  "explanation": "Exam answer: A. Look for bowel ischemia\n\nAssess global ECMO oxygen delivery and circuit function while urgently searching for occult regional ischemia, including mesenteric ischemia",
   "references": [
    "ELSO Red Book, 6th ed., PDF page 408.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 280."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1283,15 +1289,18 @@
   "id": 48,
   "title": "PICU Final 2025 Q48",
   "scenario": "Patient on vancomycin and tzocin started to have low UOP what you will monitor for medication nephrotoxicity",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "input and output, creatine level and adjust medication accordingly to GFR, …",
-  "explanation": "Exam answer: input and output, creatine level and adjust medication accordingly to GFR, …",
+  "choices": {
+   "A": "Input and output",
+   "B": "Creatinine level and adjust medication according to GFR"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Creatinine level and adjust medication according to GFR",
+  "explanation": "Exam answer: B. Creatinine level and adjust medication according to GFR",
   "references": [
    "Pediatric Nephrology, 8th ed., PDF page 1650.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1336."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -59930,15 +59939,18 @@
   "id": 2077,
   "title": "Master 2017–2026 Q623",
   "scenario": "Hypoparathyroidism (received 2 iv Ca gluconate), labs: (low iCa, high PO4 4+, low Mg 0.5) next step",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "mg correction, IV calcium",
-  "explanation": "Exam answer: mg correction, IV calcium\n\nKey point: Hypomagnesemia impairs PTH secretion and action, making hypocalcemia refractory to calcium alone.",
+  "choices": {
+   "A": "Mg correction",
+   "B": "IV calcium"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Mg correction",
+  "explanation": "Exam answer: A. Mg correction\n\nKey point: Hypomagnesemia impairs PTH secretion and action, making hypocalcemia refractory to calcium alone.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3308.; The Harriet Lane Handbook, 2026, PDF page 431."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60593,15 +60605,18 @@
   "id": 2102,
   "title": "Master 2017–2026 Q648",
   "scenario": "Pertussis on ECMO with high lactate",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "look for bowel ischemia",
-  "explanation": "Exam answer: look for bowel ischemia\n\nAssess global ECMO oxygen delivery and circuit function while urgently searching for occult regional ischemia, including mesenteric ischemia\n\nKey point: Lactate on ECMO may reflect inadequate flow, anemia, hypoxemia, sepsis, catecholamines, liver dysfunction or regional ischemia.",
+  "choices": {
+   "A": "Look for bowel ischemia",
+   "B": "Increase ECMO flow"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Look for bowel ischemia",
+  "explanation": "Exam answer: A. Look for bowel ischemia\n\nAssess global ECMO oxygen delivery and circuit function while urgently searching for occult regional ischemia, including mesenteric ischemia\n\nKey point: Lactate on ECMO may reflect inadequate flow, anemia, hypoxemia, sepsis, catecholamines, liver dysfunction or regional ischemia.",
   "references": [
    "ELSO Red Book, 6th ed., PDF page 408.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 280."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60715,15 +60730,18 @@
   "id": 2106,
   "title": "Master 2017–2026 Q652",
   "scenario": "Patient on vancomycin and tzocin started to have low UOP what you will monitor for medication nephrotoxicity",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "input and output, creatine level and adjust medication accordingly to GFR, …",
-  "explanation": "Exam answer: input and output, creatine level and adjust medication accordingly to GFR, …\n\nKey point: Oliguria may precede creatinine rise and this antibiotic combination is associated with increased AKI risk in observational studies.",
+  "choices": {
+   "A": "Input and output",
+   "B": "Creatinine level and adjust medication according to GFR"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "Creatinine level and adjust medication according to GFR",
+  "explanation": "Exam answer: B. Creatinine level and adjust medication according to GFR\n\nKey point: Oliguria may precede creatinine rise and this antibiotic combination is associated with increased AKI risk in observational studies.",
   "references": [
    "Pediatric Nephrology, 8th ed., PDF page 1650.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1336."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
