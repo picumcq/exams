@@ -27,16 +27,21 @@
  {
   "id": 2,
   "title": "PICU Final 2025 Q2",
-  "scenario": "The primary indicator of BMR (age, gender, weight, BSA)",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "The primary indicator of BMR",
+  "choices": {
+   "A": "Age",
+   "B": "Gender",
+   "C": "Weight",
+   "D": "BSA"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "BSA",
-  "explanation": "Exam answer: BSA\n\nBody surface area is the intended answer among the listed options, although fat-free mass is a stronger physiologic determinant",
+  "explanation": "Exam answer: D. BSA\n\nBody surface area is the intended answer among the listed options, although fat-free mass is a stronger physiologic determinant",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2939.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1757."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -77,16 +82,21 @@
  {
   "id": 4,
   "title": "PICU Final 2025 Q4",
-  "scenario": "Autoimmune encephalitis vs meningitis with MRI imaging (steroids, abx, acyclovir, csf drain)",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Steroids was",
-  "explanation": "Exam answer: Steroids was\n\nIV methylprednisolone, commonly combined with IVIG or plasma exchange according to severity",
+  "scenario": "Autoimmune encephalitis vs meningitis with MRI imaging — what is the treatment?",
+  "choices": {
+   "A": "Steroids",
+   "B": "Antibiotics",
+   "C": "Acyclovir",
+   "D": "CSF drain"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Steroids",
+  "explanation": "Exam answer: A. Steroids\n\nIV methylprednisolone, commonly combined with IVIG or plasma exchange according to severity",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 613.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1063."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1807,16 +1817,21 @@
  {
   "id": 69,
   "title": "PICU Final 2025 Q69",
-  "scenario": "Intracranial bleeding in hemophilia without inhibitor — FFP, factor IX, factor VIII, cryo",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Intracranial bleeding in hemophilia without inhibitor",
+  "choices": {
+   "A": "FFP",
+   "B": "Factor IX",
+   "C": "Factor VIII",
+   "D": "Cryoprecipitate"
+  },
+  "correctAnswer": "C",
   "correctAnswerText": "Factor VIII",
-  "explanation": "Exam answer: Factor VIII",
+  "explanation": "Exam answer: C. Factor VIII",
   "references": [
    "The Harriet Lane Handbook, 2026, PDF page 532.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 811."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -59882,16 +59897,21 @@
  {
   "id": 2078,
   "title": "Master 2017–2026 Q624",
-  "scenario": "The primary indicator of BMR (age, gender, weight, BSA)",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "The primary indicator of BMR",
+  "choices": {
+   "A": "Age",
+   "B": "Gender",
+   "C": "Weight",
+   "D": "BSA"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "BSA",
-  "explanation": "Exam answer: BSA\n\nBody surface area is the intended answer among the listed options, although fat-free mass is a stronger physiologic determinant\n\nKey point: Energy expenditure correlates with metabolically active lean tissue; traditional bedside equations often index to BSA.",
+  "explanation": "Exam answer: D. BSA\n\nBody surface area is the intended answer among the listed options, although fat-free mass is a stronger physiologic determinant\n\nKey point: Energy expenditure correlates with metabolically active lean tissue; traditional bedside equations often index to BSA.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2939.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1757."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -59938,16 +59958,21 @@
  {
   "id": 2080,
   "title": "Master 2017–2026 Q626",
-  "scenario": "Autoimmune encephalitis vs meningitis with MRI imaging (steroids, abx, acyclovir, csf drain)",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Steroids was",
-  "explanation": "Exam answer: Steroids was\n\nIV methylprednisolone, commonly combined with IVIG or plasma exchange according to severity\n\nKey point: Autoimmune encephalitis is a clinical syndrome; normal MRI does not exclude it and infectious encephalitis must be addressed first.",
+  "scenario": "Autoimmune encephalitis vs meningitis with MRI imaging — what is the treatment?",
+  "choices": {
+   "A": "Steroids",
+   "B": "Antibiotics",
+   "C": "Acyclovir",
+   "D": "CSF drain"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Steroids",
+  "explanation": "Exam answer: A. Steroids\n\nIV methylprednisolone, commonly combined with IVIG or plasma exchange according to severity\n\nKey point: Autoimmune encephalitis is a clinical syndrome; normal MRI does not exclude it and infectious encephalitis must be addressed first.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 613.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 1063."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60812,16 +60837,21 @@
  {
   "id": 2114,
   "title": "Master 2017–2026 Q660",
-  "scenario": "Intracranial bleeding in hemophilia without inhibitor — FFP, factor IX, factor VIII, cryo",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Intracranial bleeding in hemophilia without inhibitor",
+  "choices": {
+   "A": "FFP",
+   "B": "Factor IX",
+   "C": "Factor VIII",
+   "D": "Cryoprecipitate"
+  },
+  "correctAnswer": "C",
   "correctAnswerText": "Factor VIII",
-  "explanation": "Exam answer: Factor VIII\n\nKey point: Intracranial hemorrhage in hemophilia is a life-threatening bleed requiring immediate factor correction.",
+  "explanation": "Exam answer: C. Factor VIII\n\nKey point: Intracranial hemorrhage in hemophilia is a life-threatening bleed requiring immediate factor correction.",
   "references": [
    "The Harriet Lane Handbook, 2026, PDF page 532.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 811."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
