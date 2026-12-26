@@ -1,4 +1,4 @@
-const CACHE = "picu-exams-v103";
+const CACHE = "picu-exams-v104";
 const APP_SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
