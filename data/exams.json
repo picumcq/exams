@@ -3163,9 +3163,9 @@
    "B": "CT abdomen with contrast",
    "C": "Laparoscopy"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "FAST",
-  "explanation": null,
+  "correctAnswer": "B",
+  "correctAnswerText": "CT abdomen with contrast",
+  "explanation": "Exam answer: B. CT abdomen with contrast\n\nKey point: FAST only detects free intraperitoneal fluid — it does not identify the source. After stabilization, CT abdomen with contrast is the investigation that localizes the source of bleeding.",
   "references": [
    "ATLS 10e"
   ],
@@ -61925,9 +61925,9 @@
    "B": "CT abdomen with contrast",
    "C": "Laparoscopy"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "FAST",
-  "explanation": "Exam answer: A. FAST\n\nKey point: FAST for unstable patients; CT for stable.",
+  "correctAnswer": "B",
+  "correctAnswerText": "CT abdomen with contrast",
+  "explanation": "Exam answer: B. CT abdomen with contrast\n\nKey point: FAST only detects free intraperitoneal fluid — it does not identify the source. After stabilization, CT abdomen with contrast is the investigation that localizes the source of bleeding.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 2114  ·  ATLS 10e\n“Various reports note that sonography for abdominal trauma has a sensitivity of 55% to 86% and a specificity of 95% to 98% in adults. Sonography accurately identifies intraperitoneal free fluid, but it does not …”"
   ],
