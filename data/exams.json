@@ -12059,9 +12059,9 @@
    "B": "CVVHD",
    "C": "treat as neonatal sepsis"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "hemodialysis",
-  "explanation": null,
+  "correctAnswer": "B",
+  "correctAnswerText": "CVVHD",
+  "explanation": "Exam answer: B. CVVHD\n\nKey point: Ammonia 980 µmol/L is a dialyse-now emergency; in a neonate/small child use continuous CVVHD — continuous clearance without the rebound and haemodynamic swings of intermittent haemodialysis. Dialysis thresholds (UCD guideline): > 250 µmol/L rising despite drugs; > 500 µmol/L → dialyse without delay.",
   "references": [
    "Harriet Lane Handbook, 2026, PDF page 472.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 1420."
   ],
@@ -31636,9 +31636,9 @@
    "B": "CVVHD",
    "C": "Send metabolic screen"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Hemodialysis",
-  "explanation": null,
+  "correctAnswer": "B",
+  "correctAnswerText": "CVVHD",
+  "explanation": "Exam answer: B. CVVHD\n\nKey point: Ammonia 980 µmol/L is a dialyse-now emergency; in a neonate/small child use continuous CVVHD — continuous clearance without the rebound and haemodynamic swings of intermittent haemodialysis. Dialysis thresholds (UCD guideline): > 250 µmol/L rising despite drugs; > 500 µmol/L → dialyse without delay.",
   "references": [
    "Häberle UCD guideline revision 2019"
   ],
@@ -56058,9 +56058,9 @@
    "B": "CVVHD",
    "C": "treat as neonatal sepsis"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "hemodialysis",
-  "explanation": "Exam answer: a. hemodialysis\n\nKey point: Metabolic decompensation requires immediate catabolism reversal and toxin removal before the exact molecular diagnosis is complete.\n\nCalculation:\nDialysis thresholds (UCD guideline):\n> 250 µmol/L rising despite drugs\n> 500 µmol/L → dialyse without delay",
+  "correctAnswer": "B",
+  "correctAnswerText": "CVVHD",
+  "explanation": "Exam answer: B. CVVHD\n\nKey point: Ammonia 980 µmol/L is a dialyse-now emergency, and in a neonate/small child the modality is continuous — CVVHD clears ammonia continuously without the rebound and haemodynamic swings of intermittent haemodialysis. Metabolic decompensation requires immediate catabolism reversal and toxin removal before the exact molecular diagnosis is complete.\n\nCalculation:\nDialysis thresholds (UCD guideline):\n> 250 µmol/L rising despite drugs\n> 500 µmol/L → dialyse without delay",
   "references": [
    "Harriet Lane Handbook, 2026, PDF page 472.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 1420."
   ],
