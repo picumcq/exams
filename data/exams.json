@@ -31278,7 +31278,7 @@
  {
   "id": 1215,
   "title": "PICU Final 2022 Q48",
-  "scenario": "Post cardiac surgery, had had tachyarrhythmia, then given adenosine which shows what diagnosis? ECG showed before and after adenosine tachyarrhythmia which revealed atrial flutter",
+  "scenario": "Post cardiac surgery, had had tachyarrhythmia, then given adenosine which shows what diagnosis? ECG showed before and after adenosine tachyarrhythmia",
   "choices": {
    "A": "JET",
    "B": "Atrial fibrillation",
@@ -55604,7 +55604,7 @@
  {
   "id": 1944,
   "title": "Master 2017–2026 Q490",
-  "scenario": "Post cardiac surgery, had had tachyarrhythmia, then given adenosine which shows what diagnosis? ECG showed before and after adenosine tachyarrhythmia which revealed atrial flutter",
+  "scenario": "Post cardiac surgery, had had tachyarrhythmia, then given adenosine which shows what diagnosis? ECG showed before and after adenosine tachyarrhythmia",
   "choices": {
    "A": "JET",
    "B": "Atrial fibrillation",
