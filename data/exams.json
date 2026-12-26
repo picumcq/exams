@@ -27584,7 +27584,7 @@
  {
   "id": 1067,
   "title": "PICU Final 2023 Q137",
-  "scenario": "Norwood BT hypoxic on iNO: Decrease vent rate, decrease VR",
+  "scenario": "Norwood BT hypoxic on iNO: what to do?",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Decrease ventilator rate",
@@ -58645,7 +58645,7 @@
  {
   "id": 2044,
   "title": "Master 2017–2026 Q590",
-  "scenario": "Norwood BT hypoxic on iNO: Decrease vent rate, decrease VR",
+  "scenario": "Norwood BT hypoxic on iNO: what to do?",
   "choices": {},
   "correctAnswer": null,
   "correctAnswerText": "Decrease ventilator rate",
