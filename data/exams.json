@@ -16832,16 +16832,22 @@
  {
   "id": 650,
   "title": "PICU Final 2026 Q103",
-  "scenario": "PICU Final 2026 — Question 103",
-  "choices": {},
+  "scenario": "A 4-year-old child is admitted to the ICU with diffuse edema, oliguria and renal failure. There is laboratory confirmation of a recent infection with group A Streptococcus. Which of the following is the most likely critical complication that will need to be managed?",
+  "choices": {
+   "A": "Pericardial effusion",
+   "B": "Acute respiratory distress syndrome",
+   "C": "Renal vein thrombosis",
+   "D": "Hypertension",
+   "E": "Fulminant hepatic failure"
+  },
   "correctAnswer": "D",
   "correctAnswerText": "Hypertension",
-  "explanation": "Exam answer: D. Hypertension",
+  "explanation": "Exam answer: D. Hypertension\n\nKey point: After group A streptococcal infection, acute glomerulonephritis presents with edema and renal failure — hypertension is the critical complication to anticipate and manage.",
   "references": [
    "PREP ICU 2024, PDF p. 145."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2026",
   "category": "PICU Final 2026",
   "visuals": {
@@ -30374,14 +30380,16 @@
  {
   "id": 1164,
   "title": "PICU Final 2021 Q97",
-  "scenario": "PICU Final 2021 — Question 97",
-  "choices": {},
+  "scenario": "A-a gradient is abnormal in all these conditions except:",
+  "choices": {
+   "A": "Central hypoventilation"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Central hypoventilation",
-  "explanation": "Exam answer: A. Central hypoventilation",
+  "explanation": "Exam answer: A. Central hypoventilation\n\nKey point: Hypoventilation lowers PAO₂ and PaO₂ equally, so the A–a gradient stays normal; V/Q mismatch, shunt and diffusion limitation widen it.",
   "references": [],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2021",
   "category": "PICU Final 2021",
   "visuals": {
