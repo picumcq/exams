@@ -31801,9 +31801,9 @@
    "C": "MCV",
    "D": "Hib"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Pneumococcal polysaccharide",
-  "explanation": null,
+  "correctAnswer": "B",
+  "correctAnswerText": "Pneumococcal conjugate PC7",
+  "explanation": "Exam answer: B. Pneumococcal conjugate PC7\n\nKey point: Conjugation links the polysaccharide to a protein carrier, making the vaccine T-cell dependent — that is what generates memory B cells, a booster response, and protection in children under 2 years. The pure polysaccharide vaccine is T-independent: no immunological memory and a poor response under 2 years.",
   "references": [
    "CDC Pink Book"
   ],
@@ -56306,9 +56306,9 @@
    "C": "MCV",
    "D": "Hib"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Pneumococcal polysaccharide",
-  "explanation": "Exam answer: A. Pneumococcal polysaccharide\n\nKey point: Polysaccharide vaccines are T-independent: no booster response, poor in children under 2.",
+  "correctAnswer": "B",
+  "correctAnswerText": "Pneumococcal conjugate PC7",
+  "explanation": "Exam answer: B. Pneumococcal conjugate PC7\n\nKey point: Conjugation links the polysaccharide to a protein carrier, making the vaccine T-cell dependent — that is what generates memory B cells, a booster response, and protection in children under 2 years. The pure polysaccharide vaccine is T-independent: no immunological memory and a poor response under 2 years.",
   "references": [
    "CDC Pink Book"
   ],
