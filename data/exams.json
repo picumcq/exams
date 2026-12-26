@@ -425,9 +425,9 @@
    "C": "CT",
    "D": "G-CSF"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "CT",
-  "explanation": "Exam answer: C. CT\n\nKey point: A new seizure in a neutropenic post-chemotherapy child needs urgent neuroimaging to exclude hemorrhage, CNS infection or PRES (the recall's own note questioned PRES vs a medication effect).",
+  "correctAnswer": "A",
+  "correctAnswerText": "Antibiotics",
+  "explanation": "Exam answer: A. Antibiotics\n\nKey point: In a neutropenic post-chemotherapy child with a new seizure, empiric antibiotics are the marked first step. The recall's own handwritten note questioned PRES vs a medication effect as the cause of the seizure.",
   "references": [
    "The Harriet Lane Handbook, 2026, PDF page 519.; ELSO Red Book, 6th ed., PDF page 656."
   ],
@@ -60237,9 +60237,9 @@
    "C": "CT",
    "D": "G-CSF"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "CT",
-  "explanation": "Exam answer: C. CT\n\nKey point: A new seizure in a neutropenic post-chemotherapy child needs urgent neuroimaging to exclude hemorrhage, CNS infection or PRES (the recall's own note questioned PRES vs a medication effect).",
+  "correctAnswer": "A",
+  "correctAnswerText": "Antibiotics",
+  "explanation": "Exam answer: A. Antibiotics\n\nKey point: In a neutropenic post-chemotherapy child with a new seizure, empiric antibiotics are the marked first step. The recall's own handwritten note questioned PRES vs a medication effect as the cause of the seizure.",
   "references": [
    "The Harriet Lane Handbook, 2026, PDF page 519.; ELSO Red Book, 6th ed., PDF page 656."
   ],
