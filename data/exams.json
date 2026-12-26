@@ -64788,13 +64788,11 @@
    "A": "Defibrillation",
    "B": "Amiodarone only",
    "C": "↑ catecholamines",
-   "D": "↓ inotropes",
-   "E": "↑ sedation",
-   "F": "Cooling 35–36 °C"
+   "D": "↑ sedation, ↓ inotropes, Cooling 35–36 °C and correct electrolytes"
   },
   "correctAnswer": "D",
-  "correctAnswerText": "↓ inotropes",
-  "explanation": "Exam answer: D. ↓ inotropes\n\nKey point: Postoperative JET is usually automatic, not re-entrant. Catecholamine reduction, temperature control, electrolyte correction and sedation reduce automaticity; amiodarone may be needed.",
+  "correctAnswerText": "↑ sedation, ↓ inotropes, Cooling 35–36 °C and correct electrolytes",
+  "explanation": "Exam answer: D. ↑ sedation, ↓ inotropes, Cooling 35–36 °C and correct electrolytes\n\nKey point: Postoperative JET is usually automatic, not re-entrant. Catecholamine reduction, temperature control, electrolyte correction and sedation reduce automaticity; amiodarone may be needed.",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Postoperative JET, PDF p. 531-532"
   ],
