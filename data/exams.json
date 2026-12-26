@@ -3683,7 +3683,7 @@
   },
   "correctAnswer": "B",
   "correctAnswerText": "Epinephrine",
-  "explanation": null,
+  "explanation": "Exam answer: B. Epinephrine\n\nKey point: In this child's cold septic shock (capillary refill 4 s, hypotension, tachycardia), epinephrine is the recorded first-line vasoactive agent; SSC children's guidance chooses epinephrine or norepinephrine by physiology.",
   "references": [
    "Weiss SL et al. SSC pediatric guidelines, Pediatr Crit Care Med 2020"
   ],
@@ -62425,9 +62425,9 @@
    "C": "Dobutamine",
    "D": "Milrinone"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Norepinephrine",
-  "explanation": "Exam answer: A. Norepinephrine\n\nKey point: SSC 2020: epi or norepi chosen by physiology.",
+  "correctAnswer": "B",
+  "correctAnswerText": "Epinephrine",
+  "explanation": "Exam answer: B. Epinephrine\n\nKey point: In this child's cold septic shock (capillary refill 4 s, hypotension, tachycardia), epinephrine is the recorded first-line vasoactive agent; SSC children's guidance chooses epinephrine or norepinephrine by physiology.",
   "references": [
    "Rogers 5e, PDF p. 2625  ·  Weiss SL et al. SSC pediatric guidelines, Pediatr Crit Care Med 2020\n“If the shock state is not reversed with a dopamine dose of 10 μg/kg/min, it is recommended to transition to an epinephrine infusion in the setting of vasoconstrictive (cold) shock or central norepinephrine for …”"
   ],
