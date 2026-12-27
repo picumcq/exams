@@ -5769,9 +5769,9 @@
    "A": "EVD",
    "B": "Repeat CT brain after 3 days"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Repeat CT brain after 3 days",
-  "explanation": "Exam answer: B. Repeat CT brain after 3 days).",
+  "correctAnswer": "A",
+  "correctAnswerText": "EVD",
+  "explanation": "Exam answer: A. EVD\n\nKey point: Severe TBI (GCS 6) with intracranial bleeding on CT: an external ventricular drain gives ICP monitoring and therapeutic CSF drainage for raised ICP — BTF 2019 supports ICP monitoring in severe TBI.",
   "references": [
    "BTF pediatric TBI guidelines 2019"
   ],
@@ -43691,9 +43691,9 @@
    "A": "EVD",
    "B": "Repeat CT brain after 3 days"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Repeat CT brain after 3 days",
-  "explanation": "Exam answer: B. Repeat CT brain after 3 days\n\nKey point: BTF 2019 suggests ICP monitoring in severe TBI; early repeat CT is done for deterioration.",
+  "correctAnswer": "A",
+  "correctAnswerText": "EVD",
+  "explanation": "Exam answer: A. EVD\n\nKey point: Severe TBI (GCS 6) with intracranial bleeding on CT: an external ventricular drain gives ICP monitoring and therapeutic CSF drainage for raised ICP — BTF 2019 supports ICP monitoring in severe TBI.",
   "references": [
    "Rogers 5e, PDF p. 1886  ·  BTF pediatric TBI guidelines 2019\n“Children with severe TBI (GCS < 9) and a mass lesion should have the mass removed and, in many countries, an ICP monitor is inserted at the time of surgery.”"
   ],
