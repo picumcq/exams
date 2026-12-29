@@ -1,12 +1,14 @@
-const CACHE = "picu-exams-v117";
+const CACHE = "picu-exams-v118";
 const APP_SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(
-    caches.open(CACHE)
-      .then((c) => c.addAll(APP_SHELL))
-      .then(() => self.skipWaiting())
-  );
+  // No skipWaiting: the new worker waits until the user taps "Update now"
+  // in the app, so a session is never interrupted mid-question.
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(APP_SHELL)));
+});
+
+self.addEventListener("message", (e) => {
+  if (e.data && e.data.type === "SKIP_WAITING") self.skipWaiting();
 });
 
 self.addEventListener("activate", (e) => {
