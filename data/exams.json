@@ -14887,8 +14887,8 @@
    "B": "Hyperventilate",
    "C": "CT brain"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Give mannitol bolus",
+  "correctAnswer": "B",
+  "correctAnswerText": "Hyperventilate",
   "explanation": null,
   "references": [
    "PREP ICU 2024, PDF p. 10."
@@ -63094,9 +63094,9 @@
    "B": "Hyperventilate",
    "C": "CT brain"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Give mannitol bolus",
-  "explanation": "Exam answer: A. Give mannitol bolus\n\nKey point: Secure the airway for GCS 8 or less while preventing hypoxemia and hypotension.",
+  "correctAnswer": "B",
+  "correctAnswerText": "Hyperventilate",
+  "explanation": "Exam answer: B. Hyperventilate\n\nKey point: Secure the airway for GCS 8 or less while preventing hypoxemia and hypotension.",
   "references": [
    "PREP ICU 2024, PDF p. 10."
   ],
