@@ -28601,7 +28601,7 @@
   },
   "correctAnswer": "A",
   "correctAnswerText": "GBS intubation indication",
-  "explanation": "Exam answer: GBS intubation indication",
+  "explanation": "Intubation indications / respiratory failure risk\n\nClassic 20–30–40 rule:\n- Vital capacity <20 mL/kg.\n- MIP (maximum inspiratory pressure) <30 cmH₂O, equivalent to NIF weaker than −30 cmH₂O.\n- MEP (maximum expiratory pressure) <40 cmH₂O: weak expiratory muscles and cough.\nOther warning signs: rapidly progressive weakness, severe bulbar dysfunction, ineffective cough / inability to clear secretions, respiratory distress, declining serial vital capacity, hypoxemia or hypercapnia.\n\nExam pearl: do not wait for hypercapnia. The thresholds predict respiratory failure and are not automatic standalone intubation criteria.",
   "references": [
    "EAN/PNS Guillain–Barré syndrome guideline; Fuhrman & Zimmerman, 6e, ch. 68"
   ],
