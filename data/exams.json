@@ -25550,8 +25550,8 @@
    "C": "increase inspiratory time",
    "D": "Increase inspiratory6 ps"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Change mode to PRVC",
+  "correctAnswer": "C",
+  "correctAnswerText": "increase inspiratory time",
   "explanation": null,
   "references": [
    "PALICC-2 executive summary; Fuhrman & Zimmerman, 6e, ch. 54"
@@ -54244,9 +54244,9 @@
    "C": "increase inspiratory time",
    "D": "Increase inspiratory6 ps"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Change mode to PRVC",
-  "explanation": "Exam answer: B- Change mode to PRVC\n\nKey point: For flow-cycled PSV, increasing the cycling-off percentage generally shortens inspiratory time. The setting is ventilator-specific.",
+  "correctAnswer": "C",
+  "correctAnswerText": "increase inspiratory time",
+  "explanation": "Exam answer: C. increase inspiratory time\n\nKey point: For flow-cycled PSV, increasing the cycling-off percentage generally shortens inspiratory time. The setting is ventilator-specific.",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 911  ·  PALICC-2 executive summary; Fuhrman & Zimmerman, 6e, ch. 54\n“Asynchrony During Cycling Cycling asynchrony occurs when the patient’s desire to exhale and ventilator cycling criteria are mismatched. Premature cycling refers to the ventilator terminating inspiration while the patient is still maintaining an inspiratory …”"
   ],
