@@ -31592,8 +31592,8 @@
    "C": "↑ Cycling time",
    "D": "↑ Rise time"
   },
-  "correctAnswer": "B",
-  "correctAnswerText": "Shift back to PRVC",
+  "correctAnswer": "C",
+  "correctAnswerText": "↑ Cycling time",
   "explanation": "Read the pressure/flow waveforms and correct the asynchrony (trigger, rise time or cycling) before abandoning the trial",
   "references": [
    "2023 deck Q20/Q89; Fuhrman & Zimmerman, 6e, ch. 41"
