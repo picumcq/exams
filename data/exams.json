@@ -24573,9 +24573,9 @@
    "A": "EMG",
    "B": "Stool toxin"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "EMG.",
-  "explanation": "Exam answer: A. EMG.\n\nStool (or serum) botulinum toxin/C",
+  "correctAnswer": "B",
+  "correctAnswerText": "Stool toxin",
+  "explanation": "Exam answer: B. Stool toxin\n\nStool (or serum) botulinum toxin/C",
   "references": [
    "CDC botulism guidance"
   ],
@@ -47796,9 +47796,9 @@
    "A": "EMG",
    "B": "Stool toxin"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "EMG",
-  "explanation": "Exam answer: A. EMG\n\nStool (or serum) botulinum toxin/C\n\nKey point: Inserted PREP Q25 answer A: electromyography as the most appropriate test.",
+  "correctAnswer": "B",
+  "correctAnswerText": "Stool toxin",
+  "explanation": "Exam answer: B. Stool toxin\n\nStool (or serum) botulinum toxin/C\n\nKey point: Inserted PREP Q25 answer A: electromyography as the most appropriate test.",
   "references": [
    "CDC botulism guidance\n“Detection of toxin in patient's serum, stool, or suspected food confirms the diagnosis.”"
   ],
