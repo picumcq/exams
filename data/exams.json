@@ -8412,9 +8412,9 @@
    "A": "Septic emboli",
    "B": "↑ Inotrope (vasopressor-induced ischemia)"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Septic emboli",
-  "explanation": "Exam answer: A. Septic emboli).\n\nMost often vasopressor-induced ischemia with DIC/purpura fulminans",
+  "correctAnswer": "B",
+  "correctAnswerText": "↑ Inotrope (vasopressor-induced ischemia)",
+  "explanation": "Exam answer: B. ↑ Inotrope (vasopressor-induced ischemia)\n\nMost often vasopressor-induced ischemia with DIC/purpura fulminans",
   "references": [
    "Fuhrman & Zimmerman, 6e (sepsis); SSC children 2026"
   ],
@@ -44454,9 +44454,9 @@
    "A": "Septic emboli",
    "B": "↑ Inotrope (vasopressor-induced ischemia)"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Septic emboli",
-  "explanation": "Exam answer: A. Septic emboli\n\nMost often vasopressor-induced ischemia with DIC/purpura fulminans\n\nKey point: High-dose vasoconstrictors and microthrombosis compromise digital perfusion.",
+  "correctAnswer": "B",
+  "correctAnswerText": "↑ Inotrope (vasopressor-induced ischemia)",
+  "explanation": "Exam answer: B. ↑ Inotrope (vasopressor-induced ischemia)\n\nMost often vasopressor-induced ischemia with DIC/purpura fulminans\n\nKey point: High-dose vasoconstrictors and microthrombosis compromise digital perfusion.",
   "references": [
    "Fuhrman & Zimmerman, 6e (sepsis); SSC children 2026"
   ],
