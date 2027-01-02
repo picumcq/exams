@@ -7065,15 +7065,20 @@
   "id": 249,
   "title": "PICU Final 2018 Q27",
   "scenario": "Hepatic failure — grade of hepatic encephalopathy.",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": null,
+  "choices": {
+   "A": "Grade I hepatic encephalopathy",
+   "B": "Grade II hepatic encephalopathy",
+   "C": "Grade III hepatic encephalopathy",
+   "D": "Grade IV hepatic encephalopathy"
+  },
+  "correctAnswer": "C",
+  "correctAnswerText": "Grade III hepatic encephalopathy",
   "explanation": "Recall only. Key point: West Haven grades: I mild confusion",
   "references": [
    "Fuhrman & Zimmerman, 6e"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2018",
   "category": "PICU Final 2018",
   "visuals": {
@@ -7365,15 +7370,20 @@
   "id": 260,
   "title": "PICU Final 2018 Q38",
   "scenario": "Mean arterial pressure calculation (SBP and DBP given).",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": null,
+  "choices": {
+   "A": "70",
+   "B": "55",
+   "C": "86",
+   "D": "63"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "70",
   "explanation": "Recall only. Key point: MAP ≈ DBP + (SBP − DBP)/3",
   "references": [
    "Fuhrman & Zimmerman, 6e"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2018",
   "category": "PICU Final 2018",
   "visuals": {
@@ -8496,15 +8506,18 @@
   "id": 302,
   "title": "PICU Final 2018 Q80",
   "scenario": "Medical error.",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": null,
+  "choices": {
+   "A": "Full Disclosure to the family",
+   "B": "Refer to morbidity committee"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Full Disclosure to the family",
   "explanation": "Recall only. Key point: Disclose, apologise, report and analyse (see item 32)",
   "references": [
    "AAP disclosure of adverse events policy 2016"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2018",
   "category": "PICU Final 2018",
   "visuals": {
@@ -18893,15 +18906,19 @@
   "id": 709,
   "title": "PICU Promotion 2022 Q43",
   "scenario": "TPN, 20 kg: D20% 30 mL/h, Intralipid 20% 10 mL/h. Calculate the non-protein calories.",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": null,
+  "choices": {
+   "A": "52.5 kcal\\kg",
+   "B": "48.5 kcal\\kg",
+   "C": "30 kcal\\kg"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "48.5 kcal\\kg",
   "explanation": "Recall only. Key point: ≈ 970 kcal/day (≈ 48 kcal/kg/day)",
   "references": [
    "Fuhrman & Zimmerman, 6e, parenteral nutrition"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2022",
   "category": "PICU Promotion 2022",
   "visuals": {
@@ -20979,15 +20996,19 @@
   "id": 783,
   "title": "PICU Final 2017 Q12",
   "scenario": "Guillain–Barré syndrome — indication for intubation.",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": null,
+  "choices": {
+   "A": "Vital capacity <30 mL/kg",
+   "B": "NIF > -30 cmH2O",
+   "C": "Normal ABG"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "NIF > -30 cmH2O",
   "explanation": "Recall only. Key point: VC < 15–20 mL/kg, MIP weaker than −20 to −30 cm H₂O, bulbar dysfunction, rising PaCO₂",
   "references": [
    "Fuhrman & Zimmerman, 6e (neuromuscular)"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2017",
   "category": "PICU Final 2017",
   "visuals": {
@@ -25694,11 +25715,14 @@
   "title": "PICU Final 2023 Q25",
   "scenario": "scenario ; patient on Ecmo , Pre-membranous pressure high, post membranous Normal Next step",
   "choices": {
-   "A": "No option marked."
+   "A": "Albumin bolus and increase flow",
+   "B": "Decrease flow",
+   "C": "Change circuit",
+   "D": "Increase flow"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "No option marked.",
-  "explanation": "Exam answer: No option marked.",
+  "correctAnswer": "C",
+  "correctAnswerText": "Change circuit",
+  "explanation": "Exam answer: C. Change circuit",
   "references": [
    "ELSO pediatric respiratory ECMO guideline; Fuhrman & Zimmerman, 6e, ch. 56"
   ],
@@ -37407,15 +37431,19 @@
   "id": 1399,
   "title": "PICU Promotion 2021 Q43",
   "scenario": "TPN, 20 kg: D20% 30 mL/h, 20% lipid 10 mL/h. Calculate the non-protein calories.",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": null,
+  "choices": {
+   "A": "52.5 kcal\\kg",
+   "B": "48.5 kcal\\kg",
+   "C": "30 kcal\\kg"
+  },
+  "correctAnswer": "B",
+  "correctAnswerText": "48.5 kcal\\kg",
   "explanation": "Recall only. Key point: ≈ 970 kcal/day (≈ 48 kcal/kg/day)",
   "references": [
    "Fuhrman & Zimmerman, 6e, parenteral nutrition"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2021",
   "category": "PICU Promotion 2021",
   "visuals": {
@@ -38609,15 +38637,19 @@
   "id": 1441,
   "title": "PICU Promotion 2021 Q85",
   "scenario": "Chest US: A-lines",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": null,
+  "choices": {
+   "A": "A lines with bat sign",
+   "B": "A lines with sinusoidal wave",
+   "C": "B lines"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "A lines with bat sign",
   "explanation": "A-lines with lung sliding (bat sign) = normally aerated lung",
   "references": [
    "Fuhrman & Zimmerman, 6e, point-of-care ultrasound"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2021",
   "category": "PICU Promotion 2021",
   "visuals": {
