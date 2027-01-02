@@ -8728,7 +8728,7 @@
  {
   "id": 310,
   "title": "PICU Final 2024 Q2",
-  "scenario": "9 months old fall down, CT brain and fundoscopy go with child abuse , what is true: Bridging vein rupture",
+  "scenario": "9 months old fall down, CT brain and fundoscopy go with child abuse , what is true:",
   "choices": {
    "A": "Bridging vein rupture"
   },
@@ -8794,7 +8794,7 @@
  {
   "id": 312,
   "title": "PICU Final 2024 Q4",
-  "scenario": "Patient is on daily dressing post burn after that she developed increase PIP , what management. Open dressing around chest.",
+  "scenario": "Patient is on daily dressing post burn after that she developed increase PIP , what management.",
   "choices": {
    "A": "Open dressing around chest"
   },
@@ -8925,7 +8925,7 @@
  {
   "id": 316,
   "title": "PICU Final 2024 Q8",
-  "scenario": "Patient with Gastroenteritis, dehydrated, respond to fluid, Lab: Na 115, developed seizures aborted by one dose of lorazepam, then again developed another seizure, next step? 3% NACL 3-5 ml / kg",
+  "scenario": "Patient with Gastroenteritis, dehydrated, respond to fluid, Lab: Na 115, developed seizures aborted by one dose of lorazepam, then again developed another seizure, next step?",
   "choices": {
    "A": "3% NaCl 3–5 mL/kg"
   },
@@ -8957,7 +8957,7 @@
  {
   "id": 317,
   "title": "PICU Final 2024 Q9",
-  "scenario": "Patient post craniopharingioma resection developed UOP 6ml/kg/hr, dehydrated Na 130, what the management.? Normal saline and supplement Na.",
+  "scenario": "Patient post craniopharingioma resection developed UOP 6ml/kg/hr, dehydrated Na 130, what the management.?",
   "choices": {
    "A": "Normal saline and supplement Na"
   },
@@ -8989,7 +8989,7 @@
  {
   "id": 318,
   "title": "PICU Final 2024 Q10",
-  "scenario": "Post neurosurgery repaired Na 134, and increase UOP: Cerebral salt wasting.",
+  "scenario": "Post neurosurgery repaired Na 134, and increase UOP:",
   "choices": {
    "A": "Cerebral salt wasting"
   },
@@ -11096,7 +11096,7 @@
  {
   "id": 382,
   "title": "PICU Final 2024 Q74",
-  "scenario": "post Norwood , sat 95 % , what to do ? decrease fio2 to 0.21",
+  "scenario": "post Norwood , sat 95 % , what to do ?",
   "choices": {
    "A": "Reduce FiO2 to 0.21."
   },
@@ -12155,7 +12155,7 @@
  {
   "id": 415,
   "title": "PICU Final 2024 Q107",
-  "scenario": "Echo in patient with DCM IVC dilated and fixed",
+  "scenario": "Echo in patient with DCM",
   "choices": {
    "A": "Dilated and fixed IVC."
   },
@@ -17586,7 +17586,7 @@
  {
   "id": 660,
   "title": "PICU Final 2026 Q113",
-  "scenario": "Status Asthmaticus on IV Salbutamol, IV MgSO4, IV Aminophylline, CXR SHOWS hyperinflated lungs and small heart. Developed hypotension and tachypnea; Lung over-distension led to decrease venous return",
+  "scenario": "Status Asthmaticus on IV Salbutamol, IV MgSO4, IV Aminophylline, CXR SHOWS hyperinflated lungs and small heart. Developed hypotension and tachypnea",
   "choices": {
    "A": "Lung over-distension led to decrease venous return"
   },
@@ -25979,7 +25979,7 @@
  {
   "id": 964,
   "title": "PICU Final 2023 Q34",
-  "scenario": "Neonate intubated in OR due to Respiratory distress After intubation has a wheeze CXR cT angio showed vascular ring Options Most likely will require Tracheostomy",
+  "scenario": "Neonate intubated in OR due to Respiratory distress After intubation has a wheeze CXR cT angio showed vascular ring",
   "choices": {
    "A": "Will most likely require tracheostomy."
   },
