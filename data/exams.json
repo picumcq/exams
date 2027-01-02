@@ -2497,6 +2497,13 @@
      "label": "",
      "caption": "PICU Promotion 2025 · Q8"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/promotion-2025-q8-5661790bcaba-fig.jpg",
+     "label": "",
+     "caption": "PICU Promotion 2025 · Q8"
+    }
    ]
   }
  },
@@ -4852,6 +4859,13 @@
      "label": "",
      "caption": "PICU Promotion 2025 · Q89"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/promotion-2025-q89-cf5852ef579d-fig.jpg",
+     "label": "",
+     "caption": "PICU Promotion 2025 · Q89"
+    }
    ]
   }
  },
@@ -5082,6 +5096,13 @@
      "label": "",
      "caption": "PICU Promotion 2025 · Q97"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/promotion-2025-q97-27fba9647212-fig.jpg",
+     "label": "",
+     "caption": "PICU Promotion 2025 · Q97"
+    }
    ]
   }
  },
@@ -5303,6 +5324,13 @@
    "explanation": [
     {
      "src": "images/exams/promotion-2018-q2-3140a31bef24.jpg",
+     "label": "",
+     "caption": "PICU Promotion 2018 · Q2"
+    }
+   ],
+   "question": [
+    {
+     "src": "images/exams/promotion-2018-q2-3140a31bef24-fig.jpg",
      "label": "",
      "caption": "PICU Promotion 2018 · Q2"
     }
@@ -10921,6 +10949,13 @@
      "label": "",
      "caption": "PICU Final 2024 · Q68"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/final-2024-q68-9a6bf472575e-fig.jpg",
+     "label": "",
+     "caption": "PICU Final 2024 · Q68"
+    }
    ]
   }
  },
@@ -11053,6 +11088,13 @@
     },
     {
      "src": "images/exams/final-2024-q72-2c24ab5190d5.jpg",
+     "label": "",
+     "caption": "PICU Final 2024 · Q72"
+    }
+   ],
+   "question": [
+    {
+     "src": "images/exams/final-2024-q72-2c24ab5190d5-fig.jpg",
      "label": "",
      "caption": "PICU Final 2024 · Q72"
     }
@@ -15453,6 +15495,13 @@
    "explanation": [
     {
      "src": "images/exams/final-2026-q11-11f5203c4d00.jpg",
+     "label": "",
+     "caption": "PICU Final 2026 · Q11"
+    }
+   ],
+   "question": [
+    {
+     "src": "images/exams/final-2026-q11-11f5203c4d00-fig.jpg",
      "label": "",
      "caption": "PICU Final 2026 · Q11"
     }
@@ -21280,6 +21329,13 @@
      "label": "",
      "caption": "PICU Final 2017 · Q22"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/final-2017-q22-d501279dfe7b-fig.jpg",
+     "label": "",
+     "caption": "PICU Final 2017 · Q22"
+    }
    ]
   }
  },
@@ -22784,6 +22840,13 @@
      "label": "",
      "caption": "PICU Promotion 2019 · Q9"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/promotion-2019-q9-d217fb4b40a9-fig.jpg",
+     "label": "",
+     "caption": "PICU Promotion 2019 · Q9"
+    }
    ]
   }
  },
@@ -22814,6 +22877,13 @@
    "explanation": [
     {
      "src": "images/exams/promotion-2019-q10-2aa0ab9205d9.jpg",
+     "label": "",
+     "caption": "PICU Promotion 2019 · Q10"
+    }
+   ],
+   "question": [
+    {
+     "src": "images/exams/promotion-2019-q10-2aa0ab9205d9-fig.jpg",
      "label": "",
      "caption": "PICU Promotion 2019 · Q10"
     }
@@ -24740,6 +24810,13 @@
      "label": "",
      "caption": "PICU Promotion 2019 · Q80"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/promotion-2019-q80-26a8c082f2a3-fig.jpg",
+     "label": "",
+     "caption": "PICU Promotion 2019 · Q80"
+    }
    ]
   }
  },
@@ -25188,6 +25265,13 @@
      "label": "",
      "caption": "PICU Final 2023 · Q6"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/final-2023-q6-44c6af75e3b3-fig.jpg",
+     "label": "",
+     "caption": "PICU Final 2023 · Q6"
+    }
    ]
   }
  },
@@ -25563,36 +25647,6 @@
      "src": "images/exams/final-2023-q19-1d6e2d346164.jpg",
      "label": "",
      "caption": "PICU Final 2023 · Q19"
-    }
-   ]
-  }
- },
- {
-  "id": 950,
-  "title": "PICU Final 2023 Q20",
-  "scenario": "pt shifted to pressure support in trial for extubation has increase work of breathing and asynchrony with vent , not comfortable ps 12 , peep 5 , inspiratory time Next step",
-  "choices": {
-   "A": "Give Sedation and analgesia",
-   "B": "Change mode to PRVC",
-   "C": "increase inspiratory time",
-   "D": "Increase inspiratory6 ps"
-  },
-  "correctAnswer": "C",
-  "correctAnswerText": "increase inspiratory time",
-  "explanation": null,
-  "references": [
-   "PALICC-2 executive summary; Fuhrman & Zimmerman, 6e, ch. 54"
-  ],
-  "sourceNotes": [],
-  "answerOnly": false,
-  "source": "PICU Final 2023",
-  "category": "PICU Final 2023",
-  "visuals": {
-   "explanation": [
-    {
-     "src": "images/exams/final-2023-q20-05b92ae6b956.jpg",
-     "label": "",
-     "caption": "PICU Final 2023 · Q20"
     }
    ]
   }
@@ -26304,6 +26358,13 @@
    "explanation": [
     {
      "src": "images/exams/final-2023-q44-df4d68facd70.jpg",
+     "label": "",
+     "caption": "PICU Final 2023 · Q44"
+    }
+   ],
+   "question": [
+    {
+     "src": "images/exams/final-2023-q44-df4d68facd70-fig.jpg",
      "label": "",
      "caption": "PICU Final 2023 · Q44"
     }
@@ -27649,6 +27710,11 @@
      "src": "images/exams/final-2023-q89-6ba3d6337cac.jpg",
      "label": "",
      "caption": "PICU Final 2023 · Q89"
+    },
+    {
+     "src": "images/exams/final-2023-q20-05b92ae6b956.jpg",
+     "label": "",
+     "caption": "PICU Final 2023 · Q20"
     }
    ]
   }
@@ -27799,6 +27865,13 @@
    "explanation": [
     {
      "src": "images/exams/final-2023-q94-9e683ce1ffa8.jpg",
+     "label": "",
+     "caption": "PICU Final 2023 · Q94"
+    }
+   ],
+   "question": [
+    {
+     "src": "images/exams/final-2023-q94-9e683ce1ffa8-fig.jpg",
      "label": "",
      "caption": "PICU Final 2023 · Q94"
     }
@@ -28129,6 +28202,13 @@
      "label": "",
      "caption": "PICU Final 2023 · Q105"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/final-2023-q105-2ea5208771c4-fig.jpg",
+     "label": "",
+     "caption": "PICU Final 2023 · Q105"
+    }
    ]
   }
  },
@@ -28331,6 +28411,13 @@
    "explanation": [
     {
      "src": "images/exams/final-2023-q112-c44e9005dfc4.jpg",
+     "label": "",
+     "caption": "PICU Final 2023 · Q112"
+    }
+   ],
+   "question": [
+    {
+     "src": "images/exams/final-2023-q112-c44e9005dfc4-fig.jpg",
      "label": "",
      "caption": "PICU Final 2023 · Q112"
     }
@@ -32813,6 +32900,13 @@
    "explanation": [
     {
      "src": "images/exams/final-2022-q54-479bdfab84ad.jpg",
+     "label": "",
+     "caption": "PICU Final 2022 · Q54"
+    }
+   ],
+   "question": [
+    {
+     "src": "images/exams/final-2022-q54-479bdfab84ad-fig.jpg",
      "label": "",
      "caption": "PICU Final 2022 · Q54"
     }
@@ -39876,7 +39970,13 @@
      "caption": ""
     }
    ],
-   "question": []
+   "question": [
+    {
+     "src": "images/exams/master-2017-2026-q566-9d7154d908b1-fig.jpg",
+     "label": "",
+     "caption": "Final 2024 · Q68"
+    }
+   ]
   },
   "appearedIn": [
    "Final 2017 · Q24",
@@ -47328,6 +47428,13 @@
      "label": "",
      "caption": ""
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/master-2017-2026-q213-ecace7196faf-fig.jpg",
+     "label": "",
+     "caption": ""
+    }
    ]
   },
   "appearedIn": [
@@ -48010,6 +48117,13 @@
      "label": "",
      "caption": "Promotion 2019  ·  Q80"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/master-2017-2026-q232-c3e53832816f-fig.jpg",
+     "label": "",
+     "caption": "Promotion 2025  ·  Q89"
+    }
    ]
   },
   "appearedIn": [
@@ -48391,6 +48505,13 @@
      "src": "images/exams/master-2017-2026-q243-2c0b69f4e242.jpg",
      "label": "Reference image",
      "caption": "Approaches to the internal jugular vein.  Fuhrman & Zimmerman 6e, Fig. 14.4 (PDF p. 185)"
+    }
+   ],
+   "question": [
+    {
+     "src": "images/exams/master-2017-2026-q243-2c0b69f4e242-fig.jpg",
+     "label": "",
+     "caption": "Final 2020  ·  Q6"
     }
    ]
   },
@@ -53508,6 +53629,13 @@
      "label": "Reference image",
      "caption": "ECG findings observed with hyperkalemia.  Rogers 5e, Fig. 77.19 (PDF p. 2354)"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/master-2017-2026-q306-eb1d209854f0-fig.jpg",
+     "label": "",
+     "caption": "Promotion 2025  ·  Q24"
+    }
    ]
   },
   "appearedIn": [
@@ -54302,51 +54430,19 @@
      "label": "Reference image",
      "caption": "Schematic representation of the airway pressure waveform over time during volume control ventilation.  Fuhrman & Zimmerman 6e, Fig. 50.3 (PDF p. 811)"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/master-2017-2026-q403-24f85b18c7ef-fig.jpg",
+     "label": "",
+     "caption": "Final 2023  ·  Q88"
+    }
    ]
   },
   "appearedIn": [
    "Final 2021 · Q93",
    "Final 2023 · Q88",
    "Final 2025 · Q58"
-  ]
- },
- {
-  "id": 1858,
-  "title": "Master 2017–2026 Q404",
-  "scenario": "pt shifted to pressure support in trial for extubation has increase work of breathing and asynchrony with vent , not comfortable ps 12 , peep 5 , inspiratory time Next step",
-  "choices": {
-   "A": "Give Sedation and analgesia",
-   "B": "Change mode to PRVC",
-   "C": "increase inspiratory time",
-   "D": "Increase inspiratory6 ps"
-  },
-  "correctAnswer": "C",
-  "correctAnswerText": "increase inspiratory time",
-  "explanation": "Exam answer: C. increase inspiratory time\n\nKey point: For flow-cycled PSV, increasing the cycling-off percentage generally shortens inspiratory time. The setting is ventilator-specific.",
-  "references": [
-   "Fuhrman & Zimmerman 6e, PDF p. 911  ·  PALICC-2 executive summary; Fuhrman & Zimmerman, 6e, ch. 54\n“Asynchrony During Cycling Cycling asynchrony occurs when the patient’s desire to exhale and ventilator cycling criteria are mismatched. Premature cycling refers to the ventilator terminating inspiration while the patient is still maintaining an inspiratory …”"
-  ],
-  "sourceNotes": [],
-  "answerOnly": false,
-  "source": "Master 2017–2026",
-  "category": "Master 2017–2026",
-  "visuals": {
-   "explanation": [
-    {
-     "src": "images/exams/master-2017-2026-q404-ffd1547f1caf.jpg",
-     "label": "",
-     "caption": "Final 2023  ·  Q20"
-    },
-    {
-     "src": "images/exams/master-2017-2026-q404-33ed906da8e7.jpg",
-     "label": "",
-     "caption": "Final 2021  ·  Q94"
-    }
-   ]
-  },
-  "appearedIn": [
-   "Final 2021 · Q94",
-   "Final 2023 · Q20"
   ]
  },
  {
@@ -59590,6 +59686,13 @@
      "label": "Reference image",
      "caption": "A 3-month-old girl with double aortic arch who presented with stridor.  Pediatric Thoracic Imaging (2018), Fig. 3.52 (PDF p. 588)"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/master-2017-2026-q559-68d533cec9df-fig.jpg",
+     "label": "",
+     "caption": "Final 2023  ·  Q112"
+    }
    ]
   },
   "appearedIn": [
@@ -59865,11 +59968,22 @@
      "src": "images/exams/master-2017-2026-q569-33346a2fe02c.jpg",
      "label": "",
      "caption": ""
+    },
+    {
+     "src": "images/exams/master-2017-2026-q404-ffd1547f1caf.jpg",
+     "label": "",
+     "caption": "Final 2023  ·  Q20"
+    },
+    {
+     "src": "images/exams/master-2017-2026-q404-33ed906da8e7.jpg",
+     "label": "",
+     "caption": "Final 2021  ·  Q94"
     }
    ]
   },
   "appearedIn": [
-   "Final 2023 · Q89"
+   "Final 2023 · Q89",
+   "Final 2021 · Q94"
   ]
  },
  {
@@ -64371,6 +64485,13 @@
      "src": "images/exams/master-2017-2026-q709-8a38926c0d23.jpg",
      "label": "Reference image",
      "caption": "Spectral Doppler image of an atrial septal defect in a patient with hypoplastic left heart syndrome indicating a mean left-to-right…  Fuhrman & Zimmerman 6e, Fig. 29.5 (PDF p. 437)"
+    }
+   ],
+   "question": [
+    {
+     "src": "images/exams/master-2017-2026-q709-8a38926c0d23-fig.jpg",
+     "label": "",
+     "caption": ""
     }
    ]
   },
