@@ -27439,6 +27439,13 @@
      "label": "",
      "caption": "PICU Final 2023 · Q82"
     }
+   ],
+   "question": [
+    {
+     "src": "images/exams/final-2023-q82-graph.jpg",
+     "label": "",
+     "caption": "PICU Final 2023 · Q82"
+    }
    ]
   }
  },
@@ -39816,11 +39823,12 @@
   "title": "Master 2017–2026 Q24",
   "scenario": "10 y , asthma patient , ventilated , rate 16 , Peep 5 , pic of ETco2 ( do not go to the baseline ) intervention ?",
   "choices": {
-   "A": "decrease vent rate"
+   "A": "Decrease PEEP",
+   "B": "Decrease RR"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Decrease ventilator rate",
-  "explanation": "Exam answer: Decrease ventilator rate\n\nKey point: Status asthmaticus ventilation prioritizes complete exhalation and avoidance of dynamic hyperinflation.\n\nCalculation:\nI:E with RR 12 and Ti 1 s → cycle 5 s → Te 4 s (1:4)",
+  "correctAnswer": "B",
+  "correctAnswerText": "Decrease RR",
+  "explanation": "Exam answer: B. Decrease RR\n\nKey point: Status asthmaticus ventilation prioritizes complete exhalation and avoidance of dynamic hyperinflation.\n\nCalculation:\nI:E with RR 12 and Ti 1 s → cycle 5 s → Te 4 s (1:4)",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 1441.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 745."
   ],
