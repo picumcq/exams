@@ -16297,8 +16297,8 @@
    "B": "Tracranial US",
    "C": "jugular venous saturation"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "NIRS",
+  "correctAnswer": "B",
+  "correctAnswerText": "Tracranial US",
   "explanation": null,
   "references": [
    "PREP ICU 2024, PDF p. 10."
