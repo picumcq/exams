@@ -8559,8 +8559,13 @@
  {
   "id": 314,
   "title": "PICU Final 2024 Q6",
-  "scenario": "Delirium score:",
-  "choices": {},
+  "scenario": "Patient post Wilm's tumor resection, extubated after 5 days and noted to be agitated and not acting as himself and family concern about his neurological status, what to do:",
+  "choices": {
+   "A": "reintubation",
+   "B": "give sedation",
+   "C": "calculate delirium score",
+   "D": "head imaging"
+  },
   "correctAnswer": "C",
   "correctAnswerText": "calculate delirium score",
   "explanation": "Exam answer: C. calculate delirium score",
@@ -8568,7 +8573,7 @@
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 2383.; Critical Care Handbook reference file, PDF page 333."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -52935,13 +52940,16 @@
  {
   "id": 1863,
   "title": "Master 2017–2026 Q409",
-  "scenario": "Delirium picture — next step:",
+  "scenario": "Patient post Wilm's tumor resection, extubated after 5 days and noted to be agitated and not acting as himself and family concern about his neurological status, what to do:",
   "choices": {
-   "A": "Calculate a delirium score"
+   "A": "reintubation",
+   "B": "give sedation",
+   "C": "calculate delirium score",
+   "D": "head imaging"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Calculate a delirium score",
-  "explanation": "Exam answer: A. Calculate a delirium score\n\nKey point: Hypoactive delirium is missed without routine screening; scores guide trigger review.\n\nCalculation:\nCAPD ≥ 9 → delirium",
+  "correctAnswer": "C",
+  "correctAnswerText": "calculate delirium score",
+  "explanation": "Exam answer: C. calculate delirium score\n\nKey point: Hypoactive delirium is missed without routine screening; scores guide trigger review.\n\nCalculation:\nCAPD ≥ 9 → delirium",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 2383.; Critical Care Handbook reference file, PDF page 333."
   ],
