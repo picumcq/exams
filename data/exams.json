@@ -2942,7 +2942,10 @@
   "id": 105,
   "title": "PICU Promotion 2025 Q25",
   "scenario": "a medication error occurred when a nurse administered the wrong drug because two drugs had very similar appearance and labeling. best action to prevent recurrence?",
-  "choices": {},
+  "choices": {
+   "A": "Label high-alert medications with tall-man",
+   "B": "Increase staff supervision"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Label high-alert medications with tall-man",
   "explanation": "Exam answer: A. Label high-alert medications with tall-man",
@@ -2950,7 +2953,7 @@
    "ISMP; JCI IPSG"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -2996,7 +2999,10 @@
   "id": 107,
   "title": "PICU Promotion 2025 Q27",
   "scenario": "child after CVL in right subclavian vein sudden dyspnea ,tachycardia and cyanosis, o2 decrease to 82 despite 100 % fio2 what is the next immediate step?",
-  "choices": {},
+  "choices": {
+   "A": "Chest xray to confirm position",
+   "B": "Needle decompression in right side"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "Needle decompression in right side",
   "explanation": "Exam answer: B. Needle decompression in right side",
@@ -3004,7 +3010,7 @@
    "ATLS 10e"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -3021,7 +3027,12 @@
   "id": 108,
   "title": "PICU Promotion 2025 Q28",
   "scenario": "Liver cirrhosis with upper GI bleeding on several drugs (octreotide, sedation) — readings of hyperglycaemia. Why?",
-  "choices": {},
+  "choices": {
+   "A": "octreotide",
+   "B": "Fentanyl",
+   "C": "Abx",
+   "D": "Reflex Response"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Octreotide",
   "explanation": "Exam answer: A. Octreotide",
@@ -3029,7 +3040,7 @@
    "Fuhrman & Zimmerman, 6e"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -3650,7 +3661,12 @@
   "id": 130,
   "title": "PICU Promotion 2025 Q50",
   "scenario": "7-month-old post-VSD repair with tachycardia, high CVP, cool extremities. Next step?",
-  "choices": {},
+  "choices": {
+   "A": "Hold sedation",
+   "B": "Start milrinone",
+   "C": "Start NE",
+   "D": "Give 10 ml NS bolus"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "Start milrinone",
   "explanation": "Exam answer: B. Start milrinone",
@@ -3658,7 +3674,7 @@
    "Hoffman TM et al. PRIMACORP, Circulation 2003"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -3705,7 +3721,10 @@
   "id": 132,
   "title": "PICU Promotion 2025 Q52",
   "scenario": "case of myasthenia gravis patient had viral illness before then came with severe distress and cyanosis next step?",
-  "choices": {},
+  "choices": {
+   "A": "Increase pyridostigmine",
+   "B": "Intubate and start IVIG"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "Intubate and start IVIG",
   "explanation": "Exam answer: B. Intubate and start IVIG",
@@ -3713,7 +3732,7 @@
    "Fuhrman & Zimmerman, 6e, neuromuscular disease"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -3759,7 +3778,10 @@
   "id": 134,
   "title": "PICU Promotion 2025 Q54",
   "scenario": "case of recurrent seizures despitee lorazepam and phenytoin, phenobarbitone. What is Next therapy?",
-  "choices": {},
+  "choices": {
+   "A": "Continuous midazolam infusion",
+   "B": "Topamax"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Continuous midazolam infusion",
   "explanation": "Exam answer: A. Continuous midazolam infusion",
@@ -3767,7 +3789,7 @@
    "Brophy GM et al. NCS status epilepticus guideline 2012"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -4276,7 +4298,10 @@
   "id": 152,
   "title": "PICU Promotion 2025 Q72",
   "scenario": "A 3 year-old case of fever, headache, skin rash, neck stiffness, normal platelets and coagulation profile:",
-  "choices": {},
+  "choices": {
+   "A": "Start antibiotics immediately, if LP and CT needed to be delayed",
+   "B": "Wait for ct then do LP"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Start antibiotics immediately, if LP and CT needed to be delayed",
   "explanation": "Exam answer: A. Start antibiotics immediately, if LP and CT needed to be delayed",
@@ -4284,7 +4309,7 @@
    "Tunkel AR et al. IDSA meningitis 2004"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -4301,15 +4326,19 @@
   "id": 153,
   "title": "PICU Promotion 2025 Q73",
   "scenario": "Toxic Shock Syndrome with group A streptococcus , what best abx ?",
-  "choices": {},
+  "choices": {
+   "A": "vancomycin ceftriaxone clindamycin",
+   "B": "Clindamycin, Gentamicin, Flagyl",
+   "C": "Vancomycin, Tazocin"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Vancomycin, ceftriaxone, clindamycin",
-  "explanation": "Exam answer: Vancomycin, ceftriaxone, clindamycin",
+  "explanation": "Exam answer: A. Vancomycin, ceftriaxone, clindamycin",
   "references": [
    "Stevens DL et al. IDSA SSTI 2014"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -4326,7 +4355,10 @@
   "id": 154,
   "title": "PICU Promotion 2025 Q74",
   "scenario": "Acetaminophen and NAC:",
-  "choices": {},
+  "choices": {
+   "A": "Early start within 8 hours reduce mortality from hepatotoxicity",
+   "B": "NAC IV more effective than oral"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Early start within 8 hours reduce mortality from hepatotoxicity",
   "explanation": "Exam answer: A. Early start within 8 hours reduce mortality from hepatotoxicity",
@@ -4334,7 +4366,7 @@
    "Fuhrman & Zimmerman, 6e, acetaminophen"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -4405,7 +4437,10 @@
   "id": 157,
   "title": "PICU Promotion 2025 Q77",
   "scenario": "NPO for OR, drank water 4 hours ago:",
-  "choices": {},
+  "choices": {
+   "A": "Proceed for the procedure without delay",
+   "B": "Delay procedure for another 3 hours"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Proceed for the procedure without delay",
   "explanation": "Exam answer: A. Proceed for the procedure without delay",
@@ -4413,7 +4448,7 @@
    "ASA fasting guideline 2023"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -4459,7 +4494,10 @@
   "id": 159,
   "title": "PICU Promotion 2025 Q79",
   "scenario": "7 years old case of SCD with ACS his Hb 8.8:",
-  "choices": {},
+  "choices": {
+   "A": "Exchange transfusion",
+   "B": "Simple transfusion"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Exchange transfusion",
   "explanation": "Exam answer: A. Exchange transfusion\n\nHb 8.8 is near the 9–10 limit, so exchange avoids hyperviscosity in severe/progressive ACS",
@@ -4467,7 +4505,7 @@
    "NHLBI SCD expert panel 2014; ASH 2020"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -4658,7 +4696,10 @@
   "id": 166,
   "title": "PICU Promotion 2025 Q86",
   "scenario": "Patient on pacemaker, AAI stands for:",
-  "choices": {},
+  "choices": {
+   "A": "Pacing, Sensing, inhibition",
+   "B": "Sensing, pacing, inhibition"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Pacing, Sensing, inhibition",
   "explanation": "Exam answer: A. Pacing, Sensing, inhibition",
@@ -4666,7 +4707,7 @@
    "NASPE/BPEG code"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -4683,7 +4724,10 @@
   "id": 167,
   "title": "PICU Promotion 2025 Q87",
   "scenario": "Scenario of abdominal compartment in liver failure patient with high PIP and uop 0.5ml\\kg\\h with rising creatinine , and abdomen xray shows huge ascites , what is best management?",
-  "choices": {},
+  "choices": {
+   "A": "Drain ascites",
+   "B": "Conservative"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Drain ascites",
   "explanation": "Exam answer: A. Drain ascites",
@@ -4691,7 +4735,7 @@
    "WSACS 2013"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -4761,7 +4805,10 @@
   "id": 170,
   "title": "PICU Promotion 2025 Q90",
   "scenario": "Effect of PPV on LV?",
-  "choices": {},
+  "choices": {
+   "A": "Decrease LV transmural pressure",
+   "B": "Increase LV preload"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Decrease LV transmural pressure",
   "explanation": "Exam answer: A. Decrease LV transmural pressure",
@@ -4769,7 +4816,7 @@
    "Fuhrman & Zimmerman, 6e"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -4816,7 +4863,10 @@
   "id": 172,
   "title": "PICU Promotion 2025 Q92",
   "scenario": "The patient most llikely at risk of tumor lysis?",
-  "choices": {},
+  "choices": {
+   "A": "Burkitt",
+   "B": "PreB ALL WBC150"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Burkitt",
   "explanation": "Exam answer: A. Burkitt",
@@ -4824,7 +4874,7 @@
    "Cairo MS et al. TLS 2010"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -4928,15 +4978,20 @@
   "id": 176,
   "title": "PICU Promotion 2025 Q96",
   "scenario": "10 y old with DKA with drowsy but saturation and other vital maintained what to do ?",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Intubation",
+   "B": "IV mannitol",
+   "C": "Urgent CT brain",
+   "D": "Start glucose infusion"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "IV mannitol",
-  "explanation": "Exam answer: A. IV mannitol",
+  "explanation": "Exam answer: B. IV mannitol",
   "references": [
    "ISPAD 2022 DKA"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2025",
   "category": "PICU Promotion 2025",
   "visuals": {
@@ -5166,15 +5221,18 @@
   "id": 185,
   "title": "PICU Promotion 2018 Q2",
   "scenario": "This finding in the hand of the patient (picture) is a side effect of which medication?",
-  "choices": {},
+  "choices": {
+   "A": "IV phenytoin",
+   "B": "IV vancomycin"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "IV phenytoin",
-  "explanation": "Exam answer: A. IV phenytoin).",
+  "explanation": "Exam answer: A. IV phenytoin",
   "references": [
    "Fuhrman & Zimmerman, 6e (pharmacology)"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2018",
   "category": "PICU Promotion 2018",
   "visuals": {
@@ -5542,15 +5600,18 @@
   "id": 199,
   "title": "PICU Promotion 2018 Q16",
   "scenario": "Sickle cell disease with acute chest syndrome; Hb around 8 — management:",
-  "choices": {},
+  "choices": {
+   "A": "Exchange transfusion",
+   "B": "Simple transfusion"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Exchange transfusion",
-  "explanation": "Exam answer: A. Exchange transfusion).\n\nSimple transfusion is usually first when Hb is low (≈ 8)",
+  "explanation": "Exam answer: A. Exchange transfusion\n\nSimple transfusion is usually first when Hb is low (≈ 8)",
   "references": [
    "NHLBI sickle cell expert panel 2014"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2018",
   "category": "PICU Promotion 2018",
   "visuals": {
@@ -5567,15 +5628,21 @@
   "id": 200,
   "title": "PICU Promotion 2018 Q17",
   "scenario": "Epigastric abdominal pain (pancreatitis scenario) — which lab?",
-  "choices": {},
-  "correctAnswer": "B",
+  "choices": {
+   "A": "Amylase",
+   "B": "Troponin",
+   "C": "BNP",
+   "D": "Coagulation",
+   "E": "Lipase"
+  },
+  "correctAnswer": "E",
   "correctAnswerText": "Lipase",
-  "explanation": "Exam answer: B. Lipase).",
+  "explanation": "Exam answer: E. Lipase",
   "references": [
    "INSPPIRE pediatric pancreatitis definitions 2012"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2018",
   "category": "PICU Promotion 2018",
   "visuals": {
@@ -5961,15 +6028,18 @@
   "id": 214,
   "title": "PICU Promotion 2018 Q31",
   "scenario": "Epidural hemorrhage — which clinical sign do you fear the most?",
-  "choices": {},
+  "choices": {
+   "A": "Unequal pupils",
+   "B": "Paresis of left leg"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Unequal pupils",
-  "explanation": "Exam answer: A. Unequal pupils).",
+  "explanation": "Exam answer: A. Unequal pupils",
   "references": [
    "BTF pediatric TBI guidelines 2019"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2018",
   "category": "PICU Promotion 2018",
   "visuals": {
@@ -6086,15 +6156,20 @@
   "id": 219,
   "title": "PICU Promotion 2018 Q36",
   "scenario": "In the ER with weak pulses and VT (ECG picture); given 0.5 J/kg synchronized cardioversion, not improving — what next?",
-  "choices": {},
-  "correctAnswer": "B",
+  "choices": {
+   "A": "Defibrillation 2J/kg",
+   "B": "Defibrillation 4J/kg",
+   "C": "Synchronized cardioversion 0.25 J/kg",
+   "D": "Synchronized cardioversion 2 J/kg"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "Synchronized cardioversion 2 J/kg",
-  "explanation": "Exam answer: B. Synchronized cardioversion 2 J/kg).",
+  "explanation": "Exam answer: D. Synchronized cardioversion 2 J/kg",
   "references": [
    "PALS 2025"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2018",
   "category": "PICU Promotion 2018",
   "visuals": {
@@ -6448,7 +6523,10 @@
   "id": 233,
   "title": "PICU Final 2018 Q11",
   "scenario": "Sickle cell disease, acute chest syndrome, Hb 9, ventilated — management:",
-  "choices": {},
+  "choices": {
+   "A": "Exchange transfusion",
+   "B": "Simple transfusion"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Exchange transfusion",
   "explanation": "Exam answer: A. Exchange transfusion",
@@ -6456,7 +6534,7 @@
    "NHLBI sickle cell expert panel 2014; ASH 2020"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2018",
   "category": "PICU Final 2018",
   "visuals": {
@@ -6771,15 +6849,18 @@
   "id": 245,
   "title": "PICU Final 2018 Q23",
   "scenario": "Pneumonia, deteriorating — next step:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "CPAP",
+   "B": "NIMV"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "NIMV",
-  "explanation": "Exam answer: A. NIMV).",
+  "explanation": "Exam answer: B. NIMV",
   "references": [
    "PALICC-2 2023"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2018",
   "category": "PICU Final 2018",
   "visuals": {
@@ -6899,15 +6980,21 @@
   "id": 250,
   "title": "PICU Final 2018 Q28",
   "scenario": "Pancreatitis scenario — most specific lab:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Amylase",
+   "B": "Troponin",
+   "C": "BNP",
+   "D": "Coagulation",
+   "E": "Lipase"
+  },
+  "correctAnswer": "E",
   "correctAnswerText": "Lipase",
-  "explanation": "Exam answer: A. Lipase).",
+  "explanation": "Exam answer: E. Lipase",
   "references": [
    "INSPPIRE pediatric pancreatitis definitions 2012"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2018",
   "category": "PICU Final 2018",
   "visuals": {
@@ -7281,15 +7368,20 @@
   "id": 265,
   "title": "PICU Final 2018 Q43",
   "scenario": "Liver failure — best neuromuscular blocker:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Rocuronium",
+   "B": "Vecuronium",
+   "C": "Pancuronium",
+   "D": "Atracurium"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "Atracurium",
-  "explanation": "Exam answer: A. Atracurium).",
+  "explanation": "Exam answer: D. Atracurium",
   "references": [
    "SCCM neuromuscular blockade guideline 2016"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2018",
   "category": "PICU Final 2018",
   "visuals": {
@@ -7966,15 +8058,20 @@
   "id": 292,
   "title": "PICU Final 2018 Q70",
   "scenario": "Warm septic shock with ↓ BP:",
-  "choices": {},
+  "choices": {
+   "A": "Norepinephrine",
+   "B": "Epinephrine",
+   "C": "Dopamine",
+   "D": "Isoproterenol"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Norepinephrine",
-  "explanation": "Exam answer: A. Norepinephrine).",
+  "explanation": "Exam answer: A. Norepinephrine",
   "references": [
    "Surviving Sepsis Campaign children 2026"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2018",
   "category": "PICU Final 2018",
   "visuals": {
@@ -8749,15 +8846,20 @@
   "id": 320,
   "title": "PICU Final 2024 Q12",
   "scenario": "Calculate MAP 70",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "70",
+   "B": "55",
+   "C": "86",
+   "D": "63"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "70",
-  "explanation": "Exam answer: 70",
+  "explanation": "Exam answer: A. 70",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 379.; Harriet Lane Handbook, 2026, PDF page 219."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -8844,15 +8946,18 @@
   "id": 323,
   "title": "PICU Final 2024 Q15",
   "scenario": "Patient with respiratory failure secondary to pneumonia, intubated with size 4 uncuffed ETT, blood gas show respiratory acidosis, flow volume loop given , what to do next :",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Change ETT upgrade.",
+   "B": "Be sure ballon is inflated or ruptured."
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Change ETT upgrade",
-  "explanation": "Exam answer: Change ETT upgrade\n\nIf a major leak prevents effective ventilation after position and circuit checks, replace or upsize the tube using an age-appropriate cuffed ETT and monitor cuff pressure",
+  "explanation": "Exam answer: A. Change ETT upgrade\n\nIf a major leak prevents effective ventilation after position and circuit checks, replace or upsize the tube using an age-appropriate cuffed ETT and monitor cuff pressure",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 692.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 2249."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -9065,15 +9170,21 @@
   "id": 330,
   "title": "PICU Final 2024 Q22",
   "scenario": "After blunt Truma , patient presented with epigastric pain ( CT-scan : pancreatitis) what is the most important test:",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Amylase",
+   "B": "Troponin",
+   "C": "BNP",
+   "D": "Coagulation",
+   "E": "Lipase"
+  },
+  "correctAnswer": "E",
   "correctAnswerText": "Lipase",
-  "explanation": "Exam answer: Lipase",
+  "explanation": "Exam answer: E. Lipase",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 3092.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 2546."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -9788,15 +9899,18 @@
   "id": 352,
   "title": "PICU Final 2024 Q44",
   "scenario": "Patient post cardiac Surgery on milirenone , heparin and aspirin , developed shock and stroke , Lab showed PTT 140, Axial ct brain 3 levels with extensive hyper dense area, what do next:",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Stop heparin",
+   "B": "Start tpa"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Stop heparin",
-  "explanation": "Exam answer: Stop heparin",
+  "explanation": "Exam answer: A. Stop heparin",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 1227.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 1597."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -10185,15 +10299,18 @@
   "id": 364,
   "title": "PICU Final 2024 Q56",
   "scenario": "Post adenotonsilectmy had hypoxia immediately post extubation, what is the cause",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Negative pressure pulmonary edema.",
+   "B": "Aspiration"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Negative-pressure pulmonary edema",
-  "explanation": "Exam answer: Negative-pressure pulmonary edema",
+  "explanation": "Exam answer: A. Negative-pressure pulmonary edema",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 216.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2401."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -10284,15 +10401,18 @@
   "id": 367,
   "title": "PICU Final 2024 Q59",
   "scenario": "Scenario of DKA patient lab improved, potassium borderline",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Decrease fluid rate",
+   "B": "Add potassium in IV fluid"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "Add potassium in IV fluid",
-  "explanation": "Exam answer: Add potassium in IV fluid",
+  "explanation": "Exam answer: B. Add potassium in IV fluid",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 1485.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 3231."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -10483,15 +10603,18 @@
   "id": 374,
   "title": "PICU Final 2024 Q66",
   "scenario": "post cardiac surgery , extubated with respiratory distress ( vedio of vocal cord showing unilateral paralysis ) the reason :",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "left recurrent laryngeal nerve injury",
+   "B": "Rt recurrent laryngeal nerve injury"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Left recurrent laryngeal nerve injury",
-  "explanation": "Exam answer: Left recurrent laryngeal nerve injury",
+  "explanation": "Exam answer: A. Left recurrent laryngeal nerve injury",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 135.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 759."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -11043,15 +11166,20 @@
   "id": 391,
   "title": "PICU Final 2024 Q83",
   "scenario": "most common infection transmitted by PRBCs viral -bacterial",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "viral",
+   "B": "Bacterial",
+   "C": "Protozoal",
+   "D": "Fungal"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "Bacterial",
-  "explanation": "Exam answer: Bacterial\n\nWith modern viral screening, bacterial contamination remains the most immediate infectious hazard of cellular blood components",
+  "explanation": "Exam answer: B. Bacterial\n\nWith modern viral screening, bacterial contamination remains the most immediate infectious hazard of cellular blood components",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 842.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 1628."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -11347,15 +11475,19 @@
   "id": 401,
   "title": "PICU Final 2024 Q93",
   "scenario": "patient with trauma , CXR ARDS , desaturating , pathophysiology ? intrapulmonary shunting",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Intrapulmonary shunt",
+   "B": "VQ mismatch",
+   "C": "Hypoventilation"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Intrapulmonary shunt",
-  "explanation": "Exam answer: a. Intrapulmonary shunt",
+  "explanation": "Exam answer: A. Intrapulmonary shunt",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 86.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 788."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -11818,15 +11950,20 @@
   "id": 417,
   "title": "PICU Final 2024 Q109",
   "scenario": "An 11-year-old boy with hemophilia A sustains significant chest wall trauma in a motor vehicle collision. After thoracostomy for a right pneumothorax, he has bloody output from the chest tube. He has received transfusions multiple times in the past and is known to have inhibitors to factor VIII. Which of the following treatments should be administered?",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Cryoprecipitate",
+   "B": "Factor XI concentrate",
+   "C": "Recombinant factor VIIa",
+   "D": "Fresh frozen plasma"
+  },
+  "correctAnswer": "C",
   "correctAnswerText": "recombinant factor VIIa",
-  "explanation": "Exam answer: A- recombinant factor VIIa",
+  "explanation": "Exam answer: C. recombinant factor VIIa",
   "references": [
    "Harriet Lane Handbook, 2026, PDF page 532.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 811."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -12754,11 +12891,14 @@
   "title": "PICU Promotion 2026 Q1",
   "scenario": "2-year-old on TPN, admitted to PICU after 60 ml/kg fluids: warm, flash CRT, BP 80/28.",
   "choices": {
-   "A": "Norepinephrine"
+   "A": "Norepinephrine",
+   "B": "Epinephrine",
+   "C": "Dopamine",
+   "D": "Isoproterenol"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Norepinephrine",
-  "explanation": "Exam answer: Norepinephrine",
+  "explanation": "Exam answer: A. Norepinephrine",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Vasoactive agents, PDF p. 481; SSC pediatric sepsis guideline 2026 — vasoactive and resuscitation recommendations"
   ],
@@ -13264,11 +13404,15 @@
   "title": "PICU Promotion 2026 Q26",
   "scenario": "Abha → Jeddah: FiO2 required (PAO2 formula) (exact same question on 2025)",
   "choices": {
-   "A": "0.52"
+   "A": "0.27",
+   "B": "0.37",
+   "C": "0.47",
+   "D": "0.52",
+   "E": "0.67"
   },
-  "correctAnswer": "A",
+  "correctAnswer": "D",
   "correctAnswerText": "0.52",
-  "explanation": "Exam answer: 0.52",
+  "explanation": "Exam answer: D. 0.52",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5e, Alveolar gas equation, PDF p. 769"
   ],
@@ -13365,11 +13509,14 @@
   "title": "PICU Promotion 2026 Q31",
   "scenario": "Graph.",
   "choices": {
-   "A": "Flow asynchrony"
+   "A": "Decrease airway resistance",
+   "B": "Increase lung compliance",
+   "C": "Flow asynchrony",
+   "D": "Agitation"
   },
-  "correctAnswer": "A",
+  "correctAnswer": "C",
   "correctAnswerText": "Flow asynchrony",
-  "explanation": "Exam answer: Flow asynchrony",
+  "explanation": "Exam answer: C. Flow asynchrony",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Patient–ventilator asynchrony, PDF p. 910-911"
   ],
@@ -13569,11 +13716,14 @@
   "title": "PICU Promotion 2026 Q41",
   "scenario": "5-year-old with severe TBI → intubated → HTN. CT: shift + fracture.",
   "choices": {
-   "A": "Urgent neurosurgical intervention"
+   "A": "Urgent neurosurgical intervention",
+   "B": "Urgent MRI brain",
+   "C": "Repeat CT after 3 days",
+   "D": "Discuss DNR with parents"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Urgent neurosurgical intervention",
-  "explanation": "Exam answer: Urgent neurosurgical intervention",
+  "explanation": "Exam answer: A. Urgent neurosurgical intervention",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Traumatic brain injury, PDF p. 2077-2079,2087"
   ],
@@ -13588,11 +13738,14 @@
   "title": "PICU Promotion 2026 Q42",
   "scenario": "ICP waveform with P2 higher than P1.",
   "choices": {
-   "A": "Poor brain compliance"
+   "A": "Poor brain compliance",
+   "B": "EVD malposition",
+   "C": "High CVP",
+   "D": "High ICP"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Poor brain compliance",
-  "explanation": "Exam answer: Poor brain compliance",
+  "explanation": "Exam answer: A. Poor brain compliance",
   "references": [
    "SCCM Comprehensive Critical Care: Pediatric, 3e (2025), PDF pp. 417,1061"
   ],
@@ -13695,11 +13848,12 @@
   "title": "PICU Promotion 2026 Q47",
   "scenario": "CT of epidural haematoma in a 2-year-old: irritability + twitching. Most concerning?",
   "choices": {
-   "A": "Unequal pupils"
+   "A": "Unequal pupils",
+   "B": "Paresis of left leg"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Unequal pupils",
-  "explanation": "Exam answer: Unequal pupils",
+  "explanation": "Exam answer: A. Unequal pupils",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, TBI and epidural hematoma, PDF p. 2077,1067"
   ],
@@ -13819,11 +13973,12 @@
   "title": "PICU Promotion 2026 Q53",
   "scenario": "Purple glove picture asking about possible causative agent Renal, fluids and electrolytes",
   "choices": {
-   "A": "IV phenytoin"
+   "A": "IV phenytoin",
+   "B": "IV vancomycin"
   },
   "correctAnswer": "A",
   "correctAnswerText": "IV phenytoin",
-  "explanation": "Exam answer: IV phenytoin",
+  "explanation": "Exam answer: A. IV phenytoin",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Phenytoin adverse effects, PDF p. 1106"
   ],
@@ -14377,11 +14532,12 @@
   "title": "PICU Promotion 2026 Q80",
   "scenario": "Umra → lethargy + FHx malignant hyperthermia which sign most likely going with diagnosis",
   "choices": {
-   "A": "Dark urine"
+   "A": "Dark urine",
+   "B": "Hemiparesis"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Dark urine",
-  "explanation": "Exam answer: Dark urine",
+  "explanation": "Exam answer: A. Dark urine",
   "references": [
    "Fuhrman & Zimmerman, Pediatric Critical Care, 6e, Exertional heat illness and rhabdomyolysis, PDF p. 2309"
   ],
@@ -14772,11 +14928,14 @@
   "title": "PICU Promotion 2026 Q100",
   "scenario": "MAP calculation.",
   "choices": {
-   "A": "70"
+   "A": "70",
+   "B": "55",
+   "C": "86",
+   "D": "63"
   },
   "correctAnswer": "A",
   "correctAnswerText": "70",
-  "explanation": "Exam answer: 70",
+  "explanation": "Exam answer: A. 70",
   "references": [
    "SCCM Comprehensive Critical Care: Pediatric, 3e (2025), Invasive arterial pressure monitoring, PDF p. 1343"
   ],
@@ -15047,7 +15206,10 @@
   "id": 560,
   "title": "PICU Final 2026 Q13",
   "scenario": "Patient with epidural hematoma CT present what is the most worrisome sign",
-  "choices": {},
+  "choices": {
+   "A": "Unequal pupils",
+   "B": "Paresis of left leg"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Unequal pupils",
   "explanation": "Exam answer: A. Unequal pupils",
@@ -15055,7 +15217,7 @@
    "PREP ICU 2024, PDF p. 92."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2026",
   "category": "PICU Final 2026"
  },
@@ -15512,15 +15674,18 @@
   "id": 583,
   "title": "PICU Final 2026 Q36",
   "scenario": "Trauma patient with chest contusion CXr provided in RDS what is the diagnosis:",
-  "choices": {},
-  "correctAnswer": "B",
+  "choices": {
+   "A": "Blast lung injury",
+   "B": "ruptured mediastinal mass"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Blast lung injury",
-  "explanation": "Exam answer: B. Blast lung injury",
+  "explanation": "Exam answer: A. Blast lung injury",
   "references": [
    "PREP ICU 2024, PDF p. 78."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2026",
   "category": "PICU Final 2026",
   "visuals": {
@@ -15763,15 +15928,18 @@
   "id": 594,
   "title": "PICU Final 2026 Q47",
   "scenario": "patient came with leg swelling blister with spreading redness , high fever , significant pain , lower extremities loss sensation ( necrotizing fasciitis) Abx started ,what to do",
-  "choices": {},
+  "choices": {
+   "A": "I & D for Culture",
+   "B": "Exploratory & fasciotomy"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "Exploratory & fasciotomy",
-  "explanation": "Exam answer: B.Exploratory & fasciotomy",
+  "explanation": "Exam answer: B. Exploratory & fasciotomy",
   "references": [
    "PREP ICU 2024, PDF p. 27."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2026",
   "category": "PICU Final 2026"
  },
@@ -16188,15 +16356,18 @@
   "id": 614,
   "title": "PICU Final 2026 Q67",
   "scenario": "Child after CVL in right sub-clavian vien sudden dyspnea ,tacycardia and cyanosis, o2 decrease to 82 despit 100 % fio2 with symetrical chest rise what is the next immediate step?",
-  "choices": {},
+  "choices": {
+   "A": "Chest xray to confirm position",
+   "B": "Needle decompression in right side"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "needle decompression in right side",
-  "explanation": "Exam answer: B- needle decompression in right side",
+  "explanation": "Exam answer: B. needle decompression in right side",
   "references": [
    "PREP ICU 2024, PDF p. 62."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2026",
   "category": "PICU Final 2026"
  },
@@ -18596,15 +18767,20 @@
   "id": 715,
   "title": "PICU Promotion 2022 Q49",
   "scenario": "Nephrotic syndrome on steroid weaning, fever not respond to antibiotics, intervention:",
-  "choices": {},
+  "choices": {
+   "A": "BAL start anti-fungal",
+   "B": "BAL start Septra",
+   "C": "BAL and Gentamicin",
+   "D": "Repeat cultures and wait"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "BAL start anti-fungal",
-  "explanation": "Exam answer: A. BAL start anti-fungal.\n\nLook for fungal or atypical infection (including PJP): imaging, BAL, and start antifungal therapy if fungal infection is likely",
+  "explanation": "Exam answer: A. BAL start anti-fungal\n\nLook for fungal or atypical infection (including PJP): imaging, BAL, and start antifungal therapy if fungal infection is likely",
   "references": [
    "Fuhrman & Zimmerman, 6e, infections in immunocompromised"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2022",
   "category": "PICU Promotion 2022",
   "visuals": {
@@ -19193,15 +19369,20 @@
   "id": 736,
   "title": "PICU Promotion 2022 Q70",
   "scenario": "Epidural bupivacaine toxicity, arrest and CPR Ongoing with epinephrine. What medication to give:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Norepinephrine",
+   "B": "Dopamine",
+   "C": "Dobutamine",
+   "D": "Lipid emulsion 20%"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "Lipid emulsion 20%",
-  "explanation": "Exam answer: A. Lipid emulsion 20%.",
+  "explanation": "Exam answer: D. Lipid emulsion 20%",
   "references": [
    "Neal JM et al. ASRA LAST checklist 2020"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2022",
   "category": "PICU Promotion 2022",
   "visuals": {
@@ -19502,15 +19683,18 @@
   "id": 747,
   "title": "PICU Promotion 2022 Q81",
   "scenario": "A 3 year-old case of fever, headache, skin rash, neck stiffness, normal platelets and coagulation profile:",
-  "choices": {},
+  "choices": {
+   "A": "Start antibiotics immediately, if LP and CT needed to be delayed",
+   "B": "Wait for ct then do LP"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Start antibiotics immediately, if LP and CT needed to be delayed",
-  "explanation": "Exam answer: A. Start antibiotics immediately, if LP and CT needed to be delayed.",
+  "explanation": "Exam answer: A. Start antibiotics immediately, if LP and CT needed to be delayed",
   "references": [
    "Tunkel AR et al. IDSA bacterial meningitis guideline 2004"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2022",
   "category": "PICU Promotion 2022",
   "visuals": {
@@ -19943,15 +20127,20 @@
   "id": 763,
   "title": "PICU Promotion 2022 Q97",
   "scenario": "Patient has upper GI bleeding, on octreotide, sedation. Has readings of hyperglycemia. Why;",
-  "choices": {},
+  "choices": {
+   "A": "octreotide",
+   "B": "Fentanyl",
+   "C": "Abx",
+   "D": "Reflex Response"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Octreotide",
-  "explanation": "Exam answer: A. Octreotide.",
+  "explanation": "Exam answer: A. Octreotide",
   "references": [
    "Fuhrman & Zimmerman, 6e, GI bleeding"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2022",
   "category": "PICU Promotion 2022",
   "visuals": {
@@ -19993,15 +20182,19 @@
   "id": 765,
   "title": "PICU Promotion 2022 Q99",
   "scenario": "Alkali ingestion with stridor;",
-  "choices": {},
+  "choices": {
+   "A": "Intubate with emergent tracheostomy",
+   "B": "Observe",
+   "C": "Steroid"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Intubate with emergent tracheostomy",
-  "explanation": "Exam answer: A. Intubate with emergent tracheostomy.",
+  "explanation": "Exam answer: A. Intubate with emergent tracheostomy",
   "references": [
    "Fuhrman & Zimmerman, 6e, caustic ingestion"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2022",
   "category": "PICU Promotion 2022",
   "visuals": {
@@ -21231,7 +21424,10 @@
   "id": 814,
   "title": "PICU Final 2017 Q43",
   "scenario": "Brain edema in a DKA patient (from articles):",
-  "choices": {},
+  "choices": {
+   "A": "Imaging if clinical symptoms",
+   "B": "Mannitol"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "Mannitol",
   "explanation": "Exam answer: B. Mannitol",
@@ -21239,7 +21435,7 @@
    "ISPAD 2022 DKA guideline"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2017",
   "category": "PICU Final 2017",
   "visuals": {
@@ -22282,15 +22478,18 @@
   "id": 854,
   "title": "PICU Promotion 2019 Q14",
   "scenario": "DKA with a clinical picture suggestive of brain edema — treatment:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Imaging if clinical symptoms",
+   "B": "Mannitol"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "Mannitol",
-  "explanation": "Exam answer: A. Mannitol",
+  "explanation": "Exam answer: B. Mannitol",
   "references": [
    "ISPAD 2022 DKA guideline"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2019",
   "category": "PICU Promotion 2019",
   "visuals": {
@@ -22488,15 +22687,19 @@
   "id": 862,
   "title": "PICU Promotion 2019 Q22",
   "scenario": "Catheterization: RV pressure > systemic, but PA pressure 25 and PCWP 12. Diagnosis:",
-  "choices": {},
-  "correctAnswer": "B",
+  "choices": {
+   "A": "Pulmonary stenosis",
+   "B": "Pulmonary hypertension",
+   "C": "VSD"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Pulmonary stenosis",
-  "explanation": "Exam answer: B. Pulmonary stenosis",
+  "explanation": "Exam answer: A. Pulmonary stenosis",
   "references": [
    "Fuhrman & Zimmerman, 6e"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2019",
   "category": "PICU Promotion 2019",
   "visuals": {
@@ -23117,15 +23320,20 @@
   "id": 885,
   "title": "PICU Promotion 2019 Q45",
   "scenario": "Neuromuscular blocker for a patient with renal failure:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Rocuronium",
+   "B": "Vecuronium",
+   "C": "Pancuronium",
+   "D": "Atracurium"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "Atracurium",
-  "explanation": "Exam answer: A. Atracurium",
+  "explanation": "Exam answer: D. Atracurium",
   "references": [
    "SCCM NMB guideline 2016"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2019",
   "category": "PICU Promotion 2019",
   "visuals": {
@@ -23650,7 +23858,12 @@
   "id": 906,
   "title": "PICU Promotion 2019 Q66",
   "scenario": "Leukemia with hyperphosphatemia, hyponatremia, K 4.5 and wide-complex tachycardia:",
-  "choices": {},
+  "choices": {
+   "A": "Calcium chloride",
+   "B": "Na",
+   "C": "Allopurinol",
+   "D": "Hemodialysis"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Calcium chloride",
   "explanation": "Exam answer: A. Calcium chloride",
@@ -23658,7 +23871,7 @@
    "Cairo TLS guideline 2010"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2019",
   "category": "PICU Promotion 2019",
   "visuals": {
@@ -24641,15 +24854,18 @@
   "id": 943,
   "title": "PICU Final 2023 Q13",
   "scenario": "pt admitted post gas explosion to the chest , have chest pain and hypoxia They give Cxr most likely cause:",
-  "choices": {},
+  "choices": {
+   "A": "Blast lung injury",
+   "B": "ruptured mediastinal mass"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Blast lung injury",
-  "explanation": "Exam answer: A- Blast lung injury",
+  "explanation": "Exam answer: A. Blast lung injury",
   "references": [
    "Pediatric traumatic hemorrhagic shock consensus; PALICC-2 executive summary; Fuhrman & Zimmerman, 6e, ch. 119"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -25169,15 +25385,18 @@
   "id": 962,
   "title": "PICU Final 2023 Q32",
   "scenario": "Pt with ESRD presented with volume overload and respiratory distress He is stable BP is high What is the mode of dialysis :",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "CCVHD",
+   "B": "Intermittent HD"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "Intermittent HD",
-  "explanation": "Exam answer: A-Intermittent HD",
+  "explanation": "Exam answer: B. Intermittent HD",
   "references": [
    "KDIGO acute kidney injury guideline; Fuhrman & Zimmerman, 6e, ch. 74"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -25284,15 +25503,20 @@
   "id": 966,
   "title": "PICU Final 2023 Q36",
   "scenario": "SCA with splenic sequestration received partial exchange PRBC Last HB 5.3 and hypotensive not improved Mangement :",
-  "choices": {},
+  "choices": {
+   "A": "Splenectomy",
+   "B": "Plasmapheresis",
+   "C": "Intravenous Immunoglobulins",
+   "D": "Continuous renal replacement therapy"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Splenectomy",
-  "explanation": "Exam answer: A- Splenectomy\n\nUrgently reassess resuscitation and obtain hematology and surgical input for refractory sequestration",
+  "explanation": "Exam answer: A. Splenectomy\n\nUrgently reassess resuscitation and obtain hematology and surgical input for refractory sequestration",
   "references": [
    "Updated APSA blunt liver and spleen injury guidelines; Fuhrman & Zimmerman, 6e, ch. 88"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -25309,15 +25533,18 @@
   "id": 967,
   "title": "PICU Final 2023 Q37",
   "scenario": "Case had urosepsis developed shock and ARDS resuscitated with fluids and given inotropes what is cause of hypoxia:",
-  "choices": {},
+  "choices": {
+   "A": "Pulmonary edema",
+   "B": "Hypoperfusion"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Pulmonary edema",
-  "explanation": "Exam answer: A- Pulmonary edema",
+  "explanation": "Exam answer: A. Pulmonary edema",
   "references": [
    "PALICC-2 executive summary; Surviving Sepsis Campaign in children 2026; Fuhrman & Zimmerman, 6e, ch. 48"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -25370,15 +25597,19 @@
   "id": 969,
   "title": "PICU Final 2023 Q39",
   "scenario": "Child with his grandmother found with bottle of medicine had decrease of LOC and bradypnea, HR 50 hypotensive hypoglycemic what kind of poisoning:",
-  "choices": {},
+  "choices": {
+   "A": "Beta blocker",
+   "B": "Calcium channel blocker",
+   "C": "Organophosphate"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Beta blocker",
-  "explanation": "Exam answer: A- Beta blocker",
+  "explanation": "Exam answer: A. Beta blocker",
   "references": [
    "AHA resuscitation in special circumstances 2025; Fuhrman & Zimmerman, 6e, ch. 126"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -25456,15 +25687,18 @@
   "id": 972,
   "title": "PICU Final 2023 Q42",
   "scenario": "Case of seizure lab showed Na 116 given 3 lorazepam what is the next:",
-  "choices": {},
+  "choices": {
+   "A": ". 3% hypertonic saline",
+   "B": "Phenobarbital"
+  },
   "correctAnswer": "A",
   "correctAnswerText": ". 3% hypertonic saline",
-  "explanation": "Exam answer: A-. 3% hypertonic saline",
+  "explanation": "Exam answer: A. . 3% hypertonic saline",
   "references": [
    "NICE acute symptomatic hyponatremia in children; Fuhrman & Zimmerman, 6e, ch. 71"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -25510,15 +25744,19 @@
   "id": 974,
   "title": "PICU Final 2023 Q44",
   "scenario": "15-month-old, recurrent skin infection biopsy showed non caseating granuloma (pathology picture) what is the DX:",
-  "choices": {},
+  "choices": {
+   "A": "CGD",
+   "B": "SCID",
+   "C": "Hyper IgM"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "CGD",
-  "explanation": "Exam answer: A- CGD",
+  "explanation": "Exam answer: A. CGD",
   "references": [
    "GeneReviews chronic granulomatous disease; Fuhrman & Zimmerman, 6e, ch. 103"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -25535,15 +25773,18 @@
   "id": 975,
   "title": "PICU Final 2023 Q45",
   "scenario": "Case of diarrhea and fever high ferritin COIVD PCR positive came in shock. Investigations showed leukopenia, thrombocytopenia, high D-dimer and ferritin. Image of aneurysm. What is the diagnosis:",
-  "choices": {},
+  "choices": {
+   "A": "MIS-C",
+   "B": "Kawasaki"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "MIS-C",
-  "explanation": "Exam answer: A- MIS-C\n\nMIS-C when timing and case criteria fit and competing diagnoses are assessed",
+  "explanation": "Exam answer: A. MIS-C\n\nMIS-C when timing and case criteria fit and competing diagnoses are assessed",
   "references": [
    "ACR MIS-C guidance, version 3; AHA Kawasaki disease scientific statement 2024; Fuhrman & Zimmerman, 6e, ch. 107"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -25589,15 +25830,18 @@
   "id": 977,
   "title": "PICU Final 2023 Q47",
   "scenario": "Case of fever look sick had conjunctivitis thrombocytosis high inflammatory marker COVID serology negative what is Rx",
-  "choices": {},
+  "choices": {
+   "A": "Azithromycin",
+   "B": "IVIG"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "IVIG",
-  "explanation": "Exam answer: B- IVIG",
+  "explanation": "Exam answer: B. IVIG",
   "references": [
    "AHA Kawasaki disease scientific statement 2024; ACR MIS-C guidance, version 3; Fuhrman & Zimmerman, 6e, ch. 107"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -25674,15 +25918,18 @@
   "id": 980,
   "title": "PICU Final 2023 Q50",
   "scenario": "patient known of short bowel syndrome admitted and started on TPN , clinically stable , Labs : Glucose : 5.5 , K:6 , Na : 140 what you will do next :",
-  "choices": {},
+  "choices": {
+   "A": "Stop TPN",
+   "B": "Start calcium chloride"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Stop TPN",
-  "explanation": "Exam answer: A- Stop TPN",
+  "explanation": "Exam answer: A. Stop TPN",
   "references": [
    "Royal Children's Hospital hyperkalemia guideline; Fuhrman & Zimmerman, 6e, ch. 71"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -25939,15 +26186,18 @@
   "id": 989,
   "title": "PICU Final 2023 Q59",
   "scenario": "3 days, cyanosis, deteriorated with saturation 75% what to do next :",
-  "choices": {},
+  "choices": {
+   "A": "Start prostaglandin",
+   "B": "Intubate"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Start prostaglandin",
-  "explanation": "Exam answer: A- Start prostaglandin",
+  "explanation": "Exam answer: A. Start prostaglandin",
   "references": [
    "AHA/AAP PALS guideline 2025; Fuhrman & Zimmerman, 6e, ch. 36"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -26220,15 +26470,18 @@
   "id": 999,
   "title": "PICU Final 2023 Q69",
   "scenario": "Patient with status epileptics , given 2 doses of lorazepam , what next :",
-  "choices": {},
+  "choices": {
+   "A": "fosphenytoin",
+   "B": "Phenobarbital"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "fosphenytoin",
-  "explanation": "Exam answer: A- fosphenytoin",
+  "explanation": "Exam answer: A. fosphenytoin",
   "references": [
    "ESETT age-group analysis, benzodiazepine-refractory status; Fuhrman & Zimmerman, 6e, ch. 64"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -26302,15 +26555,19 @@
   "id": 1002,
   "title": "PICU Final 2023 Q72",
   "scenario": "case of SCD presented with hemiplagia , management :",
-  "choices": {},
+  "choices": {
+   "A": "Exchange transfusion",
+   "B": "Simple transfusion",
+   "C": "Hydration"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Exchange transfusion",
-  "explanation": "Exam answer: A- Exchange transfusion",
+  "explanation": "Exam answer: A. Exchange transfusion",
   "references": [
    "ASH sickle cell cerebrovascular guideline; Fuhrman & Zimmerman, 6e, ch. 88"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -26493,15 +26750,21 @@
   "id": 1009,
   "title": "PICU Final 2023 Q79",
   "scenario": "After blunt Truma , patient presented with epigastric pain ( CT-scan : pancreatitis) what is the most important test :",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Amylase",
+   "B": "Troponin",
+   "C": "BNP",
+   "D": "Coagulation",
+   "E": "Lipase"
+  },
+  "correctAnswer": "E",
   "correctAnswerText": "Lipase",
-  "explanation": "Exam answer: A- Lipase",
+  "explanation": "Exam answer: E. Lipase",
   "references": [
    "NASPGHAN pediatric acute pancreatitis clinical report; Pediatric traumatic hemorrhagic shock consensus; Fuhrman & Zimmerman, 6e, ch. 95"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -26618,15 +26881,19 @@
   "id": 1013,
   "title": "PICU Final 2023 Q83",
   "scenario": "patient diagnosed before with holoproencephaly , currently hypernatremic , UOP 5 ml/kg/hr , given trial of vasopressin and UOP not improved , dx:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Central DI.",
+   "B": "Nephrogenic DI.",
+   "C": "CSW."
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "Nephrogenic DI",
-  "explanation": "Exam answer: A- Nephrogenic DI",
+  "explanation": "Exam answer: B. Nephrogenic DI",
   "references": [
    "GeneReviews hereditary nephrogenic diabetes insipidus; Fuhrman & Zimmerman, 6e, ch. 71"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -27009,15 +27276,18 @@
   "id": 1027,
   "title": "PICU Final 2023 Q97",
   "scenario": "after Trauma , developed twitch on the left side of the face what is the worsening sign :",
-  "choices": {},
+  "choices": {
+   "A": "Unequal pupils",
+   "B": "Paresis of left leg"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Unequal pupils",
-  "explanation": "Exam answer: A- Unequal pupils",
+  "explanation": "Exam answer: A. Unequal pupils",
   "references": [
    "Brain Trauma Foundation pediatric severe TBI; Fuhrman & Zimmerman, 6e, ch. 63"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023",
   "visuals": {
@@ -27659,15 +27929,18 @@
   "id": 1054,
   "title": "PICU Final 2023 Q124",
   "scenario": "HLH sx: diagnosis",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "HLH",
+   "B": "Sepsis"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "HLH",
-  "explanation": "Exam answer: HLH",
+  "explanation": "Exam answer: A. HLH",
   "references": [
    "HLH-2004 diagnostic and therapeutic guidelines; Fuhrman & Zimmerman, 6e, ch. 105"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2023",
   "category": "PICU Final 2023"
  },
@@ -28476,7 +28749,10 @@
   "id": 1088,
   "title": "PICU Final 2021 Q21",
   "scenario": "2-month-old in status epilepticus after lorazepam ×2. Next:",
-  "choices": {},
+  "choices": {
+   "A": "fosphenytoin",
+   "B": "Phenobarbital"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Fosphenytoin",
   "explanation": "Exam answer: A. Fosphenytoin",
@@ -28484,7 +28760,7 @@
    "ESETT (Kapur, NEJM 2019); AES status epilepticus guideline 2016; 2023 deck Q69"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2021",
   "category": "PICU Final 2021",
   "visuals": {
@@ -28658,15 +28934,18 @@
   "id": 1095,
   "title": "PICU Final 2021 Q28",
   "scenario": "Cardiomyopathy, EF 10%, hemiparesis; MRI: MCA-territory stroke; echo picture with LV thrombus. Treatment:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "tPA",
+   "B": "anticoagulation"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "Anticoagulation",
-  "explanation": "Exam answer: A. Anticoagulation",
+  "explanation": "Exam answer: B. Anticoagulation",
   "references": [
    "AHA stroke in children statement 2019; ACCP pediatric antithrombotic guideline 2012"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2021",
   "category": "PICU Final 2021",
   "visuals": {
@@ -28765,15 +29044,20 @@
   "id": 1099,
   "title": "PICU Final 2021 Q32",
   "scenario": "Cardiac cycle loop — point of mitral valve opening:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "A",
+   "B": "B",
+   "C": "C",
+   "D": "D"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "D",
-  "explanation": "Exam answer: A. D",
+  "explanation": "Exam answer: D. D",
   "references": [
    "Fuhrman & Zimmerman, 6e, ch. 30"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2021",
   "category": "PICU Final 2021",
   "visuals": {
@@ -29211,15 +29495,20 @@
   "id": 1116,
   "title": "PICU Final 2021 Q49",
   "scenario": "2-month-old with pertussis and pulmonary hypertension:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "upgrade Abx",
+   "B": "exchange transfusion",
+   "C": "continue same Abx",
+   "D": "Add antifungal"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "Exchange transfusion",
-  "explanation": "Exam answer: A. Exchange transfusion",
+  "explanation": "Exam answer: B. Exchange transfusion",
   "references": [
    "Rowlands et al., Pediatrics 2010 (leukodepletion in severe pertussis); Fuhrman & Zimmerman, 6e, ch. 107"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2021",
   "category": "PICU Final 2021",
   "visuals": {
@@ -29428,15 +29717,21 @@
   "id": 1124,
   "title": "PICU Final 2021 Q57",
   "scenario": "CT abdomen with pancreatitis — most important test:",
-  "choices": {},
-  "correctAnswer": "B",
+  "choices": {
+   "A": "Amylase",
+   "B": "Troponin",
+   "C": "BNP",
+   "D": "Coagulation",
+   "E": "Lipase"
+  },
+  "correctAnswer": "E",
   "correctAnswerText": "Lipase",
-  "explanation": "Exam answer: B. Lipase",
+  "explanation": "Exam answer: E. Lipase",
   "references": [
    "INSPPIRE pediatric pancreatitis definitions 2012; 2023 deck Q79"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2021",
   "category": "PICU Final 2021",
   "visuals": {
@@ -29573,15 +29868,18 @@
   "id": 1129,
   "title": "PICU Final 2021 Q62",
   "scenario": "You want to research central lines and risk factors:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Case–control",
+   "B": "Retrospective cohort"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "Retrospective cohort",
-  "explanation": "Exam answer: A. Retrospective cohort",
+  "explanation": "Exam answer: B. Retrospective cohort",
   "references": [
    "Gordis Epidemiology, 6e"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2021",
   "category": "PICU Final 2021",
   "visuals": {
@@ -29598,15 +29896,19 @@
   "id": 1130,
   "title": "PICU Final 2021 Q63",
   "scenario": "On warfarin, INR 8 (PT 40, PTT 40) with brain hemorrhage on CT. Next:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "urgent surgical evacuation",
+   "B": "FFP",
+   "C": "stop warfarin"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "FFP",
-  "explanation": "Exam answer: A. FFP\n\nUrgent reversal: IV vitamin K plus four-factor PCC (preferred)",
+  "explanation": "Exam answer: B. FFP\n\nUrgent reversal: IV vitamin K plus four-factor PCC (preferred)",
   "references": [
    "ACCP pediatric antithrombotic guideline 2012; ASH VTE 2018"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2021",
   "category": "PICU Final 2021",
   "visuals": {
@@ -30697,15 +30999,18 @@
   "id": 1171,
   "title": "PICU Final 2022 Q4",
   "scenario": "HIE patient and asthmatic with respiratory failure for intubation what is the proper agents",
-  "choices": {},
+  "choices": {
+   "A": "Ketamine (? and Rocuronium)",
+   "B": "Fentanyl and Midazolam"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Ketamine (? and Rocuronium)",
-  "explanation": "Exam answer: A. Ketamine",
+  "explanation": "Exam answer: A. Ketamine (? and Rocuronium)",
   "references": [
    "Fuhrman & Zimmerman, 6e, ch. 43; PALS 2025"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -30793,7 +31098,10 @@
   "id": 1176,
   "title": "PICU Final 2022 Q9",
   "scenario": "Case had urosepsis developed shock and ARDS resuscitated with fluids and given inotropes what is cause of hypoxia:",
-  "choices": {},
+  "choices": {
+   "A": "Pulmonary edema",
+   "B": "Hypoperfusion"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Pulmonary edema",
   "explanation": "Exam answer: A. Pulmonary edema",
@@ -30801,7 +31109,7 @@
    "PALICC-2 2023; Surviving Sepsis Campaign children 2026; Fuhrman & Zimmerman, 6e, ch. 48"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -31027,7 +31335,11 @@
   "id": 1187,
   "title": "PICU Final 2022 Q20",
   "scenario": "Child with his grandmother found with bottle of medicine had decrease of LOC and bradypnea, HR 50 hypotensive hypoglycemic what kind of poisoning:",
-  "choices": {},
+  "choices": {
+   "A": "Beta blocker",
+   "B": "Calcium channel blocker",
+   "C": "Organophosphate"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Beta blocker",
   "explanation": "Exam answer: A. Beta blocker",
@@ -31035,7 +31347,7 @@
    "AHA resuscitation in special circumstances; Fuhrman & Zimmerman, 6e, ch. 126"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -31108,7 +31420,10 @@
   "id": 1191,
   "title": "PICU Final 2022 Q24",
   "scenario": "Case of GE with hypernatremic dehydration developed focal seizure sodium 165 after 24 hour 155. What is the cause of seizure",
-  "choices": {},
+  "choices": {
+   "A": "Sagittal sinus thrombosis",
+   "B": "Hemorrhage"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Sagittal sinus thrombosis",
   "explanation": "Exam answer: A. Sagittal sinus thrombosis",
@@ -31116,7 +31431,7 @@
    "AHA pediatric stroke statement 2019; Fuhrman & Zimmerman, 6e, ch. 71"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -31124,7 +31439,10 @@
   "id": 1192,
   "title": "PICU Final 2022 Q25",
   "scenario": "Case of seizure lab showed Na 116 given 3 lorazepam what is the next",
-  "choices": {},
+  "choices": {
+   "A": ". 3% hypertonic saline",
+   "B": "Phenobarbital"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "3% hypertonic saline",
   "explanation": "Exam answer: A. 3% hypertonic saline",
@@ -31132,7 +31450,7 @@
    "NICE acute hyponatremia; Fuhrman & Zimmerman, 6e, ch. 71"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -31216,7 +31534,11 @@
   "id": 1197,
   "title": "PICU Final 2022 Q30",
   "scenario": "15-month-old, recurrent skin infection biopsy showed non caseating granuloma (pathology picture) what is the DX",
-  "choices": {},
+  "choices": {
+   "A": "CGD",
+   "B": "SCID",
+   "C": "Hyper IgM"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "CGD",
   "explanation": "Exam answer: A. CGD",
@@ -31224,7 +31546,7 @@
    "2023 deck Q44; GeneReviews CGD"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -31248,7 +31570,10 @@
   "id": 1199,
   "title": "PICU Final 2022 Q32",
   "scenario": "Case of diarrhea and fever high ferritin COIVD PCR positive came in shock. Investigations showed leukopenia, thrombocytopenia, high D-dimer and ferritin. Image of aneurysm. What is the diagnosis:",
-  "choices": {},
+  "choices": {
+   "A": "MIS-C",
+   "B": "Kawasaki"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "MIS-C",
   "explanation": "Exam answer: A. MIS-C\n\nMIS-C, provided the timing and case criteria fit and sepsis and toxic shock have been excluded",
@@ -31256,7 +31581,7 @@
    "ACR MIS-C guidance v3 2022; 2023 deck Q45"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -31284,15 +31609,18 @@
   "id": 1201,
   "title": "PICU Final 2022 Q34",
   "scenario": "? Case of fever look sick had conjunctivitis thrombocytosis high inflammatory marker COVID serology negative what is Rx",
-  "choices": {},
-  "correctAnswer": "D",
+  "choices": {
+   "A": "Azithromycin",
+   "B": "IVIG"
+  },
+  "correctAnswer": "B",
   "correctAnswerText": "IVIG",
-  "explanation": "Exam answer: D. IVIG",
+  "explanation": "Exam answer: B. IVIG",
   "references": [
    "AHA Kawasaki disease scientific statement 2024; 2023 deck Q47"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -31806,7 +32134,10 @@
   "id": 1225,
   "title": "PICU Final 2022 Q58",
   "scenario": "patient post cardiac surgery on Milrinone, heparin, and aspirin developed shock and stroke. lab showed prolonged PTT 140. Axial CT brain 3 levels with extensive hyperdense areas (doesn’t mention if with contrast or no contrast). what to do next",
-  "choices": {},
+  "choices": {
+   "A": "Stop heparin",
+   "B": "Start tpa"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Stop heparin",
   "explanation": "Exam answer: A. Stop heparin",
@@ -31814,7 +32145,7 @@
    "Fuhrman & Zimmerman, 6e, ch. 63; ACCP antithrombotic therapy in neonates and children 2012"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -31859,7 +32190,10 @@
   "id": 1228,
   "title": "PICU Final 2022 Q61",
   "scenario": "Neonate with complete heart block, developed sepsis and hypoperfusion abdominal distention, AXR showed significant pneumoperitoneum with air under diaphragm with ECG complete heart block, HR 70. What do next",
-  "choices": {},
+  "choices": {
+   "A": "Stabilize and call surgeon",
+   "B": "Transcutaneous permanent pacing"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Stabilize and call surgeon",
   "explanation": "Exam answer: A. Stabilize and call surgeon",
@@ -31867,7 +32201,7 @@
    "Fuhrman & Zimmerman, 6e, ch. 96"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022",
   "visuals": {
@@ -31941,7 +32275,10 @@
   "id": 1232,
   "title": "PICU Final 2022 Q65",
   "scenario": "Case with acute abdomen severe lower abdominal pain with guarding. What to do next",
-  "choices": {},
+  "choices": {
+   "A": "Do US and consult pediatric surgeon",
+   "B": "DKA protocol"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Do us and consult pediatric surgeon",
   "explanation": "Exam answer: A. Do us and consult pediatric surgeon",
@@ -31949,7 +32286,7 @@
    "Fuhrman & Zimmerman, 6e, ch. 92"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -32018,7 +32355,10 @@
   "id": 1236,
   "title": "PICU Final 2022 Q69",
   "scenario": "3 days, cyanosis, deteriorated with saturation 75% what to do next",
-  "choices": {},
+  "choices": {
+   "A": "Start prostaglandin",
+   "B": "Intubate"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Start prostaglandin",
   "explanation": "Exam answer: A. Start prostaglandin",
@@ -32026,7 +32366,7 @@
    "PALS 2025; 2023 deck Q59"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -32285,7 +32625,10 @@
   "id": 1249,
   "title": "PICU Final 2022 Q82",
   "scenario": "Patient was at a party then he was brought to the hospital with decrease LOC what to do before intubation",
-  "choices": {},
+  "choices": {
+   "A": "Cricoid pressure",
+   "B": "Pre-oxygenate with 100% FIO2"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "Pre-oxygenate with 100% FIO2",
   "explanation": "Exam answer: B. Pre-oxygenate with 100% FIO2",
@@ -32293,7 +32636,7 @@
    "PALS 2025"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -32551,7 +32894,10 @@
   "id": 1261,
   "title": "PICU Final 2022 Q94",
   "scenario": "Septic shock, given 60 ml/kg NS, low UOP, abdominal pressure 18",
-  "choices": {},
+  "choices": {
+   "A": "Insert abdominal drain",
+   "B": "Give Lasix"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Insert abdominal drain",
   "explanation": "Exam answer: A. Insert abdominal drain",
@@ -32559,7 +32905,7 @@
    "WSACS consensus 2013 (pediatric sub-committee); 2023 deck Q73"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2022",
   "category": "PICU Final 2022"
  },
@@ -32972,15 +33318,19 @@
   "id": 1278,
   "title": "PICU Final 2020 Q15",
   "scenario": "AKI connected to dialysis; pre- and post-dialysis labs shown:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "electrolytes imbalance",
+   "B": "metabolic acidosis",
+   "C": "disequilibrium syndrome"
+  },
+  "correctAnswer": "C",
   "correctAnswerText": "Disequilibrium syndrome",
-  "explanation": "Exam answer: A. Disequilibrium syndrome",
+  "explanation": "Exam answer: C. Disequilibrium syndrome",
   "references": [
    "Fuhrman & Zimmerman, 6e (renal replacement therapy)"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2020",
   "category": "PICU Final 2020",
   "visuals": {
@@ -33104,7 +33454,12 @@
   "id": 1283,
   "title": "PICU Final 2020 Q20",
   "scenario": "Splenic sequestration scenario, ↑ reticulocytes, not improving:",
-  "choices": {},
+  "choices": {
+   "A": "Splenectomy",
+   "B": "Plasmapheresis",
+   "C": "Intravenous Immunoglobulins",
+   "D": "Continuous renal replacement therapy"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Splenectomy",
   "explanation": "Exam answer: A. Splenectomy\n\nAcute sequestration is treated with fluids and cautious transfusion",
@@ -33112,7 +33467,7 @@
    "NHLBI sickle cell expert panel 2014"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2020",
   "category": "PICU Final 2020",
   "visuals": {
@@ -33286,7 +33641,11 @@
   "id": 1290,
   "title": "PICU Final 2020 Q27",
   "scenario": "Trauma, ARDS on X-ray, desaturating — pathophysiology:",
-  "choices": {},
+  "choices": {
+   "A": "Intrapulmonary shunt",
+   "B": "VQ mismatch",
+   "C": "Hypoventilation"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Intrapulmonary shunt",
   "explanation": "Exam answer: A. Intrapulmonary shunt",
@@ -33294,7 +33653,7 @@
    "PALICC-2 2023; Fuhrman & Zimmerman, 6e"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2020",
   "category": "PICU Final 2020",
   "visuals": {
@@ -33361,7 +33720,10 @@
   "id": 1293,
   "title": "PICU Final 2020 Q30",
   "scenario": "BMT; 2 months later a scenario of GVHD. Diagnosis:",
-  "choices": {},
+  "choices": {
+   "A": "Acute GVHD",
+   "B": "Chronic GVHD"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Acute GVHD",
   "explanation": "Exam answer: A. Acute GVHD",
@@ -33369,7 +33731,7 @@
    "NIH consensus criteria 2014"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2020",
   "category": "PICU Final 2020",
   "visuals": {
@@ -34240,7 +34602,10 @@
   "id": 1327,
   "title": "PICU Final 2020 Q64",
   "scenario": "3-month-old with frequent upper-airway obstruction; scope:",
-  "choices": {},
+  "choices": {
+   "A": "laryngeal web",
+   "B": "laryngomalacia"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Laryngeal web",
   "explanation": "Exam answer: A. Laryngeal web",
@@ -34248,7 +34613,7 @@
    "Fuhrman & Zimmerman, 6e (upper airway)"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2020",
   "category": "PICU Final 2020",
   "visuals": {
@@ -34480,15 +34845,18 @@
   "id": 1336,
   "title": "PICU Final 2020 Q73",
   "scenario": "Outcome of stroke in patients with a central line — study design:",
-  "choices": {},
+  "choices": {
+   "A": "Case–control",
+   "B": "Retrospective cohort"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "Retrospective cohort.",
-  "explanation": "Exam answer: B. Retrospective cohort ).\n\nFollow patients with central lines for the outcome → cohort",
+  "explanation": "Exam answer: B. Retrospective cohort.\n\nFollow patients with central lines for the outcome → cohort",
   "references": [
    "Gordis Epidemiology, 6e"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2020",
   "category": "PICU Final 2020",
   "visuals": {
@@ -35014,7 +35382,12 @@
   "id": 1356,
   "title": "PICU Final 2020 Q93",
   "scenario": "Most common infection transmitted by PRBC:",
-  "choices": {},
+  "choices": {
+   "A": "viral",
+   "B": "Bacterial",
+   "C": "Protozoal",
+   "D": "Fungal"
+  },
   "correctAnswer": "B",
   "correctAnswerText": "Bacterial",
   "explanation": "Exam answer: B. Bacterial",
@@ -35022,7 +35395,7 @@
    "AABB / CDC hemovigilance"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2020",
   "category": "PICU Final 2020",
   "visuals": {
@@ -35068,7 +35441,12 @@
   "id": 1358,
   "title": "PICU Promotion 2021 Q2",
   "scenario": "Mean arterial blood pressure calculation:",
-  "choices": {},
+  "choices": {
+   "A": "70",
+   "B": "55",
+   "C": "86",
+   "D": "63"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "70.",
   "explanation": "Exam answer: A. 70.\n\nMAP ≈ DBP + ⅓(SBP − DBP) = ⅓ SBP + ⅔ DBP",
@@ -35076,7 +35454,7 @@
    "Fuhrman & Zimmerman, 6e, hemodynamic monitoring"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2021",
   "category": "PICU Promotion 2021",
   "visuals": {
@@ -35093,7 +35471,12 @@
   "id": 1359,
   "title": "PICU Promotion 2021 Q3",
   "scenario": "Septic shock, warm:",
-  "choices": {},
+  "choices": {
+   "A": "Norepinephrine",
+   "B": "Epinephrine",
+   "C": "Dopamine",
+   "D": "Isoproterenol"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Norepinephrine.",
   "explanation": "Exam answer: A. Norepinephrine.",
@@ -35101,7 +35484,7 @@
    "Weiss SL et al. SSC pediatric guidelines, Pediatr Crit Care Med 2020"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2021",
   "category": "PICU Promotion 2021",
   "visuals": {
@@ -35718,7 +36101,11 @@
   "id": 1382,
   "title": "PICU Promotion 2021 Q26",
   "scenario": "Pneumonia, select ventilator setting:",
-  "choices": {},
+  "choices": {
+   "A": "PC 18, PEEP 6, Rate 16, FiO2 100",
+   "B": "PC 16, PEEP 0, Rate 16, FiO2 100",
+   "C": "VC, TV 200, PEEP 5, Rate 30, FiO2 100"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "PC 18, PEEP 6, rate 16, FiO2 100.",
   "explanation": "Exam answer: A. PC 18, PEEP 6, rate 16, FiO2 100.\n\nPC 18, PEEP 6, rate 16, FiO₂ 1.0 is acceptable as a start, then titrate FiO₂ down quickly (SpO₂ 92–97%) and keep Vt 5–8 mL/kg PBW",
@@ -35726,7 +36113,7 @@
    "PALICC-2, Pediatr Crit Care Med 2023"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2021",
   "category": "PICU Promotion 2021",
   "visuals": {
@@ -36933,15 +37320,20 @@
   "id": 1426,
   "title": "PICU Promotion 2021 Q70",
   "scenario": "Epidural bupivacaine toxicity, arrest:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Norepinephrine",
+   "B": "Dopamine",
+   "C": "Dobutamine",
+   "D": "Lipid emulsion 20%"
+  },
+  "correctAnswer": "D",
   "correctAnswerText": "Lipid emulsion 20%.",
-  "explanation": "Exam answer: A. Lipid emulsion 20%.",
+  "explanation": "Exam answer: D. Lipid emulsion 20%.",
   "references": [
    "Neal JM et al. ASRA LAST checklist 2020"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2021",
   "category": "PICU Promotion 2021",
   "visuals": {
@@ -37131,7 +37523,11 @@
   "id": 1433,
   "title": "PICU Promotion 2021 Q77",
   "scenario": "CRRT, abnormal movements:",
-  "choices": {},
+  "choices": {
+   "A": "Hypocalcemia",
+   "B": "CT Brain",
+   "C": "IV phenytoin"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Hypocalcemia.",
   "explanation": "Exam answer: A. Hypocalcemia.",
@@ -37139,7 +37535,7 @@
    "Fuhrman & Zimmerman, 6e, CRRT"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2021",
   "category": "PICU Promotion 2021",
   "visuals": {
@@ -37259,15 +37655,20 @@
   "id": 1438,
   "title": "PICU Promotion 2021 Q82",
   "scenario": "Fulminant hepatitis A, lethargic, hyperreflexia, hepatic encephalopathy grade:",
-  "choices": {},
-  "correctAnswer": "A",
+  "choices": {
+   "A": "Grade I",
+   "B": "Grade II",
+   "C": "Grade III",
+   "D": "Grade IV"
+  },
+  "correctAnswer": "C",
   "correctAnswerText": "Grade III.",
-  "explanation": "Exam answer: A. Grade III.\n\nGrade II: drowsy/lethargic",
+  "explanation": "Exam answer: C. Grade III.\n\nGrade II: drowsy/lethargic",
   "references": [
    "Fuhrman & Zimmerman, 6e, acute liver failure"
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2021",
   "category": "PICU Promotion 2021",
   "visuals": {
@@ -40919,11 +41320,12 @@
   "title": "Master 2017–2026 Q89",
   "scenario": "Pneumonia, deteriorating — next step:",
   "choices": {
-   "A": "NIMV"
+   "A": "CPAP",
+   "B": "NIMV"
   },
-  "correctAnswer": "A",
+  "correctAnswer": "B",
   "correctAnswerText": "NIMV",
-  "explanation": "Exam answer: A. NIMV\n\nKey point: PALICC-2 suggests NIV for at-risk PARDS without intubation indications.",
+  "explanation": "Exam answer: B. NIMV\n\nKey point: PALICC-2 suggests NIV for at-risk PARDS without intubation indications.",
   "references": [
    "PALICC-2 2023"
   ],
@@ -66794,15 +67196,18 @@
   "id": 2317,
   "title": "PICU Promotion 2024 Q40",
   "scenario": "Epidural hemorrhage on CT — which is a warning sign?",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Unequal pupils",
+   "B": "Paresis of left leg"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Unequal pupils",
-  "explanation": "Exam answer: Unequal pupils\n\nA newly dilated/unreactive pupil signals uncal herniation from expanding epidural hematoma — a neurosurgical emergency. Hemiparesis is also concerning, but pupillary asymmetry is the classic herniation warning.",
+  "explanation": "Exam answer: A. Unequal pupils\n\nA newly dilated/unreactive pupil signals uncal herniation from expanding epidural hematoma — a neurosurgical emergency. Hemiparesis is also concerning, but pupillary asymmetry is the classic herniation warning.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — TBI / epidural hematoma (chapter-level)."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {}
@@ -67116,15 +67521,18 @@
   "id": 2333,
   "title": "PICU Promotion 2024 Q56",
   "scenario": "Went for Umrah, heat stroke; family history — uncle has malignant hyperthermia. Vitals given. What will you find?",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Dark urine",
+   "B": "Hemiparesis"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Dark urine",
-  "explanation": "Exam answer: Dark urine\n\nHeat stroke causes rhabdomyolysis with myoglobinuria (dark/cola-coloured urine) and AKI. The malignant-hyperthermia family history is a distractor unless anaesthetic triggers were given; rapid cooling is the priority.",
+  "explanation": "Exam answer: A. Dark urine\n\nHeat stroke causes rhabdomyolysis with myoglobinuria (dark/cola-coloured urine) and AKI. The malignant-hyperthermia family history is a distractor unless anaesthetic triggers were given; rapid cooling is the priority.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — heat stroke (chapter-level)."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {}
@@ -67259,15 +67667,21 @@
   "id": 2340,
   "title": "PICU Promotion 2024 Q64",
   "scenario": "A 3-year-old with delayed walking and Gower sign receives inhalational anaesthesia and succinylcholine; develops rust-coloured urine and K 8 mmol/L.",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Malignant hyperthermia susceptibility",
+   "B": "Unrecognized kidney failure",
+   "C": "Dehydration due to prolonged NPO time",
+   "D": "Allergy to sevoflurane",
+   "E": "Unrecognized muscular dystrophy"
+  },
+  "correctAnswer": "E",
   "correctAnswerText": "Unrecognized muscular dystrophy",
-  "explanation": "Exam answer: Unrecognized muscular dystrophy\n\nGower sign and delayed walking point to Duchenne muscular dystrophy; succinylcholine (and volatile agents) trigger rhabdomyolysis with life-threatening hyperkalemia in dystrophinopathy. Treat hyperkalemia immediately; this is distinct from classic malignant hyperthermia.",
+  "explanation": "Exam answer: E. Unrecognized muscular dystrophy\n\nGower sign and delayed walking point to Duchenne muscular dystrophy; succinylcholine (and volatile agents) trigger rhabdomyolysis with life-threatening hyperkalemia in dystrophinopathy. Treat hyperkalemia immediately; this is distinct from classic malignant hyperthermia.",
   "references": [
    "Fuhrman & Zimmerman, 6th ed. — muscular dystrophy / anaesthesia risk (chapter-level)."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {}
@@ -67817,15 +68231,18 @@
   "id": 2368,
   "title": "PICU Promotion 2024 Q93",
   "scenario": "Oncology patient — medical error occurred. Action?",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "Full Disclosure to the family",
+   "B": "Refer to morbidity committee"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Full disclosure to the family",
-  "explanation": "Exam answer: Full disclosure to the family\n\nMedical errors require prompt, honest disclosure to the family (what happened, impact, apology, prevention plan), alongside incident reporting and systems review. Committee referral does not replace disclosure.",
+  "explanation": "Exam answer: A. Full disclosure to the family\n\nMedical errors require prompt, honest disclosure to the family (what happened, impact, apology, prevention plan), alongside incident reporting and systems review. Committee referral does not replace disclosure.",
   "references": [
    "Patient-safety / disclosure guidance (IHI; Joint Commission)."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Promotion 2024",
   "category": "PICU Promotion 2024",
   "visuals": {}
