@@ -22607,8 +22607,8 @@
    "C": "Echo",
    "D": "Send culture and wait"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Change to vancomycin and cefepime.",
+  "correctAnswer": "B",
+  "correctAnswerText": "Change to vancomycin, ceftazidime and metronidazole",
   "explanation": "Escalate to broad-spectrum anti-pseudomonal cover with vancomycin (e.g., cefepime) after cultures",
   "references": [
    "IDSA febrile neutropenia guideline (Freifeld 2011); Fuhrman & Zimmerman, 6e"
@@ -45856,9 +45856,9 @@
    "C": "Echo",
    "D": "Send culture and wait"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Change to vancomycin and cefepime",
-  "explanation": "Exam answer: A. Change to vancomycin and cefepime\n\nEscalate to broad-spectrum anti-pseudomonal cover with vancomycin (e.g., cefepime) after cultures\n\nKey point: Neutropenic patients failing first-line therapy need an anti-pseudomonal β-lactam; cefepime covers gram-negatives but not anaerobes, which matter in empyema.",
+  "correctAnswer": "B",
+  "correctAnswerText": "Change to vancomycin, ceftazidime and metronidazole",
+  "explanation": "Exam answer: B. Change to vancomycin, ceftazidime and metronidazole\n\nEscalate to broad-spectrum anti-pseudomonal cover with vancomycin (e.g., cefepime) after cultures\n\nKey point: Neutropenic patients failing first-line therapy need an anti-pseudomonal β-lactam; cefepime covers gram-negatives but not anaerobes, which matter in empyema.",
   "references": [
    "Rogers 5e, PDF p. 3456  ·  IDSA febrile neutropenia guideline (Freifeld 2011); Fuhrman & Zimmerman, 6e\n“The risk of vancomycin-resistant enterococci (VRE) colonization makes it unwise to add vancomycin to the regimen for uncomplicated febrile neutropenia in low-risk patients.”"
   ],
