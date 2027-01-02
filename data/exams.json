@@ -25889,11 +25889,12 @@
   "title": "PICU Final 2023 Q31",
   "scenario": "Pt presented with ingested of unknown amount of iron pills , he vomited and lethargic Xray showed multiple opacities on the stomach and intestine What is your next step in management :",
   "choices": {
-   "C": "IV deferoxamine."
+   "A": "Whole bowel irrigation",
+   "B": "IV Deforoxamine"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "IV deferoxamine.",
-  "explanation": "Exam answer: C – IV deferoxamine.\n\nObtain urgent toxicology advice, assess for systemic iron toxicity and give IV deferoxamine when severe poisoning is suspected",
+  "correctAnswer": "B",
+  "correctAnswerText": "IV Deforoxamine",
+  "explanation": "Exam answer: B. IV Deforoxamine\n\nObtain urgent toxicology advice, assess for systemic iron toxicity and give IV deferoxamine when severe poisoning is suspected",
   "references": [
    "Royal Children's Hospital iron poisoning guideline; Fuhrman & Zimmerman, 6e, ch. 126"
   ],
