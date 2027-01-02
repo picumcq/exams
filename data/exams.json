@@ -9870,8 +9870,8 @@
    "C": "ECG change",
    "D": "K 5.8"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "ECG changes",
+  "correctAnswer": "A",
+  "correctAnswerText": "Potassium level",
   "explanation": null,
   "references": [
    "Harriet Lane Handbook, 2026, PDF page 1209.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 1024."
@@ -31315,9 +31315,9 @@
    "B": "Digoxin level more than 5",
    "C": "ECG changes"
   },
-  "correctAnswer": "C",
-  "correctAnswerText": "ECG changes",
-  "explanation": "Life-threatening dysrhythmia (ECG changes) is an indication",
+  "correctAnswer": "A",
+  "correctAnswerText": "Potassium level",
+  "explanation": "Exam answer: A. Potassium level",
   "references": [
    "DigiFab prescribing information; Fuhrman & Zimmerman, 6e, ch. 126"
   ],
