@@ -32304,8 +32304,8 @@
    "B": "SIADH",
    "C": "CSW"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Hypotonic solution",
+  "correctAnswer": "B",
+  "correctAnswerText": "SIADH",
   "explanation": null,
   "references": [
    "AAP maintenance IV fluids guideline 2018; Fuhrman & Zimmerman, 6e, ch. 71"
@@ -56851,9 +56851,9 @@
    "B": "SIADH",
    "C": "CSW"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Hypotonic solution",
-  "explanation": "Exam answer: A. Hypotonic solution\n\nKey point: Urine output of 3 mL/kg/h is not the oliguria of SIADH; free water from the hypotonic fluid explains the fall.\n\nCalculation:\nSIADH: low UOP, Uosm > 100, UNa > 30, euvolemic\nCSW: high UOP + high UNa + hypovolemia\nHere: UOP 3 mL/kg/h (normal) → hypotonic intake",
+  "correctAnswer": "B",
+  "correctAnswerText": "SIADH",
+  "explanation": "Exam answer: B. SIADH\n\nKey point: Urine output of 3 mL/kg/h is not the oliguria of SIADH; free water from the hypotonic fluid explains the fall.\n\nCalculation:\nSIADH: low UOP, Uosm > 100, UNa > 30, euvolemic\nCSW: high UOP + high UNa + hypovolemia\nHere: UOP 3 mL/kg/h (normal) → hypotonic intake",
   "references": [
    "Rogers 5e, PDF p. 3287  ·  AAP maintenance IV fluids guideline 2018; Fuhrman & Zimmerman, 6e, ch. 71\n“This hyponatremia was attributed to the provision of hypotonic fluids as maintenance fluid therapy within 24 hours of ICU admission.”"
   ],
