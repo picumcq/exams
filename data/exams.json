@@ -4439,7 +4439,8 @@
   "title": "PICU Promotion 2025 Q75",
   "scenario": "Burn scalded burn, severe stridor and distress with oral mucosal involvement , what best next step ?",
   "choices": {
-   "A": "Intubation"
+   "A": "Intubation",
+   "B": "Observe"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Intubation",
@@ -4701,7 +4702,8 @@
   "title": "PICU Promotion 2025 Q84",
   "scenario": "HTN with CKD, hypertension SBP 199, headache on PD missed 3 session of dialysis , what medication to be start?",
   "choices": {
-   "A": "Labetalol"
+   "A": "Labetalol",
+   "B": "Hydrochlorothyzide"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Labetalol",
@@ -5169,7 +5171,8 @@
   "title": "PICU Promotion 2025 Q100",
   "scenario": "child with septic shock still hypotensive despitee adequate fluid resuscitation and inotropes. ScvO2 low is 55% goal to be above70 , next best step in management?",
   "choices": {
-   "A": "Give PRBCs to keep Hb ≥10"
+   "A": "Give PRBCs to keep Hb ≥10",
+   "B": "Give anther bolus"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Give PRBCs to keep Hb ≥10",
@@ -5481,11 +5484,17 @@
   "title": "PICU Promotion 2018 Q8",
   "scenario": "Abnormal CVP waveform — tricuspid regurgitation with a dominant V wave (figure).",
   "choices": {
-   "A": "Tricuspid regurgitation"
+   "A": "Tricuspid Regurgitation",
+   "B": "Tricuspid Stenosis",
+   "C": "Constrictive Pericarditis",
+   "D": "Atrial Septal Defect",
+   "E": "Atrial Fibrillation",
+   "F": "First Degree AV Block",
+   "G": "Complete AV Block"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Tricuspid regurgitation",
-  "explanation": "Exam answer: A. Tricuspid regurgitation",
+  "correctAnswerText": "Tricuspid Regurgitation",
+  "explanation": "Exam answer: A. Tricuspid Regurgitation",
   "references": [
    "Fuhrman & Zimmerman, 6e (hemodynamic monitoring); recall figure"
   ],
@@ -10387,11 +10396,13 @@
   "title": "PICU Final 2024 Q51",
   "scenario": "10 yrs old case of infection with gram negative diplococci had previous history of meningococcal infection, what is the pathophysiology of this disease Complement deficiency",
   "choices": {
-   "A": "Complement deficiency"
+   "A": "Complement deficiency",
+   "B": "agamaglubenemia",
+   "C": "SCID"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Complement deficiency",
-  "explanation": "Exam answer: Complement deficiency",
+  "explanation": "Exam answer: A. Complement deficiency",
   "references": [
    "AAP Red Book, 2024, PDF page 649.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2604."
   ],
@@ -11667,11 +11678,13 @@
   "title": "PICU Final 2024 Q90",
   "scenario": "patient with GBS , normal breathing , weak cough , no secretion : close monitor + IVIG",
   "choices": {
-   "A": "PICU monitoring and IVIG."
+   "A": "intubate",
+   "B": "admit to PICU and start IVIG",
+   "D": "admit to ward and frequent NIF and vital capacity"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "PICU monitoring and IVIG.",
-  "explanation": "Exam answer: PICU monitoring and IVIG.",
+  "correctAnswer": "B",
+  "correctAnswerText": "admit to PICU and start IVIG",
+  "explanation": "Exam answer: B. admit to PICU and start IVIG",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 455.; Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 1261."
   ],
