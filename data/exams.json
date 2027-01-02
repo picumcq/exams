@@ -1979,7 +1979,7 @@
  {
   "id": 71,
   "title": "PICU Final 2025 Q71",
-  "scenario": "MRI, increased BP — PRES",
+  "scenario": "MRI, increased BP",
   "choices": {
    "A": "PRES"
   },
@@ -2013,7 +2013,7 @@
  {
   "id": 72,
   "title": "PICU Final 2025 Q72",
-  "scenario": "Urosepsis + CXR — pulmonary edema",
+  "scenario": "Urosepsis + CXR",
   "choices": {
    "A": "Pulmonary edema",
    "B": "Hypoperfusion"
@@ -2041,7 +2041,7 @@
  {
   "id": 73,
   "title": "PICU Final 2025 Q73",
-  "scenario": "Low Na, high K in shock + abnormal genitalia — IV hydrocortisone",
+  "scenario": "Low Na, high K in shock + abnormal genitalia",
   "choices": {
    "A": "IV hydrocortisone"
   },
@@ -9775,7 +9775,7 @@
  {
   "id": 340,
   "title": "PICU Final 2024 Q32",
-  "scenario": "Pt has desaturation with NL A-a gradient, The cause is: Hypoventilation",
+  "scenario": "Pt has desaturation with NL A-a gradient, The cause is:",
   "choices": {
    "A": "Hypoventilation"
   },
@@ -11844,7 +11844,7 @@
  {
   "id": 403,
   "title": "PICU Final 2024 Q95",
-  "scenario": "13y playing basketball , syncope , Murmur best treatment : propranolol",
+  "scenario": "13y playing basketball , syncope , Murmur best treatment :",
   "choices": {
    "A": "Propranolol."
   },
@@ -28496,7 +28496,7 @@
  {
   "id": 1046,
   "title": "PICU Final 2023 Q116",
-  "scenario": "Glenn: fluid",
+  "scenario": "Glenn",
   "choices": {
    "A": "Fluid"
   },
@@ -28532,7 +28532,7 @@
  {
   "id": 1048,
   "title": "PICU Final 2023 Q118",
-  "scenario": "AVSD heart block: temporary pacing",
+  "scenario": "AVSD heart block",
   "choices": {
    "A": "Temporary pacing"
   },
@@ -28686,7 +28686,7 @@
  {
   "id": 1056,
   "title": "PICU Final 2023 Q126",
-  "scenario": "Howell jolly body: Amoxicillin",
+  "scenario": "Howell jolly body",
   "choices": {
    "A": "Amoxicillin"
   },
@@ -28704,7 +28704,7 @@
  {
   "id": 1057,
   "title": "PICU Final 2023 Q127",
-  "scenario": "Na correction: sinus thrombosis",
+  "scenario": "Na correction",
   "choices": {
    "A": "Sinus thrombosis"
   },
@@ -28776,7 +28776,7 @@
  {
   "id": 1061,
   "title": "PICU Final 2023 Q131",
-  "scenario": "Most likely cause of deterioration: Cyclosporine",
+  "scenario": "Most likely cause of deterioration:",
   "choices": {
    "A": "Cyclosporine"
   },
@@ -28812,7 +28812,7 @@
  {
   "id": 1063,
   "title": "PICU Final 2023 Q133",
-  "scenario": "Post volvulus surgery: extubation readiness",
+  "scenario": "Post volvulus surgery",
   "choices": {
    "A": "Extubation readiness"
   },
@@ -60259,7 +60259,7 @@
  {
   "id": 2032,
   "title": "Master 2017–2026 Q578",
-  "scenario": "Glenn: fluid",
+  "scenario": "Glenn",
   "choices": {
    "A": "Fluid"
   },
@@ -60398,7 +60398,7 @@
  {
   "id": 2038,
   "title": "Master 2017–2026 Q584",
-  "scenario": "Most likely cause of deterioration: Cyclosporine",
+  "scenario": "Most likely cause of deterioration:",
   "choices": {
    "A": "Cyclosporine"
   },
@@ -60440,7 +60440,7 @@
  {
   "id": 2040,
   "title": "Master 2017–2026 Q586",
-  "scenario": "Post volvulus surgery: extubation readiness",
+  "scenario": "Post volvulus surgery",
   "choices": {
    "A": "Extubation readiness"
   },
@@ -62800,7 +62800,7 @@
  {
   "id": 2115,
   "title": "Master 2017–2026 Q661",
-  "scenario": "Low Na, high K in shock + abnormal genitalia — IV hydrocortisone",
+  "scenario": "Low Na, high K in shock + abnormal genitalia",
   "choices": {
    "A": "IV hydrocortisone"
   },
