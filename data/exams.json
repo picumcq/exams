@@ -22792,11 +22792,17 @@
   "title": "PICU Promotion 2019 Q10",
   "scenario": "CVP waveform with a prominent a wave:",
   "choices": {
-   "A": "Tricuspid stenosis"
+   "A": "Tricuspid Regurgitation",
+   "B": "Tricuspid Stenosis",
+   "C": "Constrictive Pericarditis",
+   "D": "Atrial Septal Defect",
+   "E": "Atrial Fibrillation",
+   "F": "First Degree AV Block",
+   "G": "Complete AV Block"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Tricuspid stenosis",
-  "explanation": "Exam answer: A. Tricuspid stenosis",
+  "correctAnswer": "B",
+  "correctAnswerText": "Tricuspid Stenosis",
+  "explanation": "Exam answer: B. Tricuspid Stenosis",
   "references": [
    "Fuhrman & Zimmerman, 6e (hemodynamic monitoring)"
   ],
@@ -26811,11 +26817,12 @@
   "title": "PICU Final 2023 Q62",
   "scenario": "Patient was at a party then he was brought to the hospital with decrease LOC what to do before intubation :",
   "choices": {
-   "B": "Preoxygenate with 100% FiO₂."
+   "A": "Cricoid pressure",
+   "B": "Pre-oxygenate with 100% FIO2"
   },
   "correctAnswer": "B",
-  "correctAnswerText": "Preoxygenate with 100% FiO₂.",
-  "explanation": "Exam answer: B – Preoxygenate with 100% FiO₂.",
+  "correctAnswerText": "Pre-oxygenate with 100% FIO2",
+  "explanation": "Exam answer: B. Pre-oxygenate with 100% FIO2",
   "references": [
    "AHA/AAP PALS guideline 2025; AAP/AAPD pediatric procedural sedation guidance"
   ],
@@ -27040,11 +27047,12 @@
   "title": "PICU Final 2023 Q70",
   "scenario": "Post BMT 6 months presented with hx of headache , blurred vision , MRI : Paritotemporal involvement ( PRES) what is the diagnosis :",
   "choices": {
+   "A": "GVHD",
    "B": "PRES"
   },
   "correctAnswer": "B",
   "correctAnswerText": "PRES",
-  "explanation": "Exam answer: B- PRES",
+  "explanation": "Exam answer: B. PRES",
   "references": [
    "Pediatric PRES review; Fuhrman & Zimmerman, 6e, ch. 63"
   ],
@@ -27130,11 +27138,12 @@
   "title": "PICU Final 2023 Q73",
   "scenario": "scenario of Abdominal compartment syndrome , RFT were normal , IAP 12 , UOP decrease what to do :",
   "choices": {
-   "A": "Manage ACS."
+   "A": "mange ACS",
+   "B": "mange AKI"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Manage ACS.",
-  "explanation": "Exam answer: A – Manage ACS.",
+  "correctAnswerText": "mange ACS",
+  "explanation": "Exam answer: A. mange ACS",
   "references": [
    "WSACS pediatric abdominal compartment syndrome definitions; Fuhrman & Zimmerman, 6e, ch. 74"
   ],
@@ -41395,11 +41404,17 @@
   "title": "Master 2017–2026 Q70",
   "scenario": "CVP waveform with a prominent a wave:",
   "choices": {
-   "A": "Tricuspid stenosis"
+   "A": "Tricuspid Regurgitation",
+   "B": "Tricuspid Stenosis",
+   "C": "Constrictive Pericarditis",
+   "D": "Atrial Septal Defect",
+   "E": "Atrial Fibrillation",
+   "F": "First Degree AV Block",
+   "G": "Complete AV Block"
   },
-  "correctAnswer": "A",
-  "correctAnswerText": "Tricuspid stenosis",
-  "explanation": "Exam answer: A. Tricuspid stenosis\n\nKey point: prominent a → TV stenosis; prominent v → TV regurgitation (ventricular wave reaches the atrium).",
+  "correctAnswer": "B",
+  "correctAnswerText": "Tricuspid Stenosis",
+  "explanation": "Exam answer: B. Tricuspid Stenosis\n\nKey point: prominent a → TV stenosis; prominent v → TV regurgitation (ventricular wave reaches the atrium).",
   "references": [
    "Fuhrman & Zimmerman 6e, PDF p. 378  ·  Fuhrman & Zimmerman, 6e (hemodynamic monitoring)\n“The x descent (X) reflects the decrease in pressure in the right atrium after the a wave as the tricuspid valve is pulled away from the right atrium by the right ventricle as it …”"
   ],
@@ -46909,11 +46924,14 @@
   "title": "Master 2017–2026 Q202",
   "scenario": "Neuromuscular blocker for a patient with multi-organ dysfunction:",
   "choices": {
-   "A": "Cisatracurium"
+   "A": "Rocuronium",
+   "B": "Pancuronium",
+   "C": "Succinylcholine",
+   "D": "Cisatracurium"
   },
-  "correctAnswer": "A",
+  "correctAnswer": "D",
   "correctAnswerText": "Cisatracurium",
-  "explanation": "Exam answer: A. Cisatracurium\n\nKey point: Hofmann elimination, less histamine release than atracurium.",
+  "explanation": "Exam answer: D. Cisatracurium\n\nKey point: Hofmann elimination, less histamine release than atracurium.",
   "references": [
    "Rogers 5e, PDF p. 690  ·  SCCM NMB guideline 2016\n“Neuromuscular blocking (NMB) agents are used to facilitate the visualization and intubation of the airway.”"
   ],
@@ -52059,11 +52077,12 @@
   "title": "Master 2017–2026 Q346",
   "scenario": "case of post BMT on immunosuppressive presented with seizure MRI picture showed PRES: what is the diagnosis?",
   "choices": {
-   "A": "PRES"
+   "A": "GVHD",
+   "B": "PRES"
   },
-  "correctAnswer": "A",
+  "correctAnswer": "B",
   "correctAnswerText": "PRES",
-  "explanation": "Exam answer: a. PRES\n\nKey point: PRES is vasogenic edema driven by hypertension, endothelial injury and drugs such as tacrolimus or cyclosporine.",
+  "explanation": "Exam answer: B. PRES\n\nKey point: PRES is vasogenic edema driven by hypertension, endothelial injury and drugs such as tacrolimus or cyclosporine.",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 1658.; Pediatric PRES review, 2024."
   ],
@@ -53251,11 +53270,13 @@
   "title": "Master 2017–2026 Q377",
   "scenario": "Femoral central line with no back-flow, removed; US: thrombosis up to the iliac. Next:",
   "choices": {
-   "A": "Start enoxaparin"
+   "A": "Systemic anti coagulate with enoxaparin",
+   "B": "Systemic anti-coagulate with streptokinase",
+   "C": "Systemic anti-coagulate with tpa"
   },
   "correctAnswer": "A",
-  "correctAnswerText": "Start enoxaparin",
-  "explanation": "Exam answer: A. Start enoxaparin\n\nKey point: Symptomatic CVC-related DVT is treated for 6 weeks to 3 months; remove a non-functioning catheter after a few days of anticoagulation.\n\nCalculation:\nEnoxaparin: < 2 mo 1.5 mg/kg q12h · ≥ 2 mo 1 mg/kg q12h\nanti-Xa 4 h post dose 0.5–1.0 U/mL",
+  "correctAnswerText": "Systemic anti coagulate with enoxaparin",
+  "explanation": "Exam answer: A. Systemic anti coagulate with enoxaparin\n\nKey point: Symptomatic CVC-related DVT is treated for 6 weeks to 3 months; remove a non-functioning catheter after a few days of anticoagulation.\n\nCalculation:\nEnoxaparin: < 2 mo 1.5 mg/kg q12h · ≥ 2 mo 1 mg/kg q12h\nanti-Xa 4 h post dose 0.5–1.0 U/mL",
   "references": [
    "Rogers 5e, PDF p. 3543  ·  ASH pediatric VTE guideline 2018; 2023 deck Q80\n“Administration may be systemic or by localized infusion directly into the site of thrombosis (e.g., catheter directed toward iliofemoral or axillary/subclavian location).”"
   ],
